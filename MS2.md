@@ -194,6 +194,6 @@ The solution we built by brainstorming ideas was a marketplace app where the stu
 
 # 7. Build one video of the solution prototype (blueprint) and describe it based on the brainstorming. Everyone must contribute to this process "You should provide evidence that all the team's members contributed, and we should be able to verify it."
 
-### Video link:
+### Video link: https://drive.google.com/file/d/1ZvOnMfUjSY3J14Kn1cwZkh8SiguUrArJ/view?usp=sharing
 
 
