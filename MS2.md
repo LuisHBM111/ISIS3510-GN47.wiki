@@ -28,10 +28,11 @@
 
 ## Interview summary
 ### Summary link:
+* FALTA LINK
 ### Complete audio for each interview:
-Interview 1: FALTA LINK
-Interview 2: FALTA LINK
-Interview 3: FALTA LINK
+* Interview 1: FALTA LINK
+* Interview 2: FALTA LINK
+* Interview 3: FALTA LINK
 
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
 
