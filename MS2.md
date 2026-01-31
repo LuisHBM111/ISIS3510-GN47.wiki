@@ -43,66 +43,66 @@
 
 ## * Interview 1:
 ### Situation 1
-* Who?  Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* Who? Student of Universidad de los Andes.
+* What? The student does not know how to get to their next class.
+* How? The student feels stressed and anxious because time is limited and they are not finding a clear solution.
+* Why? The directions given by other people are confusing, and the map available does not clearly indicate specific classrooms.
 ### Situation 2
-* Who?  Student of Universidad de los Andes.
-* What?
+* Who? Student of Universidad de los Andes.
+* What? The student is trying to find a classroom located in an unfamiliar building.
 * How?
 * Why?
 ### Situation 3
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 ### Situation 4
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 
 ## * Interview 2:
 ### Situation 1
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 ### Situation 2
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 ### Situation 3
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 ### Situation 4
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 
 ## * Interview 3:
 ### Situation 1
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 ### Situation 2
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 ### Situation 3
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
 ### Situation 4
-* Who?  Student of Universidad de los Andes.
+* Who? Student of Universidad de los Andes.
 * What?
 * How?
 * Why?
