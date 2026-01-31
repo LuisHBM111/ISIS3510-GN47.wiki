@@ -5,13 +5,13 @@
 
 ## * Interview 1 (Campus interactive map application):
 ### Questions
-Interviewee presentation.
-Have you been lost while searching something in the campus?
-Have you ever not know where a classroom is?
-How were you able to know where to go?
-Why do you think, someone can get lost in the campus?
-What way do you think needs to change?
-When you notice that you were lost, what were the steps you took to find a way out?
+* Interviewee presentation.
+* Have you been lost while searching something in the campus?
+* Have you ever not know where a classroom is?
+* How were you able to know where to go?
+* Why do you think, someone can get lost in the campus?
+* What way do you think needs to change?
+* When you notice that you were lost, what were the steps you took to find a way out?
 
 
 
