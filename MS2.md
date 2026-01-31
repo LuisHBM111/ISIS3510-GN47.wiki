@@ -172,16 +172,24 @@ If there were an application with clear and detailed routes to specific classroo
 
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
-## * Interview 1:
-## * Interview 2:
+## * Map Problem:
+Following our interviews, the creation of our ideas was straightforward. We identified the need for:
+A simple application
+Fast responses
+A high-quality map
+However, we did not stop there and thought about more interesting ideas, such as:
+Restaurant recommendations
+Class organization
+Access to class information
+Recommended sites of interest
+Displaying all available libraries
+## * Tutor Problem:
 For the tutor problem the first thing we did was brainstorm all the problems we could find from tutoring nowadays. The biggest problems we found were:
 Lack of places to ask for tutors
 Lack of places to promote tutoring
 Specific classes from the university don’t have external because of the niche topic
 
 The solution we built by brainstorming ideas was a marketplace app where the student publishes what subject does he/she need help with. This goes public for all of the app users in the university (we thought it was better starting with a clos community) and tutors can make their bids of their tutoring methods and how much do they charge. Based on this the student can select which bid suits him/her better and start taking classes with this new tutor.
-
-## * Interview 3:
 
 # 7. Build one video of the solution prototype (blueprint) and describe it based on the brainstorming. Everyone must contribute to this process "You should provide evidence that all the team's members contributed, and we should be able to verify it."
 
