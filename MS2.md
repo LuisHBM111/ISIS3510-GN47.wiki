@@ -164,9 +164,7 @@ If there were an application with clear and detailed routes to specific classroo
 ### 6. The student contacts a tutor who provides targeted support and helps solve the specific exercises they were struggling with.
 
 ### 7. As a result, the student performs very well on the exam and earns a top grade (5.0).
-
-<img width="1321" height="545" alt="Screenshot 2026-01-30 at 10 40 42 PM" src="https://github.com/user-attachments/assets/7d8fa2b8-f275-4696-90de-bc23839ad275" />
-
+<img width="2556" height="802" alt="image" src="https://github.com/user-attachments/assets/f039d366-58a0-4baf-840a-9b53f1066ab1" />
 
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
