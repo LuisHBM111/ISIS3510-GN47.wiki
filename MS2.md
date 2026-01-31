@@ -4,7 +4,6 @@
 ## > Having to buy new books/material every semester and not being able to sell it later (Student MarketPlace for materials).
 ## > Not knowing where are you spending your money in your daily life (Finance and spending tracker app)
 
-# 2. You have to deliver the interview structure used for each interview. This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.). Each team member must do an interview and use the techniques learned in class and described on C1.
 
 # 2. You have to deliver the interview structure used for each interview. This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.). Each team member must do an interview and use the techniques learned in class and described on C1.
 
