@@ -174,6 +174,13 @@ If there were an application with clear and detailed routes to specific classroo
 
 ## * Interview 1:
 ## * Interview 2:
+For the tutor problem the first thing we did was brainstorm all the problems we could find from tutoring nowadays. The biggest problems we found were:
+Lack of places to ask for tutors
+Lack of places to promote tutoring
+Specific classes from the university don’t have external because of the niche topic
+
+The solution we built by brainstorming ideas was a marketplace app where the student publishes what subject does he/she need help with. This goes public for all of the app users in the university (we thought it was better starting with a clos community) and tutors can make their bids of their tutoring methods and how much do they charge. Based on this the student can select which bid suits him/her better and start taking classes with this new tutor.
+
 ## * Interview 3:
 
 # 7. Build one video of the solution prototype (blueprint) and describe it based on the brainstorming. Everyone must contribute to this process "You should provide evidence that all the team's members contributed, and we should be able to verify it."
