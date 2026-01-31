@@ -125,27 +125,28 @@
 # 5. You should deliver at least 2 Journey maps following the observational methodologies described on O1.  "You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."
 
 ## * 1 Journey maps:
-### Need arises
+### 1. Need arises
 The student does not know where a specific classroom is and has little time before their class.
 
-### 1. Searches for information
+### 2. Searches for information
 The student asks other people where the corresponding building is located.
 
-### 2. Attempts to solve the problem
+### 3. Attempts to solve the problem
 The student tries to locate the building by following the verbal directions they were given.
 
-### 3. Uses the tool
+### 4. Uses the tool
 The student looks for a general map of the university to orient themselves.
 
-### 4. Encounters obstacles
+### 5. Encounters obstacles
 The map does not clearly show the location of classrooms or detailed routes, which causes confusion.
 <img width="593" height="346" alt="mapa" src="https://github.com/user-attachments/assets/4668632d-32ec-44f9-97b9-3772e426063d" />
 As you can see in the image, the student would encounter with a low resolution map, oversaturation of buildings and too much text that does not help.
 
-### 5. Outcome
+### 6. Outcome
 The student does not find the classroom on time and arrives late to class.
 
-### 6. Final reflection
+### Final reflection
+<img width="1985" height="1048" alt="image" src="https://github.com/user-attachments/assets/39238ca0-f8fa-43f1-be9f-d3815ae54084" />
 If there were an application with clear and detailed routes to specific classrooms, the student would be able to arrive on time and reduce frustration.
 
 ## * 2 Journey maps:
