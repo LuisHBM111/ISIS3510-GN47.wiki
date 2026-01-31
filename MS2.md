@@ -3,7 +3,7 @@
 
 # 2. You have to deliver the interview structure used for each interview. This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.). Each team member must do an interview and use the techniques learned in class and described on C1.
 
-## * Interview 1 (Campus interactive map application):
+## * Interview 1:
 ### Questions
 * Interviewee presentation.
 * Have you been lost while searching something in the campus?
@@ -36,18 +36,18 @@
 
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
 
-## * Interview 1 (Campus interactive map application):
+## * Interview 1:
 ## * Interview 2:
 ## * Interview 3:
 
 # 5. You should deliver at least 2 Journey maps following the observational methodologies described on O1.  "You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."
 
-## * Interview 1 (Campus interactive map application):
+## * Interview 1:
 ## * Interview 2:
 ## * Interview 3:
 
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
-## * Interview 1 (Campus interactive map application):
+## * Interview 1:
 ## * Interview 2:
 ## * Interview 3:
