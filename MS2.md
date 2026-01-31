@@ -55,7 +55,7 @@
 * FALTA LINK
 ### Complete audio for each interview:
 * Interview 1: https://drive.google.com/file/d/1FPym1KYKvOwsUbpJsnc0OlukReVWs7A5/view?usp=sharing
-* Interview 2: FALTA LINK
+* Interview 2: https://drive.google.com/file/d/1isN3I88jBTt1xG7_01iZ_gKP740tWw6D/view?usp=sharing
 * Interview 3: FALTA LINK
 
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
