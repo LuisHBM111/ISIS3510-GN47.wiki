@@ -113,22 +113,22 @@
 ### Need arises
 The student does not know where a specific classroom is and has little time before their class.
 
-### Searches for information
+### 1. Searches for information
 The student asks other people where the corresponding building is located.
 
-### Attempts to solve the problem
+### 2. Attempts to solve the problem
 The student tries to locate the building by following the verbal directions they were given.
 
-### Uses the tool / system
+### 3. Uses the tool
 The student looks for a general map of the university to orient themselves.
 
-### Encounters obstacles
+### 4. Encounters obstacles
 The map does not clearly show the location of classrooms or detailed routes, which causes confusion.
 
-### Outcome
+### 5. Outcome
 The student does not find the classroom on time and arrives late to class.
 
-### Final reflection
+### 6. Final reflection
 If there were an application with clear and detailed routes to specific classrooms, the student would be able to arrive on time and reduce frustration.
 
 ## * 2 Journey maps:
