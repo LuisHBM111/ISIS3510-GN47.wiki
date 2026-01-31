@@ -173,11 +173,11 @@ If there were an application with clear and detailed routes to specific classroo
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
 ## * Map Problem:
-Following our interviews, the creation of our ideas was straightforward. We identified the need for:
+### Following our interviews, the creation of our ideas was straightforward. We identified the need for:
 * A simple application
 * Fast responses
 * A high-quality map
-However, we did not stop there and thought about more interesting ideas, such as:
+### However, we did not stop there and thought about more interesting ideas, such as:
 * Restaurant recommendations
 * Class organization
 * Access to class information
