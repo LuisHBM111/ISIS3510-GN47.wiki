@@ -1,2 +1,2 @@
 4 problems:
-* Campus interactive map app
+* Getting lost in the campus (Campus interactive map application)
