@@ -2,7 +2,7 @@
 * Getting lost in the campus (Campus interactive map application).
 
 2. You have to deliver the interview structure used for each interview. This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.). Each team member must do an interview and use the techniques learned in class and described on C1.
-* Interview 1 (Campus interactive map application):
+# * Interview 1 (Campus interactive map application):
 * Interview 2:
 * Interview 3:
 3. You have to deliver an interview summary. This summary should be a single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions).
