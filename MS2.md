@@ -65,7 +65,11 @@
 # 3. You have to deliver an interview summary. This summary should be a single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions).
 
 ## Interview summary
-### Summary link:
+### Summary: 
+[interviewSummary.mp3](https://github.com/user-attachments/files/24979120/interviewSummary.mp3)
+
+
+
 * FALTA LINK
 ### Complete audio for each interview:
 * Interview 1: https://drive.google.com/file/d/1FPym1KYKvOwsUbpJsnc0OlukReVWs7A5/view?usp=sharing
