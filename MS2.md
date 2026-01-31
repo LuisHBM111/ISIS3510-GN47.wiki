@@ -20,17 +20,18 @@
 * To identify the perceived causes of the problem.
 * To identify improvement opportunities from the interviewee’s perspective.
 * To understand the decision-making process when facing the problem.
-### Audio
-falta link
 
 ## * Interview 2:
 ## * Interview 3:
 
 # 3. You have to deliver an interview summary. This summary should be a single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions).
 
-## * Interview 1 (Campus interactive map application):
-## * Interview 2:
-## * Interview 3:
+## Interview summary
+### Summary link:
+### Complete audio for each interview:
+Interview 1: FALTA LINK
+Interview 2: FALTA LINK
+Interview 3: FALTA LINK
 
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
 
