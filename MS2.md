@@ -27,12 +27,18 @@
 * Have you ever had an academic problem with a subject?
 * What made this subject specifically difficult?
 * Did you try using resources such as ChatGpt to study?
+* Did you try using external tutoring to understand the subject?
+* If there was an app where you can find tutors easier would you consider using it?
+* How much would you be willing to pay for one hour of tutoring?
  
 ### Purpose of each question
 * To understand who the interviewee is and their context within the university.
 * To identify whether the interviewee has experienced the problem.
 * To identify the perceived causes of the problem.
 * To understand why other alternatives didn't work.
+* To understand why similar products didn't work.
+* To understand if there is a potential market for the app.
+* To identify the pricing the customer is willing to pay for the tutoring.
 
 ## * Interview 3:
 ### Questions
