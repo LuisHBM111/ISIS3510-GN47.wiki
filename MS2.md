@@ -23,7 +23,16 @@
 
 ## * Interview 2:
 ### Questions
+* Interviewee presentation.
+* Have you ever had an academic problem with a subject?
+* What made this subject specifically difficult?
+* Did you try using resources such as ChatGpt to study?
+ 
 ### Purpose of each question
+* To understand who the interviewee is and their context within the university.
+* To identify whether the interviewee has experienced the problem.
+* To identify the perceived causes of the problem.
+* To understand why other alternatives didn't work.
 
 ## * Interview 3:
 ### Questions
