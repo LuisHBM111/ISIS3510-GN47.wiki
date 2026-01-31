@@ -150,6 +150,20 @@ If there were an application with clear and detailed routes to specific classroo
 
 ## * 2 Journey maps:
 
+### 1. The student struggles to understand a specific topic covered in class.
+
+### 2. They ask friends for help, but their peers either did not understand the topic either or are unavailable at the moment.
+
+### 3. The student turns to ChatGPT for assistance but finds explanations that feel disconnected from classroom logic or differ from the methods taught by the professor.
+
+### 4. They search online, especially on Google and YouTube, to learn more about the topic.
+
+### 5. They find videos that clarify several doubts; however, the explanations remain too general and lack focus on the exact type of exercises required.
+
+### 6. The student contacts a tutor who provides targeted support and helps solve the specific exercises they were struggling with.
+
+### 7. As a result, the student performs very well on the exam and earns a top grade (5.0).
+
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
 ## * Interview 1:
