@@ -174,15 +174,16 @@ If there were an application with clear and detailed routes to specific classroo
 
 ## * Map Problem:
 Following our interviews, the creation of our ideas was straightforward. We identified the need for:
-A simple application
-Fast responses
-A high-quality map
+* A simple application
+* Fast responses
+* A high-quality map
 However, we did not stop there and thought about more interesting ideas, such as:
-Restaurant recommendations
-Class organization
-Access to class information
-Recommended sites of interest
-Displaying all available libraries
+* Restaurant recommendations
+* Class organization
+* Access to class information
+* Recommended sites of interest
+* Displaying all available libraries
+
 ## * Tutor Problem:
 For the tutor problem the first thing we did was brainstorm all the problems we could find from tutoring nowadays. The biggest problems we found were:
 Lack of places to ask for tutors
