@@ -28,8 +28,24 @@ falta link
 
 # 3. You have to deliver an interview summary. This summary should be a single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions).
 
+## * Interview 1 (Campus interactive map application):
+## * Interview 2:
+## * Interview 3:
+
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
+
+## * Interview 1 (Campus interactive map application):
+## * Interview 2:
+## * Interview 3:
 
 # 5. You should deliver at least 2 Journey maps following the observational methodologies described on O1.  "You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."
 
+## * Interview 1 (Campus interactive map application):
+## * Interview 2:
+## * Interview 3:
+
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
+
+## * Interview 1 (Campus interactive map application):
+## * Interview 2:
+## * Interview 3:
