@@ -50,18 +50,18 @@
 ### Situation 2
 * Who? Student of Universidad de los Andes.
 * What? The student is trying to find a classroom located in an unfamiliar building.
-* How?
-* Why?
+* How? The student feels confused and insecure while walking around the campus, stopping frequently to ask for directions.
+* Why? The student is not familiar with the campus layout, and existing maps focus on buildings rather than specific classrooms.
 ### Situation 3
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? The student needs to move quickly between two classes located in distant buildings.
+* How? The student feels rushed and frustrated due to the lack of clear guidance on the fastest route.
+* Why? There is no system that provides optimized routes between classrooms based on time constraints.
 ### Situation 4
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? The student arrives at the correct building but cannot locate the exact classroom.
+* How? The student feels nervous and disoriented while walking through hallways and different floors.
+* Why? There is insufficient signage inside buildings, and no digital tool offers step-by-step guidance to specific classrooms.
 
 ## * Interview 2:
 ### Situation 1
