@@ -72,7 +72,7 @@ https://github.com/user-attachments/assets/1ceadf17-5975-48e0-9ec2-4b2d0b3c1fbf
 ### Complete audio for each interview:
 * Interview 1: https://drive.google.com/file/d/1FPym1KYKvOwsUbpJsnc0OlukReVWs7A5/view?usp=sharing
 * Interview 2: https://drive.google.com/file/d/1isN3I88jBTt1xG7_01iZ_gKP740tWw6D/view?usp=sharing
-* Interview 3: FALTA LINK
+* Interview 3: https://drive.google.com/file/d/19ipT_6JfQ_dfWea2xeZF8PzGaMQ-rGLQ/view?usp=sharing
 
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
 
