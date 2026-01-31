@@ -28,6 +28,24 @@
 ## * Interview 2:
 ### Questions
 * Interviewee presentation.
+* When you first arrived on campus, did you find it easy or difficult to find your way around? Why?
+* Have you ever gotten lost or struggled to find a building, classroom, or service? Can you describe that experience?
+* How do you usually find places to eat, study, or relax on campus?
+* Do you find the maps and signs on campus clear and sufficient? Why?
+* Do you think improving information about locations and routes would make your life on campus easier? How?
+
+ 
+### Purpose of each question
+* To understand who the interviewee is and their context within the university.
+* To identify whether orientation is a real problem and what makes it difficult.
+* To obtain real examples of navigation problems.
+* To understand current methods and whether they are efficient.
+* To evaluate the effectiveness of the current signage.
+* To understand the perceived value and benefits.
+
+## * Interview 3:
+### Questions
+* Interviewee presentation.
 * Have you ever had an academic problem with a subject?
 * What made this subject specifically difficult?
 * Did you try using resources such as ChatGpt to study?
@@ -43,10 +61,6 @@
 * To understand why similar products didn't work.
 * To understand if there is a potential market for the app.
 * To identify the pricing the customer is willing to pay for the tutoring.
-
-## * Interview 3:
-### Questions
-### Purpose of each question
 
 # 3. You have to deliver an interview summary. This summary should be a single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions).
 
