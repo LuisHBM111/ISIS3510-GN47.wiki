@@ -22,7 +22,12 @@
 * To understand the decision-making process when facing the problem.
 
 ## * Interview 2:
+### Questions
+### Purpose of each question
+
 ## * Interview 3:
+### Questions
+### Purpose of each question
 
 # 3. You have to deliver an interview summary. This summary should be a single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions).
 
