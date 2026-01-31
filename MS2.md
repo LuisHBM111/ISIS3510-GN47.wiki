@@ -174,6 +174,6 @@ If there were an application with clear and detailed routes to specific classroo
 
 # 7. Build one video of the solution prototype (blueprint) and describe it based on the brainstorming. Everyone must contribute to this process "You should provide evidence that all the team's members contributed, and we should be able to verify it."
 
-## Video link:
+### Video link:
 
 
