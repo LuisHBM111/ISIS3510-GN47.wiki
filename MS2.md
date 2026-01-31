@@ -146,7 +146,7 @@ As you can see in the image, the student would encounter with a low resolution m
 The student does not find the classroom on time and arrives late to class.
 
 ### Final result
-<img width="2847" height="1503" alt="image" src="https://github.com/user-attachments/assets/55887b52-8223-411d-8de4-b3d11ace2b37" />
+<img width="1678" height="504" alt="image" src="https://github.com/user-attachments/assets/f3f225fb-f7ac-4f93-b188-fcb9c56a1292" />
 If there were an application with clear and detailed routes to specific classrooms, the student would be able to arrive on time and reduce frustration.
 
 ## * 2 Journey maps:
