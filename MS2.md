@@ -1,1 +1,1 @@
-falta todo
+1. You have to list the 4 problems that you selected, in O1, in the wiki. If you do not deliver this, your deliverable will not be graded.
