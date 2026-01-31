@@ -164,6 +164,9 @@ If there were an application with clear and detailed routes to specific classroo
 
 ### 7. As a result, the student performs very well on the exam and earns a top grade (5.0).
 
+<img width="1321" height="545" alt="Screenshot 2026-01-30 at 10 40 42 PM" src="https://github.com/user-attachments/assets/7d8fa2b8-f275-4696-90de-bc23839ad275" />
+
+
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
 ## * Interview 1:
