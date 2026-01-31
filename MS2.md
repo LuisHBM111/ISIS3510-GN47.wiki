@@ -139,7 +139,7 @@ The student looks for a general map of the university to orient themselves.
 
 ### 5. Encounters obstacles
 The map does not clearly show the location of classrooms or detailed routes, which causes confusion.
-<img width="593" height="346" alt="mapa" src="https://github.com/user-attachments/assets/4668632d-32ec-44f9-97b9-3772e426063d" />
+<img width="1678" height="346" alt="mapa" src="https://github.com/user-attachments/assets/4668632d-32ec-44f9-97b9-3772e426063d" />
 As you can see in the image, the student would encounter with a low resolution map, oversaturation of buildings and too much text that does not help.
 
 ### 6. Outcome
