@@ -79,28 +79,6 @@ https://github.com/user-attachments/assets/1ceadf17-5975-48e0-9ec2-4b2d0b3c1fbf
 ## * Interview 1:
 ### Situation 1
 * Who? Student of Universidad de los Andes.
-* What? The student does not know how to get to their next class.
-* How? The student feels stressed and anxious because time is limited and they are not finding a clear solution.
-* Why? The directions given by other people are confusing, and the map available does not clearly indicate specific classrooms.
-### Situation 2
-* Who? Student of Universidad de los Andes.
-* What? The student is trying to find a classroom located in an unfamiliar building.
-* How? The student feels confused and insecure while walking around the campus, stopping frequently to ask for directions.
-* Why? The student is not familiar with the campus layout, and existing maps focus on buildings rather than specific classrooms.
-### Situation 3
-* Who? Student of Universidad de los Andes.
-* What? The student needs to move quickly between two classes located in distant buildings.
-* How? The student feels rushed and frustrated due to the lack of clear guidance on the fastest route.
-* Why? There is no system that provides optimized routes between classrooms based on time constraints.
-### Situation 4
-* Who? Student of Universidad de los Andes.
-* What? The student arrives at the correct building but cannot locate the exact classroom.
-* How? The student feels nervous and disoriented while walking through hallways and different floors.
-* Why? There is insufficient signage inside buildings, and no digital tool offers step-by-step guidance to specific classrooms.
-
-## * Interview 2:
-### Situation 1
-* Who? Student of Universidad de los Andes.
 * What? Asks friends for help before asking professors.
 * How? In an informal way, looking for quick answers. Does not need a full one-hour explanation, only help with one or a few exercises.
 * Why? it feels less intimidating, and friends may have already understood that specific topic.
@@ -120,27 +98,52 @@ https://github.com/user-attachments/assets/1ceadf17-5975-48e0-9ec2-4b2d0b3c1fbf
 * How? Clearly identifies and requests support only for the concepts they do not understand.
 * Why? Has limited time availability and already understands most of the material.
 
+## * Interview 2:
+### Situation 1
+* Who? Student of Universidad de los Andes.
+* What? Tries to find a good restaurant to have lunch in the campus 
+* How? Asks an older friend for recommendations
+* Why? Her friend knows good restaurants and places in campus because she has been there for more time
+### Situation 2
+* Who? Student of Universidad de los Andes.
+* What? Looks for the building in which she has a class 
+* How? Uses the map and asks a security person of the University
+* Why? In the induction week she was given a map which included the names of the buildings and their location
+### Situation 3
+* Who? Student of Universidad de los Andes.
+* What? Tríes to look for her advissor profesor's office
+* How? Sends the professor an email asking them for the Location of their office
+* Why? There is no information online about this
+### Situation 4
+* Who? Student of Universidad de los Andes.
+* What? Knew after several semesters that there mas a sleeping and resting Room inside the campus
+* How? A friend told her, but she Gad never Heard of that before
+* Why? No one showed that Room to her during the tour in the induction week 
+
+
+
 ## * Interview 3:
 ### Situation 1
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? The student does not know how to get to their next class.
+* How? The student feels stressed and anxious because time is limited and they are not finding a clear solution.
+* Why? The directions given by other people are confusing, and the map available does not clearly indicate specific classrooms.
 ### Situation 2
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? The student is trying to find a classroom located in an unfamiliar building.
+* How? The student feels confused and insecure while walking around the campus, stopping frequently to ask for directions.
+* Why? The student is not familiar with the campus layout, and existing maps focus on buildings rather than specific classrooms.
 ### Situation 3
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? The student needs to move quickly between two classes located in distant buildings.
+* How? The student feels rushed and frustrated due to the lack of clear guidance on the fastest route.
+* Why? There is no system that provides optimized routes between classrooms based on time constraints.
 ### Situation 4
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? The student arrives at the correct building but cannot locate the exact classroom.
+* How? The student feels nervous and disoriented while walking through hallways and different floors.
+* Why? There is insufficient signage inside buildings, and no digital tool offers step-by-step guidance to specific classrooms.
+
 
 # 5. You should deliver at least 2 Journey maps following the observational methodologies described on O1.  "You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."
 
