@@ -37,8 +37,70 @@
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
 
 ## * Interview 1:
+### Situation 1
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 2
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 3
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 4
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+
 ## * Interview 2:
+### Situation 1
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 2
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 3
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 4
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+
 ## * Interview 3:
+### Situation 1
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 2
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 3
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
+### Situation 4
+* Who?  Student of Universidad de los Andes.
+* What?
+* How?
+* Why?
 
 # 5. You should deliver at least 2 Journey maps following the observational methodologies described on O1.  "You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."
 
