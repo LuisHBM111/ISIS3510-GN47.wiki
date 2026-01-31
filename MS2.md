@@ -13,13 +13,13 @@
 * What way do you think needs to change?
 * When you notice that you were lost, what were the steps you took to find a way out?
 ### Purpose of each question
-* Interviewee presentation.
-* Have you been lost while searching something in the campus?
-* Have you ever not know where a classroom is?
-* How were you able to know where to go?
-* Why do you think, someone can get lost in the campus?
-* What way do you think needs to change?
-* When you notice that you were lost, what were the steps you took to find a way out?
+* To understand who the interviewee is and their context within the university.
+* To identify whether the interviewee has experienced the problem.
+* To confirm if the problem occurs specifically with finding classrooms.
+* To understand the actions and strategies used to solve the problem.
+* To identify the perceived causes of the problem.
+* To identify improvement opportunities from the interviewee’s perspective.
+* To understand the decision-making process when facing the problem.
 ### Audio
 falta link
 
