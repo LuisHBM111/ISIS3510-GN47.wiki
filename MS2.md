@@ -66,11 +66,9 @@
 
 ## Interview summary
 ### Summary: 
-[interviewSummary.mp3](https://github.com/user-attachments/files/24979120/interviewSummary.mp3)
 
+https://github.com/user-attachments/assets/1ceadf17-5975-48e0-9ec2-4b2d0b3c1fbf
 
-
-* FALTA LINK
 ### Complete audio for each interview:
 * Interview 1: https://drive.google.com/file/d/1FPym1KYKvOwsUbpJsnc0OlukReVWs7A5/view?usp=sharing
 * Interview 2: https://drive.google.com/file/d/1isN3I88jBTt1xG7_01iZ_gKP740tWw6D/view?usp=sharing
