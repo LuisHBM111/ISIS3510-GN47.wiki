@@ -109,9 +109,29 @@
 
 # 5. You should deliver at least 2 Journey maps following the observational methodologies described on O1.  "You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."
 
-## * Interview 1:
-## * Interview 2:
-## * Interview 3:
+## * 1 Journey maps:
+### Need arises
+The student does not know where a specific classroom is and has little time before their class.
+
+### Searches for information
+The student asks other people where the corresponding building is located.
+
+### Attempts to solve the problem
+The student tries to locate the building by following the verbal directions they were given.
+
+### Uses the tool / system
+The student looks for a general map of the university to orient themselves.
+
+### Encounters obstacles
+The map does not clearly show the location of classrooms or detailed routes, which causes confusion.
+
+### Outcome
+The student does not find the classroom on time and arrives late to class.
+
+### Final reflection
+If there were an application with clear and detailed routes to specific classrooms, the student would be able to arrive on time and reduce frustration.
+
+## * 2 Journey maps:
 
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
 
