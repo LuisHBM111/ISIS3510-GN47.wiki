@@ -2,10 +2,28 @@
 ## > Getting lost in the campus (Campus interactive map application).
 
 # 2. You have to deliver the interview structure used for each interview. This structure should include at least all the questions made in the interviews and the purpose of each question (e.g., get to know the interviewee, get more details of the problem that the person is facing, etc.). Each team member must do an interview and use the techniques learned in class and described on C1.
+
 ## * Interview 1 (Campus interactive map application):
+### Questions
+Interviewee presentation.
+Have you been lost while searching something in the campus?
+Have you ever not know where a classroom is?
+How were you able to know where to go?
+Why do you think, someone can get lost in the campus?
+What way do you think needs to change?
+When you notice that you were lost, what were the steps you took to find a way out?
+
+
+
+
+
 ## * Interview 2:
 ## * Interview 3:
+
 # 3. You have to deliver an interview summary. This summary should be a single audio that contains the most relevant audio segments of each interview. This summary should be at a max 5 minutes long. In addition, for each interview, an audio file/complete transcript is linked in the wiki (these audio files do not have length restrictions).
+
 # 4. You have to identify 4 complete situations for each interview. You should guide yourself in this process by the guidelines detailed on O1, which refer to: "What", "How", "Why" methodology.
+
 # 5. You should deliver at least 2 Journey maps following the observational methodologies described on O1.  "You should include images, photos, sketches. The journey maps reflect the data collected on the interviews."
+
 # 6. Describe the performed brainstorming process (C2) and the solution(s) that came from it. Please, detail the procedure followed in order to derive the mentioned solutions.  "The solutions should be based on the situations, journey maps, and interviews detailed on the delivered report."
