@@ -81,24 +81,24 @@
 ## * Interview 2:
 ### Situation 1
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? Asks friends for help before asking professors.
+* How? In an informal way, looking for quick answers. Does not need a full one-hour explanation, only help with one or a few exercises.
+* Why? it feels less intimidating, and friends may have already understood that specific topic.
 ### Situation 2
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? Avoids formal tutoring sessions.
+* How? Experiences pressure and discomfort in formal academic support environments.
+* Why? Does not want to “look bad” or appear as if they do not understand the subject.
 ### Situation 3
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? Helps classmates without charging money.
+* How? Acts collaboratively, opens Zoom sessions to explain topics to peers and helps during free time between classes.
+* Why? Teaching others reinforces their own knowledge, and they genuinely enjoy helping.
 ### Situation 4
 * Who? Student of Universidad de los Andes.
-* What?
-* How?
-* Why?
+* What? Needs help with very specific topics rather than long, general courses such as group tutoring before exams.
+* How? Clearly identifies and requests support only for the concepts they do not understand.
+* Why? Has limited time availability and already understands most of the material.
 
 ## * Interview 3:
 ### Situation 1
