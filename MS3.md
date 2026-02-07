@@ -50,4 +50,10 @@
 ### Description:
 * aasdasdsadsadsadsa
 
+## 2 Persona (Juan):
+<img width="1521" height="1636" alt="Untitled Diagram drawio(1)" src="https://github.com/user-attachments/assets/f65c1f6b-6cf8-40fc-bd07-74015daac3a7" />
+
+### Description:
+* aasdasdsadsadsadsa
+
 # 5. You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
