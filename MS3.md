@@ -1,5 +1,19 @@
 # 1. You must deliver a thorough explanation and evidence of your brainstorming process. You must describe your process and list the ideas derived from it. Include evidence (e.g., screenshots) of this task and apply the concepts taught in class.
+## Brainstorm:
+<img width="1024" height="1051" alt="image" src="https://github.com/user-attachments/assets/cda806b0-b0f8-4d09-b4d6-af6cc044c129" />
+
 # 2. You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class
+Voting:
+* We each had three votes.
+<img width="901" height="937" alt="image" src="https://github.com/user-attachments/assets/988c90f2-b440-432d-8381-98c048b265b2" />
+* At the end, we ended with this podium:
+1. Schedule-based routing: the app automatically shows the route to your next class.
+2. Multilingual mode with instant translation of building names and directions.
+2. University map with all the important places on the campus.
+2. AR navigation using the phone camera to display arrows on the floor.
+* So we decided to ranked them depending on the following questions.
+
+
 # 3. You must deliver 3 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course
 
 ## María:
