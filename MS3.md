@@ -6,7 +6,15 @@
 <img width="739" height="1021" alt="image" src="https://github.com/user-attachments/assets/29ddb6a2-72ed-469e-a66e-7a88d47d8672" />
 
 ### Pains:
+* Getting late to class
+* Having to ask every time she feels lost
+* There is a lack of maps and indications
+* Available maps are complicated
 ### Gains:
+* Getting to her class
+* Get to know the campus
+* To not feel lost or alone
+* Understand how to navigate through the campus
 ## Jose:
 <img width="735" height="1030" alt="image" src="https://github.com/user-attachments/assets/4eec148e-e499-44a8-899b-ea0ab4376255" />
 
