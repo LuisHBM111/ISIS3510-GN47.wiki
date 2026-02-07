@@ -48,7 +48,7 @@
 <img width="1521" height="1636" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/bdd22ba6-7cd1-4510-9a78-82a05f0f954d" />
 
 ### Description:
-* aasdasdsadsadsadsa
+* María is a freshman student, she represents the cluster of freshman students who doesn't know much about the campus, especially those who feel that the university’s navigation solutions are not enough. They want to arrive on time to class and visit the best places on campus.
 
 ## 2 Persona (Juan):
 <img width="1521" height="1636" alt="Untitled Diagram drawio(1)" src="https://github.com/user-attachments/assets/f65c1f6b-6cf8-40fc-bd07-74015daac3a7" />
