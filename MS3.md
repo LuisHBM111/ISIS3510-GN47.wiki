@@ -54,6 +54,6 @@
 <img width="1521" height="1636" alt="Untitled Diagram drawio(1)" src="https://github.com/user-attachments/assets/f65c1f6b-6cf8-40fc-bd07-74015daac3a7" />
 
 ### Description:
-* aasdasdsadsadsadsa
+* Juan is an exchange student. He represents international students who are not familiar with Colombian Spanish. They come here to experience the culture and are curious about everything around campus. They want an internationalized app so they don’t have to depend only on Spanish to get to know the university.
 
 # 5. You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
