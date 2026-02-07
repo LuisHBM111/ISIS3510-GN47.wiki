@@ -19,6 +19,11 @@ Following Design Thinking Ideate principles, we prioritized quantity over qualit
 
 ### Because a lot of them had 2 votes, we decided to ranked them depending on the following questions.
 
+### We also tried using PAS to get a more concrete idea.
+
+### Conclusion.
+
+Thanks to the strategies, we decided that our app is going to focus on 'Schedule-based routing: the app automatically shows the route to your next class.' but the other wants may be an extra functionality to make a better user experience and improve usability.
 
 # 3. You must deliver 3 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course
 
