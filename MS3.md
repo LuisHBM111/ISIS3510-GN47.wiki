@@ -4,7 +4,7 @@
 
 ### Explanation:
 
-Following Design Thinking “Ideate” principles, we prioritize quantity over quality via the brainstorm strategy, no se.
+Following Design Thinking Ideate principles, we prioritized quantity over quality during our brainstorming session. We allowed our imagination to explore any possible solution without limitations, focusing on solving the problem rather than restricting ourselves to mobile app ideas.
 
 # 2. You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class
 ### Voting:
