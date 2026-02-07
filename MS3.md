@@ -7,7 +7,7 @@
 * We each had three votes.
 <img width="901" height="937" alt="image" src="https://github.com/user-attachments/assets/988c90f2-b440-432d-8381-98c048b265b2" />
 
-* At the end, we ended with this podium:
+### At the end, we ended with this podium:
 1. Schedule-based routing: the app automatically shows the route to your next class.
 2. Multilingual mode with instant translation of building names and directions.
 2. University map with all the important places on the campus.
