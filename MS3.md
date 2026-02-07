@@ -7,6 +7,7 @@
 ### Gains:
 ## Jose:
 <img width="735" height="1030" alt="image" src="https://github.com/user-attachments/assets/4eec148e-e499-44a8-899b-ea0ab4376255" />
+
 ### Pains:
 ### Gains:
 ## Alejandra:
