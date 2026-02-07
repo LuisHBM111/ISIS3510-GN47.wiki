@@ -43,4 +43,11 @@
 * She wants directions in her own language.
 
 # 4. You must identify 2 personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course
+
+## 1 Persona (María):
+<img width="1521" height="1636" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/bdd22ba6-7cd1-4510-9a78-82a05f0f954d" />
+
+### Description:
+* aasdasdsadsadsadsa
+
 # 5. You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
