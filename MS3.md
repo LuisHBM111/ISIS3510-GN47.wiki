@@ -3,7 +3,7 @@
 <img width="1024" height="1051" alt="image" src="https://github.com/user-attachments/assets/cda806b0-b0f8-4d09-b4d6-af6cc044c129" />
 
 # 2. You must explain the decision process based on what you have learned to select one idea (i.e., converge and divergence strategies). Include the process that you used to choose the idea for the semester. It must be clear that you used one of the techniques taught in class
-Voting:
+## Voting:
 * We each had three votes.
 <img width="901" height="937" alt="image" src="https://github.com/user-attachments/assets/988c90f2-b440-432d-8381-98c048b265b2" />
 * At the end, we ended with this podium:
