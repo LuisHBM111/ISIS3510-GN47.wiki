@@ -3,7 +3,7 @@
 # 3. You must deliver 3 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course
 
 ## María:
-<img width="1119" height="1558" alt="image" src="https://github.com/user-attachments/assets/02a7dd9f-ec88-4489-98ec-44899dc5cdf2" />
+<img width="739" height="1021" alt="image" src="https://github.com/user-attachments/assets/29ddb6a2-72ed-469e-a66e-7a88d47d8672" />
 
 ### Pains:
 ### Gains:
