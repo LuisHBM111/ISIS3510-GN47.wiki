@@ -11,7 +11,11 @@
 <img width="735" height="1030" alt="image" src="https://github.com/user-attachments/assets/4eec148e-e499-44a8-899b-ea0ab4376255" />
 
 ### Pains:
+* Bad maps and signaling
+* Does not know where to start
 ### Gains:
+* A map or a simpler way to understand the campus
+* A way to get to know the campus
 ## Alejandra:
 ### Pains:
 ### Gains:
