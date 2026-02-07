@@ -6,7 +6,7 @@
 <img width="739" height="1021" alt="image" src="https://github.com/user-attachments/assets/29ddb6a2-72ed-469e-a66e-7a88d47d8672" />
 
 ### Who?:
-* 
+* 16-20 freshman student of the Andes University
 ### Pains:
 * Getting late to class
 * Having to ask every time she feels lost
@@ -22,7 +22,7 @@
 <img width="735" height="1030" alt="image" src="https://github.com/user-attachments/assets/4eec148e-e499-44a8-899b-ea0ab4376255" />
 
 ### Who?:
-* 
+* 20-25 old student of the Andes University
 ### Pains:
 * Bad maps and signaling
 * Does not know where to start
@@ -34,7 +34,7 @@
 <img width="736" height="1033" alt="image" src="https://github.com/user-attachments/assets/32163da0-8aa8-4390-a2b9-f6daf2c81014" />
 
 ### Who?:
-* 
+* 20-25 Exchange student of the Andes University
 ### Pains:
 * She doesn’t understand directions well because she doesn’t speak Spanish fluently.
 * The university doesn’t provide clear support for finding buildings.
