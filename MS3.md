@@ -5,6 +5,8 @@
 ## María:
 <img width="739" height="1021" alt="image" src="https://github.com/user-attachments/assets/29ddb6a2-72ed-469e-a66e-7a88d47d8672" />
 
+### Who?:
+* 
 ### Pains:
 * Getting late to class
 * Having to ask every time she feels lost
@@ -15,18 +17,30 @@
 * Get to know the campus
 * To not feel lost or alone
 * Understand how to navigate through the campus
+
 ## Jose:
 <img width="735" height="1030" alt="image" src="https://github.com/user-attachments/assets/4eec148e-e499-44a8-899b-ea0ab4376255" />
 
+### Who?:
+* 
 ### Pains:
 * Bad maps and signaling
 * Does not know where to start
 ### Gains:
 * A map or a simpler way to understand the campus
 * A way to get to know the campus
+
 ## Alejandra:
+<img width="736" height="1033" alt="image" src="https://github.com/user-attachments/assets/32163da0-8aa8-4390-a2b9-f6daf2c81014" />
+
+### Who?:
+* 
 ### Pains:
+* She doesn’t understand directions well because she doesn’t speak Spanish fluently.
+* The university doesn’t provide clear support for finding buildings.
 ### Gains:
+* She wants to feel guided even when she’s alone.
+* She wants directions in her own language.
 
 # 4. You must identify 2 personas following the guidelines explained in the C2 workshop. Describe each one of them. You must use the template provided by the course
 # 5. You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved.
