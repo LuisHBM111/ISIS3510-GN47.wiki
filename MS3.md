@@ -28,11 +28,20 @@ Following Design Thinking Ideate principles, we prioritized quantity over qualit
 
 1. Schedule-based routing:
 * Problem: “I often arrive late to class because I don’t know where my next classroom is or how long it will take me to get there.”
-* Alternatives: 
-* Solution: 
+* Alternatives: “I check my schedule on Banner, look for the building acronyms, ask people for directions, or try to find a general campus map.”
+* Solution: An app that connects to your class schedule and automatically shows the fastest route to your next class, including reminders when it’s time to leave.
 2. Multilingual app:
+* Problem: “I don’t understand directions or building names because everything is in Spanish.”
+* Alternatives: “I ask strangers for help, try to translate signs manually, or follow others hoping they are going to the same place.”
+* Solution: A multilingual navigation mode that instantly translates building names and directions into the user’s preferred language.
 3. University map:
+* Problem: “I don’t know where important places like libraries, restaurants, or offices are on campus.”
+* Alternatives: “I walk around randomly, ask people, or search for outdated maps online.”
+* Solution: A centralized interactive campus map showing all important locations with descriptions and clear directions.
 4. AR navigation:
+* Problem: “Traditional maps confuse me, especially inside buildings or in complex areas.”
+* Alternatives: “I stop walking to check the map, guess the direction, or ask for help.”
+* Solution: An AR navigation feature that uses the phone camera to display arrows on the floor and guide users in real time.
 
 ### Conclusion.
 
