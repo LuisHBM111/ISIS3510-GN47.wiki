@@ -12,7 +12,8 @@
 2. Multilingual mode with instant translation of building names and directions.
 2. University map with all the important places on the campus.
 2. AR navigation using the phone camera to display arrows on the floor.
-* So we decided to ranked them depending on the following questions.
+
+### Because a lot of them had 2 votes, we decided to ranked them depending on the following questions.
 
 
 # 3. You must deliver 3 empathy maps. Remember that each empathy map should correspond to a different prospective user. You should answer each question from the template accordingly and relate it to the prospective users. You must use the template provided by the course
