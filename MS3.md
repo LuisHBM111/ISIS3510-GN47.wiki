@@ -14,12 +14,25 @@ Following Design Thinking Ideate principles, we prioritized quantity over qualit
 ### At the end, we ended with this podium:
 1. Schedule-based routing: the app automatically shows the route to your next class.
 2. Multilingual mode with instant translation of building names and directions.
-2. University map with all the important places on the campus.
-2. AR navigation using the phone camera to display arrows on the floor.
+3. University map with all the important places on the campus.
+4. AR navigation using the phone camera to display arrows on the floor.
 
 ### Because a lot of them had 2 votes, we decided to ranked them depending on the following questions.
 
+* Which one is the most desirable? = Schedule-based routing
+* Which one is the most feasible? = Multilingual app
+* Which one is the most viable? = University map
+* Which one is the most impactful? = Schedule-based routing
+
 ### We also tried using PAS to get a more concrete idea.
+
+1. Schedule-based routing:
+* Problem: “I often arrive late to class because I don’t know where my next classroom is or how long it will take me to get there.”
+* Alternatives: 
+* Solution: 
+2. Multilingual app:
+3. University map:
+4. AR navigation:
 
 ### Conclusion.
 
