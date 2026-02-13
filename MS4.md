@@ -7,9 +7,10 @@
 # 4. You have to provide a Context Canvas for the selected problem.
 
 # 5. You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows
-    Type 1 question: What app code functionality or area causes the most crashes? 
+    1. Type 1 question: What app code functionality or area causes the most crashes? 
+Justification: This is a type one question because it is designed to help the developer understand the performance of the app via the telemetry. In this case the question is focused on understanding what area of the app causes the most crashes. By this, the developers can try and fix code bugs or improve performance
 
-    Type 2 question: What is the best route to get from point A to point B? 
+    2. Type 2 question: What is the best route to get from point A to point B? 
 
 A: Your own position, a classroom or a building of the university. 
 
@@ -29,7 +30,7 @@ Will the answer be presented to the final user (as a reminder, notification, ico
 
 Does the answer try to help/guide/remind to the user something? ✅ 
 
-    Type 2 question: Given my current schedule and time, what is my next class? 
+    3. Type 2 question: Given my current schedule and time, what is my next class? 
 
 Justification:  
 
@@ -45,7 +46,7 @@ Will the answer be presented to the final user (as a reminder, notification, ico
 
 Does the answer try to help/guide/remind to the user something? ✅ 
 
-    Type 2 question: Which restaurants have the best X near building C of the campus? 
+    4. Type 2 question: Which restaurants have the best X near building C of the campus? 
 
 X: Food, price or rating. 
 
@@ -65,7 +66,7 @@ Will the answer be presented to the final user (as a reminder, notification, ico
 
 Does the answer try to help/guide/remind to the user something? ✅ 
 
-    Type 2 question: What are the real-time augmented reality directions from location A to location B? 
+    5. Type 2 question: What are the real-time augmented reality directions from location A to location B? 
 
 A: Your own position, a classroom or a building of the university. 
 
@@ -85,7 +86,7 @@ Will the answer be presented to the final user (as a reminder, notification, ico
 
 Does the answer try to help/guide/remind to the user something? ✅ 
 
-    Type 3 question: Which core functionalities are the least used in the interactive map app?   
+    6. Type 3 question: Which core functionalities are the least used in the interactive map app?   
 
 Justification:  
 
@@ -97,7 +98,7 @@ Does the answer have an impact in adding/removing/updating a feature/functionali
 
  
 
-    Type 3 question: How long is it taking the user to translate what someone else is saying against the google translate app?  
+    7. Type 3 question: How long is it taking the user to translate what someone else is saying against the google translate app?  
 
 Justification: 
 
@@ -109,7 +110,7 @@ Does the answer have an impact in adding/removing/updating a feature/functionali
 
  
 
-    Type 3 question: Which functionalities are also available in other apps?  
+    8. Type 3 question: Which functionalities are also available in other apps?  
 
 Justification:  
 
@@ -121,13 +122,13 @@ Does the answer have an impact in adding/removing/updating a feature/functionali
 
  
 
-    Type 4 question: We are a business that could potentially collect data from the schedules and geographical locations of our users. What are the most frequented places/buildings at lunch time ? 
+    9. Type 4 question: We are a business that could potentially collect data from the schedules and geographical locations of our users. What are the most frequented places/buildings at lunch time ? 
 
  
 
 Justification: This is a type 4 question because we are focusing on the benefits of data collection. We are asking ourselves how we can profit from this with a third-party company. 
 
-    Type 5 question: Our revenue plan is based mainly on selling user information to third parties (e.g. restaurants) and advertising businesses near campus to the users. What is the most efficient place to advertise in terms of clicks in our app? 
+    10. Type 5 question: Our revenue plan is based mainly on selling user information to third parties (e.g. restaurants) and advertising businesses near campus to the users. What is the most efficient place to advertise in terms of clicks in our app? 
 
  
 
