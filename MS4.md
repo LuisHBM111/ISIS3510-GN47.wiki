@@ -7,6 +7,7 @@
 # 4. You have to provide a Context Canvas for the selected problem.
 
 # 5. You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows
+1. Type 1 question: What app code functionality or area causes the most crashes? 
 
 # 6. You must provide a VD Map. It must display all the 10 business questions (previously defined). The data sources used must be obtainable through the designed solution or must be publicly available
 
