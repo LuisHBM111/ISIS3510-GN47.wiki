@@ -2,7 +2,7 @@
 **Problem:**
 The problem selected by our group is getting lost on campus and not knowing where to go for your next class or which one is the fastest route.
 
-**Solutions**
+**Solution**
 The solution proposed is a navigation app that based on your schedule can show how to get from point A to point B the fastest way possible
 
 # 2. You have to add 1 extra persona (It must be an analytics persona) for the problem. An analytic persona is different from a perspective user.
