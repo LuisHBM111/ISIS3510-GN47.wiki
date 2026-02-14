@@ -10,15 +10,21 @@ We are Team 47 and we are developing a navigation app that based on your schedul
 # 3. You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. It must have at least YX PAS.
 
 ## PAS 1:
-### Problem:
+### Problem: 
+Even when students know which building they need to go to, they often struggle to understand traditional maps or written directions. Interpreting arrows on a screen or static paths can be confusing, especially for first-time students. This causes hesitation, wrong turns, and unnecessary stress.
 ### Alternative:
+Students rely on standard 2D maps with lines and pins, verbal directions from other, Trial-and-error or constantly checking their phones.
 ### Solution:
+Our app uses Augmented Reality to display real-time directions directly through the phone camera.
 
 ## PAS 2:
-### Problem: Students often don’t know the exact location of their next classroom, especially on our large campuses.
+### Problem: 
+Students often don’t know the exact location of their next classroom, especially on our large campuses.
 When they are short on time, they get stressed, arrive late and miss the beginning of class because they take inefficient routes or get lost.
-### Alternative: Students try to solve this by asking other students or staff for directions, using general map apps that don’t show classroom-level navigation, memorizing routes after repeated mistakes or checking campus maps directions.
-### Solution: Our mobile app connects directly to the student’s class schedule and automatically shows the fastest route to their next class in real time.
+### Alternative: 
+Students try to solve this by asking other students or staff for directions, using general map apps that don’t show classroom-level navigation, memorizing routes after repeated mistakes or checking campus maps directions.
+### Solution: 
+Our mobile app connects directly to the student’s class schedule and automatically shows the fastest route to their next class in real time.
 
 ## PAS 3:
 ### Problem:
