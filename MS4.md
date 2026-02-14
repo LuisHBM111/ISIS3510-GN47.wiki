@@ -6,6 +6,8 @@ The problem selected by our group is getting lost on campus and not knowing wher
 We are Team 47 and we are developing a navigation app that based on your schedule can show how to get from point A to point B the fastest way possible designed to help new students and anyone who feels lost in the university
 
 # 2. You have to add 1 extra persona (It must be an analytics persona) for the problem. An analytic persona is different from a perspective user.
+![depositphotos_21977493-stock-photo-man-in-restaurant-kitchen](https://github.com/user-attachments/assets/a9e7602f-03cf-4729-aed3-61dc4e517a14)
+
 
 # 3. You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. It must have at least YX PAS.
 
