@@ -37,14 +37,14 @@ Our mobile app connects directly to the student’s class schedule and automatic
 ### Solution: Our app has an image recognition function, that using the users location and the pictures from the buildinga, can give an educated guess of where the student currently is.
 
 ## PAS 5:
-### Problem:
-### Alternative:
-### Solution:
+### Problem: Students don't know what places or restaurants in the university they can go
+### Alternative: Students go to the same restaurants every day because they don't know anything else
+### Solution: Our app has restaurant and places suggestions based on the location of the students, so that they can enjoy good places near them.
 
 ## PAS 6:
-### Problem:
-### Alternative:
-### Solution:
+### Problem: Students don't know what class they have next or in what classroom they have it.
+### Alternative: Students log into banner every time they need to see their schedule to check the class and the building
+### Solution: Our app offers a place to put your schedule in so that the student can see their classes in an easir way without having to exit our app.
 
 # 4. You have to provide a Context Canvas for the selected problem.
 ![Diagrama sin título-2](https://github.com/user-attachments/assets/e8c05fd8-84e0-42a7-be89-3aca1b7c7af8)
