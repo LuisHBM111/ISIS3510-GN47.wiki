@@ -11,11 +11,34 @@ We are Team 47 and we are developing a navigation app that based on your schedul
 
 ## PAS 1:
 ### Problem:
-Students often don’t know the exact location of their next classroom, especially on large campuses.
-When they are short on time, they get stressed, arrive late, or even miss the beginning of class because they take inefficient routes or get lost.
 ### Alternative:
 ### Solution:
 
+## PAS 2:
+### Problem: Students often don’t know the exact location of their next classroom, especially on our large campuses.
+When they are short on time, they get stressed, arrive late and miss the beginning of class because they take inefficient routes or get lost.
+### Alternative: Students try to solve this by asking other students or staff for directions, using general map apps that don’t show classroom-level navigation, memorizing routes after repeated mistakes or checking campus maps directions.
+### Solution: Our mobile app connects directly to the student’s class schedule and automatically shows the fastest route to their next class in real time.
+
+## PAS 3:
+### Problem:
+### Alternative:
+### Solution:
+
+## PAS 4:
+### Problem:
+### Alternative:
+### Solution:
+
+## PAS 5:
+### Problem:
+### Alternative:
+### Solution:
+
+## PAS 6:
+### Problem:
+### Alternative:
+### Solution:
 
 # 4. You have to provide a Context Canvas for the selected problem.
 
