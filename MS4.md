@@ -142,25 +142,25 @@ Does the answer have an impact in adding/removing/updating a feature/functionali
 
  
 
-    7. Type 3 question: How long is it taking the user to translate what someone else is saying against the google translate app?  
+    7. Type 3 question: How long does it take the user to translate spoken instructions from others using the app?  
 
 Justification: 
 
 Does the question involve a time in which a functionality of the app has not being used? ✅ 
 
-Does the question involve information about the competence (similar apps)? ✅ 
+Does the question involve information about the competence (similar apps)? ❌
 
 Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
 
  
 
-    8. Type 3 question: Which functionalities are also available in other apps?  
+    8. Type 3 question: What is causing low engagement with certain areas of the map?
 
 Justification:  
 
-Does the question involve a time in which a functionality of the app has not being used? ❌ 
+Does the question involve a time in which a functionality of the app has not being used? ✅  
 
-Does the question involve information about the competence (similar apps)? ✅ 
+Does the question involve information about the competence (similar apps)? ❌ 
 
 Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
 
