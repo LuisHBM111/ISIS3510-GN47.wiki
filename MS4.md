@@ -9,6 +9,14 @@ We are Team 47 and we are developing a navigation app that based on your schedul
 
 # 3. You have to include a Problems-Alternative-Solutions (PAS) diagram in your report. It must have at least YX PAS.
 
+## PAS 1:
+### Problem:
+Students often don’t know the exact location of their next classroom, especially on large campuses.
+When they are short on time, they get stressed, arrive late, or even miss the beginning of class because they take inefficient routes or get lost.
+### Alternative:
+### Solution:
+
+
 # 4. You have to provide a Context Canvas for the selected problem.
 
 # 5. You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows
