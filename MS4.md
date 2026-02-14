@@ -27,14 +27,14 @@ Students try to solve this by asking other students or staff for directions, usi
 Our mobile app connects directly to the student’s class schedule and automatically shows the fastest route to their next class in real time.
 
 ## PAS 3:
-### Problem:
-### Alternative:
-### Solution:
+### Problem: Students can't find the buildings they are supposed to go.
+### Alternative: Students try to solve this by using apps such as google maps or waze, but they are not precise and don't have all of the buildings in campus.
+### Solution: Our app is mainly focused on the campus buildings and will be built around this so it makes it easier for students to find the buildings.
 
 ## PAS 4:
-### Problem:
-### Alternative:
-### Solution:
+### Problem: Students don't know in what building they are currently in
+### Alternative: Students try to solve this by sending the building location or picture to their friends, but most of the times, their peers take time to answer them, so they don't get the immediate answer they need.
+### Solution: Our app has an image recognition function, that using the users location and the pictures from the buildinga, can give an educated guess of where the student currently is.
 
 ## PAS 5:
 ### Problem:
