@@ -182,4 +182,4 @@ Justification: This is a type 5 question because it is meant to answer more than
 
 # 6. You must provide a VD Map. It must display all the 10 business questions (previously defined). The data sources used must be obtainable through the designed solution or must be publicly available
 
-<img width="2691" height="1361" alt="vd-map drawio" src="https://github.com/user-attachments/assets/d98e6dc0-83e2-4e0e-a829-c6b7bc8710a2" />
+![vd-map](https://github.com/user-attachments/assets/c0a48462-67a3-45a1-a1c6-1fe629824ee9)
