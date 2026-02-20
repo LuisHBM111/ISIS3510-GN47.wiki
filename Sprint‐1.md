@@ -69,7 +69,49 @@ Our app offers a place to put your schedule in so that the student can see their
 
 
 # 5. Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen.
-asddsa
+
+## María:
+<img width="739" height="1021" alt="image" src="https://github.com/user-attachments/assets/29ddb6a2-72ed-469e-a66e-7a88d47d8672" />
+
+### Who?:
+* 16-20 freshman student of the Andes University
+### Pains:
+* Getting late to class
+* Having to ask every time she feels lost
+* There is a lack of maps and indications
+* Available maps are complicated
+### Gains:
+* Getting to her class
+* Get to know the campus
+* To not feel lost or alone
+* Understand how to navigate through the campus
+
+## Jose:
+<img width="735" height="1030" alt="image" src="https://github.com/user-attachments/assets/4eec148e-e499-44a8-899b-ea0ab4376255" />
+
+### Who?:
+* 20-25 old student of the Andes University
+### Pains:
+* Bad maps and signaling
+* Does not know where to start
+### Gains:
+* A map or a simpler way to understand the campus
+* A way to get to know the campus
+
+## Alejandra:
+<img width="736" height="1033" alt="image" src="https://github.com/user-attachments/assets/32163da0-8aa8-4390-a2b9-f6daf2c81014" />
+
+### Who?:
+* 20-25 Exchange student of the Andes University
+### Pains:
+* She doesn’t understand directions well because she doesn’t speak Spanish fluently.
+* The university doesn’t provide clear support for finding buildings.
+### Gains:
+* She wants to feel guided even when she’s alone.
+* She wants directions in her own language.
+
+
+
 # 6. Provide a total of 14 business questions using the following restrictions:
 a. At least 2 type 1 questions
 b. At least 4 type 2 questions
