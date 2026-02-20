@@ -113,11 +113,135 @@ Our app offers a place to put your schedule in so that the student can see their
 
 
 # 6. Provide a total of 14 business questions using the following restrictions:
-a. At least 2 type 1 questions
-b. At least 4 type 2 questions
-c. At least 4 type 3 questions
-d. At least 2 type 4 questions
-e. At least 2 type 5 questions
+
+ 1. Type 1 question: What app code functionality or area causes the most crashes? 
+Justification: This is a type one question because it is designed to help the developer understand the performance of the app via the telemetry. In this case the question is focused on understanding what area of the app causes the most crashes. By this, the developers can try and fix code bugs or improve performance
+
+    2. Type 2 question: What is the best route to get from point A to point B? 
+
+A: Your own position, a classroom or a building of the university. 
+
+B: A building or a classroom. 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ✅ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    3. Type 2 question: Given my current schedule and time, what is my next class? 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ✅ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    4. Type 2 question: Which restaurants have the best X near building C of the campus? 
+
+X: Food, price or rating. 
+
+C: An university buildings like ML, AU, etc. 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ❌ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    5. Type 2 question: What are the real-time augmented reality directions from location A to location B? 
+
+A: Your own position, a classroom or a building of the university. 
+
+B: A building or a classroom. 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ❌ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    6. Type 3 question: Which core functionalities are the least used in the interactive map app?   
+
+Justification:  
+
+Does the question involve a time in which a functionality of the app has not being used? ✅ 
+
+Does the question involve information about the competence (similar apps)? ❌ 
+
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
+
+ 
+
+    7. Type 3 question: How long does it take the user to translate spoken instructions from others using the app?  
+
+Justification: 
+
+Does the question involve a time in which a functionality of the app has not being used? ✅ 
+
+Does the question involve information about the competence (similar apps)? ❌
+
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
+
+ 
+
+    8. Type 3 question: What is causing low engagement with certain areas of the map?
+
+Justification:  
+
+Does the question involve a time in which a functionality of the app has not being used? ✅  
+
+Does the question involve information about the competence (similar apps)? ❌ 
+
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
+
+ 
+
+    9. Type 4 question: We are a business that could potentially collect data from the schedules and geographical locations of our users. What are the most frequented places/buildings at lunch time ? 
+
+ 
+
+Justification: This is a type 4 question because we are focusing on the benefits of data collection. We are asking ourselves how we can profit from this with a third-party company. 
+
+    10. Type 5 question: Our revenue plan is based mainly on selling user information to third parties (e.g. restaurants) and advertising businesses near campus to the users. What is the most efficient place to advertise in terms of clicks in our app? 
+
+ 
+
+Justification: This is a type 5 question because it is meant to answer more than one topic from the other types of questions. In this case, we are focusing on the user experience (type 2) because we want to know what the preferred advertising type for them is and on the best monetizing strategy (type 4).  
+
+
 # 7. Provide a VD Map for your solution. The VD Map must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will also be graded considering the quality of the provided business questions.
 fdgdfg
 # 8. Provide FS functional scenarios for your solution. These scenarios are described using the book’s framework (user action, system response and execution context).
