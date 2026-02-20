@@ -53,6 +53,8 @@ Our app offers a place to put your schedule in so that the student can see their
 
 # 3. Provide a Context Canvas for your solution. The context canvas must include all the content specified on MS3-O1 template.
 asddas
+![Diagrama sin título-2](https://github.com/user-attachments/assets/4e21c031-9d92-42a0-9b27-4e919ba44f42)
+
 # 4. Describe 2 personas for your problem. Each persona description should include at least: You must use the template provided by the course.
 dasdsa
 # 5. Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen.
