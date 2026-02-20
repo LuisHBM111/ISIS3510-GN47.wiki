@@ -52,7 +52,6 @@ Students log into banner every time they need to see their schedule to check the
 Our app offers a place to put your schedule in so that the student can see their classes in an easir way without having to exit our app.
 
 # 3. Provide a Context Canvas for your solution. The context canvas must include all the content specified on MS3-O1 template.
-asddas
 ![Diagrama sin título-2](https://github.com/user-attachments/assets/4e21c031-9d92-42a0-9b27-4e919ba44f42)
 
 # 4. Describe 2 personas for your problem. Each persona description should include at least: You must use the template provided by the course.
