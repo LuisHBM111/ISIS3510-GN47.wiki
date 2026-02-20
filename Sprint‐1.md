@@ -55,7 +55,19 @@ Our app offers a place to put your schedule in so that the student can see their
 ![Diagrama sin título-2](https://github.com/user-attachments/assets/4e21c031-9d92-42a0-9b27-4e919ba44f42)
 
 # 4. Describe 2 personas for your problem. Each persona description should include at least: You must use the template provided by the course.
-dasdsa
+## 1 Persona (María):
+<img width="1521" height="1636" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/bdd22ba6-7cd1-4510-9a78-82a05f0f954d" />
+
+### Description:
+* María is a freshman student, she represents the cluster of freshman students who doesn't know much about the campus, especially those who feel that the university’s navigation solutions are not enough. They want to arrive on time to class and visit the best places on campus.
+
+## 2 Persona (Juan):
+<img width="1521" height="1636" alt="Untitled Diagram drawio(1)" src="https://github.com/user-attachments/assets/f65c1f6b-6cf8-40fc-bd07-74015daac3a7" />
+
+### Description:
+* Juan is an exchange student. He represents international students who are not familiar with Colombian Spanish. They come here to experience the culture and are curious about everything around campus. They want an internationalized app so they don’t have to depend only on Spanish to get to know the university.
+
+
 # 5. Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen.
 asddsa
 # 6. Provide a total of 14 business questions using the following restrictions:
