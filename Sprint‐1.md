@@ -123,11 +123,14 @@ Our app offers a place to put your schedule in so that the student can see their
 
 # 6. Provide a total of 14 business questions using the following restrictions:
 
- 1. Type 1 question: What app code functionality or area causes the most crashes? 
+```
+1. Type 1 question: What app code functionality or area causes the most crashes? 
+```
 Justification: This is a type one question because it is designed to help the developer understand the performance of the app via the telemetry. In this case the question is focused on understanding what area of the app causes the most crashes. By this, the developers can try and fix code bugs or improve performance
 
-    2. Type 2 question: What is the best route to get from point A to point B? 
-
+```
+2. Type 2 question: What is the best route to get from point A to point B? 
+```
 A: Your own position, a classroom or a building of the university. 
 
 B: A building or a classroom. 
