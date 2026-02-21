@@ -1,5 +1,11 @@
 # 1. Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution.
-sdaasdsad
+
+**Problem:**
+The problem selected by our group is getting lost on campus and not knowing where to go for your next class or which one is the fastest route.
+
+**Solution**
+We are Team 47 and we are developing a navigation app that based on your schedule can show how to get from point A to point B the fastest way possible designed to help new students and anyone who feels lost in the university
+
 # 2. Describe your problem with 6 PAS structure.
 
 ## PAS 1:
