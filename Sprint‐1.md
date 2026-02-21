@@ -96,7 +96,7 @@ Our app offers a place to put your schedule in so that the student can see their
 * Understand how to navigate through the campus
 
 ## Jose:
-<img width="735" height="1030" alt="image" src="https://github.com/user-attachments/assets/4eec148e-e499-44a8-899b-ea0ab4376255" />
+<img width="1053" height="1477" alt="image" src="https://github.com/user-attachments/assets/30f6b4b0-5f62-491d-b9b0-a999929c2ae8" />
 
 ### Who?:
 * 20-25 old student of the Andes University
@@ -108,7 +108,8 @@ Our app offers a place to put your schedule in so that the student can see their
 * A way to get to know the campus
 
 ## Alejandra:
-<img width="736" height="1033" alt="image" src="https://github.com/user-attachments/assets/32163da0-8aa8-4390-a2b9-f6daf2c81014" />
+
+<img width="984" height="1386" alt="image" src="https://github.com/user-attachments/assets/ebbf432e-5fe7-4ba7-bebe-d5c4db6a643b" />
 
 ### Who?:
 * 20-25 Exchange student of the Andes University
@@ -379,10 +380,6 @@ Execution context: Desktop browser, admin role permissions, stable internet, mul
 
 ## FS 6. “Admin updates route information due to closures”
 User action: Juan (app admin) logs into the app, updates “Building Lleras” with new information, closing the paths that require stairs due to maintenance
-
-System response: The dashboard validates the input, saves changes, and pushes an update. Students opening the building card see the new info.
-
-Execution context: Desktop browser, admin role permissions, stable internet, multiple admins editing different buildings simultaneously.
 
 
 # 9. Provide QS quality scenarios for your solution. These scenarios are described with the book’s framework in mind (scenario name, quality attributes, app status and context, changes in the context and system reaction).
