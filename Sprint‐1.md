@@ -243,15 +243,80 @@ Does the answer have an impact in adding/removing/updating a feature/functionali
 
     9. Type 4 question: We are a business that could potentially collect data from the schedules and geographical locations of our users. What are the most frequented places/buildings at lunch time ? 
 
- 
-
 Justification: This is a type 4 question because we are focusing on the benefits of data collection. We are asking ourselves how we can profit from this with a third-party company. 
 
     10. Type 5 question: Our revenue plan is based mainly on selling user information to third parties (e.g. restaurants) and advertising businesses near campus to the users. What is the most efficient place to advertise in terms of clicks in our app? 
 
  
-
 Justification: This is a type 5 question because it is meant to answer more than one topic from the other types of questions. In this case, we are focusing on the user experience (type 2) because we want to know what the preferred advertising type for them is and on the best monetizing strategy (type 4).  
+
+```
+11. Type 1 question: Which app feature has the highest response time during peak hours?
+```
+Justification:
+
+    Does the question involve any resources of the phone (memory usage, etc..)? ✅ 
+
+    Does the question refer to possible points of failure, bugs, errors, or crashes ? ✅ 
+
+    Is the data used for answering the questions internal (reports about the usage, information that you collected from the devices)? ✅ 
+
+    Will the answer not be presented to the final user ? ✅ 
+
+```
+12. Type 3 question: Which app feature is being used the least in a day and should be prioritized for redesign or removal?
+```
+Justification:
+
+    Does the question involve a time in which a functionality of the app has not being used? ✅
+
+    Does the question involve information about the competence (similar apps)? ❌
+
+    Does the answer have an impact in adding/removing/updating a feature/functionality? ✅
+
+```
+13. Type 4 question: Which campus areas have the highest student traffic during lunch hours that could be offered to restaurants for advertising partnerships?
+```
+Justification:
+
+    Does the main purpose of this question involve making a profit? ✅
+
+    Does the question need to use as a data source the way in which your users interact with the app? ✅
+
+    Could the answer or related information be sold to third parties? ✅
+
+    Does the answer help you to put/locate some adds or publicity in your app? ✅
+
+    Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
+
+```
+14. Type 5 question: Which site recommendations create the highest user satisfaction and also lead to the most restaurant clicks?
+```
+Justification:
+
+It is a combination of type 2 and 4.
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ❌ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    Does the main purpose of this question involve making a profit? ✅
+
+    Does the question need to use as a data source the way in which your users interact with the app? ✅
+
+    Could the answer or related information be sold to third parties? ✅
+
+    Does the answer help you to put/locate some adds or publicity in your app? ✅
+
+    Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
 
 
 # 7. Provide a VD Map for your solution. The VD Map must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will also be graded considering the quality of the provided business questions.
@@ -260,11 +325,3 @@ fdgdfg
 hfgfgh
 # 9. Provide QS quality scenarios for your solution. These scenarios are described with the book’s framework in mind (scenario name, quality attributes, app status and context, changes in the context and system reaction).
 uytuyfg
-# 10. You are able to justify your design decisions and choices when defining the context for a solution (questions + VD map). (This is evaluated in the Viva Voce).
-sadas
-# 11. You are able to justify you design decisions and choices when defining the context for a solution (persona, empathy maps, PAS, context canvas). (This is evaluated in the Viva Voce).
-asddsaasd
-# 12. You are able to justify your design decisions and choices when defining the context for a solution (quality and functional scenarios). (This is evaluated in the Viva Voce).
-sdcvxvcx
-# 13. You are able to justify use design processes (DP) and artifacts to convert observations into solutions. (This is evaluated in the Viva Voce).
-dfdssdf
