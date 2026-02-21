@@ -5,6 +5,9 @@ The problem selected by our group is getting lost on campus and not knowing wher
 **Solution**
 We are Team 47 and we are developing a navigation app that based on your schedule can show how to get from point A to point B the fastest way possible designed to help new students and anyone who feels lost in the university
 
+**Revenue Model**
+The revenue model we plan to implement is based on two main channels. The first channel will be selling our users data to stores nearby that might benefit from things like general schedules to see which ones are the busiest hours of certain locations and base their pricings and offers with this information. The second revenue channel we plan to implement is ads from stores nearby in our app, so students can see stores or restaurants nearby that may accommodate to certain needs they have.
+
 # 2. You have to add 1 extra persona (It must be an analytics persona) for the problem. An analytic persona is different from a perspective user.
 ![analytics-persona](https://github.com/user-attachments/assets/20fe070d-5da7-4465-8d42-1b84993797e9)
 
