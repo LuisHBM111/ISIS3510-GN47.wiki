@@ -253,6 +253,7 @@ Justification: This is a type 5 question because it is meant to answer more than
 ```
 11. Type 1 question: Which app feature has the highest response time during peak hours?
 ```
+
 Justification:
 
     Does the question involve any resources of the phone (memory usage, etc..)? ✅ 
@@ -266,6 +267,7 @@ Justification:
 ```
 12. Type 3 question: Which app feature is being used the least in a day and should be prioritized for redesign or removal?
 ```
+
 Justification:
 
     Does the question involve a time in which a functionality of the app has not being used? ✅
@@ -277,6 +279,7 @@ Justification:
 ```
 13. Type 4 question: Which campus areas have the highest student traffic during lunch hours that could be offered to restaurants for advertising partnerships?
 ```
+
 Justification:
 
     Does the main purpose of this question involve making a profit? ✅
@@ -292,6 +295,7 @@ Justification:
 ```
 14. Type 5 question: Which site recommendations create the highest user satisfaction and also lead to the most restaurant clicks?
 ```
+
 Justification:
 
 It is a combination of type 2 and 4.
@@ -308,15 +312,15 @@ Will the answer be presented to the final user (as a reminder, notification, ico
 
 Does the answer try to help/guide/remind to the user something? ✅ 
 
-    Does the main purpose of this question involve making a profit? ✅
+Does the main purpose of this question involve making a profit? ✅
 
-    Does the question need to use as a data source the way in which your users interact with the app? ✅
+Does the question need to use as a data source the way in which your users interact with the app? ✅
 
-    Could the answer or related information be sold to third parties? ✅
+Could the answer or related information be sold to third parties? ✅
 
-    Does the answer help you to put/locate some adds or publicity in your app? ✅
+Does the answer help you to put/locate some adds or publicity in your app? ✅
 
-    Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
+Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
 
 
 # 7. Provide a VD Map for your solution. The VD Map must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will also be graded considering the quality of the provided business questions.
