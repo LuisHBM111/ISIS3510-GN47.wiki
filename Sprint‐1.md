@@ -410,6 +410,7 @@ Juan is using the AR navigation feature continuously while walking across campus
 The phone battery drops below 15%, and the operating system activates battery-saving mode.
 ### System reaction: 
 The app detects low battery levels and automatically reduces resource usage by disabling AR mode and switching to a lightweight 2D map. It notifies Juan and suggests enabling power-saving navigation to ensure he can still reach his destination.
+
 ##Quality Scenario 3. iOS kills app due to memory issue
 
 ###Quality attributes: Performance, resilience, availability
@@ -419,5 +420,15 @@ The app detects low battery levels and automatically reduces resource usage by d
 ###Changes in the context: iOS reclaims memory and terminates the app process.
 
 ###System reaction: App periodically saves navigation state locally; when reopened it restores route, destination, and progress without losing the session, and it reloads heavy images lazily.
+
+##Quality Scenario 4. Low-vision navigation support
+
+###Quality attributes: Accessibility, usability
+
+###App status and context: Mobile app is on the route screen with small text labels and icons.
+
+###Changes in the context: Persona enables system font scaling.
+
+###System reaction: App supports dynamic text size, screen reader labels for all controls, high-contrast mode, and provides large tappable buttons.
 
 
