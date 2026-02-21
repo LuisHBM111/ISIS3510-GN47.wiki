@@ -250,19 +250,22 @@ Justification: This is a type 4 question because we are focusing on the benefits
  
 Justification: This is a type 5 question because it is meant to answer more than one topic from the other types of questions. In this case, we are focusing on the user experience (type 2) because we want to know what the preferred advertising type for them is and on the best monetizing strategy (type 4).  
 
+
 ```
 11. Type 1 question: Which app feature has the highest response time during peak hours?
 ```
 
+
 Justification:
 
-    Does the question involve any resources of the phone (memory usage, etc..)? ✅ 
+Does the question involve any resources of the phone (memory usage, etc..)? ✅ 
 
-    Does the question refer to possible points of failure, bugs, errors, or crashes ? ✅ 
+Does the question refer to possible points of failure, bugs, errors, or crashes ? ✅ 
 
-    Is the data used for answering the questions internal (reports about the usage, information that you collected from the devices)? ✅ 
+Is the data used for answering the questions internal (reports about the usage, information that you collected from the devices)? ✅ 
 
-    Will the answer not be presented to the final user ? ✅ 
+Will the answer not be presented to the final user ? ✅ 
+
 
 ```
 12. Type 3 question: Which app feature is being used the least in a day and should be prioritized for redesign or removal?
@@ -270,11 +273,11 @@ Justification:
 
 Justification:
 
-    Does the question involve a time in which a functionality of the app has not being used? ✅
+Does the question involve a time in which a functionality of the app has not being used? ✅
 
-    Does the question involve information about the competence (similar apps)? ❌
+Does the question involve information about the competence (similar apps)? ❌
 
-    Does the answer have an impact in adding/removing/updating a feature/functionality? ✅
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅
 
 ```
 13. Type 4 question: Which campus areas have the highest student traffic during lunch hours that could be offered to restaurants for advertising partnerships?
@@ -282,15 +285,15 @@ Justification:
 
 Justification:
 
-    Does the main purpose of this question involve making a profit? ✅
+Does the main purpose of this question involve making a profit? ✅
 
-    Does the question need to use as a data source the way in which your users interact with the app? ✅
+Does the question need to use as a data source the way in which your users interact with the app? ✅
 
-    Could the answer or related information be sold to third parties? ✅
+Could the answer or related information be sold to third parties? ✅
 
-    Does the answer help you to put/locate some adds or publicity in your app? ✅
+Does the answer help you to put/locate some adds or publicity in your app? ✅
 
-    Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
+Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
 
 ```
 14. Type 5 question: Which site recommendations create the highest user satisfaction and also lead to the most restaurant clicks?
