@@ -431,4 +431,13 @@ The app detects low battery levels and automatically reduces resource usage by d
 
 ###System reaction: App supports dynamic text size, screen reader labels for all controls, high-contrast mode, and provides large tappable buttons.
 
+##Quality Scenario 5. Peak usage overload at semester start
+
+###Quality attributes: Scalability, performance, availability, responsiveness
+
+###App status and context: Many students request routes and building cards at the same time.
+
+###Changes in the context: Requests spike 10–20x within minutes (8:00–9:00am).
+
+###System reaction: Backend auto-scales, caches popular building cards and routes, applies graceful degradation or a load balancer, and keeps core navigation responsive under load.
 
