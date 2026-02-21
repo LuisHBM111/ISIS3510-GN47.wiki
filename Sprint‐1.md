@@ -54,14 +54,16 @@ Our app offers a place to put your schedule in so that the student can see their
 # 3. Provide a Context Canvas for your solution. The context canvas must include all the content specified on MS3-O1 template.
 ![Diagrama sin título-2](https://github.com/user-attachments/assets/4e21c031-9d92-42a0-9b27-4e919ba44f42)
 
-# 4. Describe 2 personas for your problem. Each persona description should include at least: You must use the template provided by the course.
-## 1 Persona (María):
+# 4. Describe at least 2 prospective personas and an Analytics personas in total for the group of 5, 4 and 3
+
+
+## 1 Prospective Persona (María):
 <img width="1521" height="1636" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/bdd22ba6-7cd1-4510-9a78-82a05f0f954d" />
 
 ### Description:
 * María is a freshman student, she represents the cluster of freshman students who doesn't know much about the campus, especially those who feel that the university’s navigation solutions are not enough. They want to arrive on time to class and visit the best places on campus.
 
-## 2 Persona (Juan):
+## 2 Prospective Persona (Juan):
 <img width="1521" height="1636" alt="Untitled Diagram drawio(1)" src="https://github.com/user-attachments/assets/f65c1f6b-6cf8-40fc-bd07-74015daac3a7" />
 
 ### Description:
