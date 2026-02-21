@@ -80,7 +80,8 @@ Our app offers a place to put your schedule in so that the student can see their
 # 5. Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen.
 
 ## María:
-<img width="739" height="1021" alt="image" src="https://github.com/user-attachments/assets/29ddb6a2-72ed-469e-a66e-7a88d47d8672" />
+<img width="1012" height="1396" alt="image" src="https://github.com/user-attachments/assets/24b5cada-08ba-41c4-aff9-96763e17c1d4" />
+
 
 ### Who?:
 * 16-20 freshman student of the Andes University
