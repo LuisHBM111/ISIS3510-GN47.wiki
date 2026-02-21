@@ -69,6 +69,13 @@ Our app offers a place to put your schedule in so that the student can see their
 ### Description:
 * Juan is an exchange student. He represents international students who are not familiar with Colombian Spanish. They come here to experience the culture and are curious about everything around campus. They want an internationalized app so they don’t have to depend only on Spanish to get to know the university.
 
+##  Analytics Persona (Carlos):
+
+![analytics-persona-2](https://github.com/user-attachments/assets/4ed2371b-8ff0-4814-a977-0cbae01d7a2d)
+
+### Description:
+* Carlos is a restaurant owner located near a university campus. He could benefit from the data gathered by the analytics engine, as it provides insights into students’ preferences, popular food trends, and peak dining times. By leveraging this information, Carlos can make data-driven decisions about his menu, pricing strategies, and promotional campaigns. The interactive map allows him to visualize nearby demand patterns, identify high-traffic areas, and understand customer behavior in real time, helping him stay competitive and attract more customers. 
+
 
 # 5. Describe XY empathy maps for your problem. You must include an answer for the Thinks, Sees, Feels and Does sections relating each answer to the problems that were chosen.
 
