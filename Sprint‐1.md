@@ -382,4 +382,25 @@ User action: Juan (app admin) logs into the app, updates “Building Lleras” w
 
 
 # 9. Provide QS quality scenarios for your solution. These scenarios are described with the book’s framework in mind (scenario name, quality attributes, app status and context, changes in the context and system reaction).
-uytuyfg
+
+##Quality Scenario 1: Loss of connectivity during navigation
+** Quality attributes: **
+Eventual connectivity, resilience, usability
+** App status and context: **
+María is using the app to navigate from her current location to her next class using augmented reality directions. The app is actively fetching route data from the server.
+** Changes in the context: **
+María enters a building where the internet connection becomes unstable and eventually is lost.
+** System reaction: **
+The app switches to offline mode, using previously cached map data and routes. It notifies María about the connection issue and continues providing simplified directions without AR if necessary. The app queues any pending updates and resumes synchronization once connectivity is restored.
+
+##Quality Scenario 2: High battery consumption during AR navigation
+**Quality attributes:**
+Performance, efficiency, usability
+**App status and context:**
+Juan is using the AR navigation feature continuously while walking across campus. The app is using the camera, GPS, and sensors intensively.
+**Changes in the context:**
+The phone battery drops below 15%, and the operating system activates battery-saving mode.
+**System reaction:**
+The app detects low battery levels and automatically reduces resource usage by disabling AR mode and switching to a lightweight 2D map. It notifies Juan and suggests enabling power-saving navigation to ensure he can still reach his destination.
+
+
