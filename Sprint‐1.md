@@ -330,6 +330,8 @@ Did you have to investigate previously who (external person / group of people) w
 
 <img width="3012" height="1311" alt="image" src="https://github.com/user-attachments/assets/d0c9eedf-2bc4-4756-99aa-22667bdc550e" />
 
+<img width="2010" height="877" alt="image" src="https://github.com/user-attachments/assets/1c842d1a-3151-47b1-a28d-a6108f087099" />
+
 
 # 8. Provide FS functional scenarios for your solution. These scenarios are described using the book’s framework (user action, system response and execution context).
 hfgfgh
