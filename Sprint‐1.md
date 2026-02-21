@@ -380,6 +380,10 @@ Execution context: Desktop browser, admin role permissions, stable internet, mul
 ## FS 6. “Admin updates route information due to closures”
 User action: Juan (app admin) logs into the app, updates “Building Lleras” with new information, closing the paths that require stairs due to maintenance
 
+System response: The dashboard validates the input, saves changes, and pushes an update. Students opening the building card see the new info.
+
+Execution context: Desktop browser, admin role permissions, stable internet, multiple admins editing different buildings simultaneously.
+
 
 # 9. Provide QS quality scenarios for your solution. These scenarios are described with the book’s framework in mind (scenario name, quality attributes, app status and context, changes in the context and system reaction).
 
