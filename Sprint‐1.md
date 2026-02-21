@@ -328,9 +328,6 @@ Did you have to investigate previously who (external person / group of people) w
 
 # 7. Provide a VD Map for your solution. The VD Map must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will also be graded considering the quality of the provided business questions.
 
-
-<img width="2010" height="877" alt="image" src="https://github.com/user-attachments/assets/1c842d1a-3151-47b1-a28d-a6108f087099" />
-
 <img width="2038" height="880" alt="image" src="https://github.com/user-attachments/assets/51b89224-0812-4e42-b580-8b5cc28ceb46" />
 
 ## Dividido por partes:
