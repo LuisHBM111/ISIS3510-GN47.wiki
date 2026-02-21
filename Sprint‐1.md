@@ -340,21 +340,21 @@ Did you have to investigate previously who (external person / group of people) w
 
 
 # 8. Provide FS functional scenarios for your solution. These scenarios are described using the book’s framework (user action, system response and execution context).
-##FS 1. “Find the next class”
+## FS 1. “Find the next class”
 User action: Valentina (new exchange student) opens the mobile app, taps “Next class”, and selects classroom ML-301.
 
 System response: The app loads a route, shows the map, and starts step-by-step directions. It also displays an ETA.
 
 Execution context: It’s 7:55am, campus is crowded, Valentina has low battery (18%), location services are on, and she’s using mobile data.
 
-##FS 2. "Save specific buildings"
+## FS 2. "Save specific buildings"
 User action: Andrés (first semester) searches “Mario Laserna Library”, opens the building card (photos + services + hours), and taps “Save to Favorites.”
 
 System response: The system shows the building card, pins it on the map, and confirms it was added to favorites. Next time, it appears in Favorites and Recent places.
 
 Execution context: Indoors, GPS signal is weaker, Andrés is connected to campus Wi-Fi.
 
-##FS 3. “Switch language instantly”
+## FS 3. “Switch language instantly”
 
 User action: Paul (new exchange student) opens navigation, then switches the app language to English and turns on instant translation for building names.
 
@@ -362,7 +362,7 @@ System response: The UI changes language immediately, and building names show a 
 
 Execution context: He is using the app while walking, headphones connected, and he is in a noisy area.
 
-##FS 4. “Indoor navigation to the exact room”
+## FS 4. “Indoor navigation to the exact room”
 
 User action: Sara enters Building ML and taps “Navigation” She selects Room ML-214 and follows the corridor arrows.
 
@@ -370,20 +370,20 @@ System response: The app switches to an indoor floor map, highlights the correct
 
 Execution context: Indoor environment, poor GPS.
 
-##FS 5. “Admin updates building information on the app”
+## FS 5. “Admin updates building information on the app”
 User action: Diego (app admin) logs into the app, updates “Building SD” with new photos and adds “New restaurant available on floor 10”
 
 System response: The dashboard validates the input, saves changes, and pushes an update. Students opening the building card see the new info.
 
 Execution context: Desktop browser, admin role permissions, stable internet, multiple admins editing different buildings simultaneously.
 
-##FS 6. “Admin updates route information due to closures”
+## FS 6. “Admin updates route information due to closures”
 User action: Juan (app admin) logs into the app, updates “Building Lleras” with new information, closing the paths that require stairs due to maintenance
 
 
 # 9. Provide QS quality scenarios for your solution. These scenarios are described with the book’s framework in mind (scenario name, quality attributes, app status and context, changes in the context and system reaction).
 
-##Quality Scenario 1: Loss of connectivity during navigation
+## Quality Scenario 1: Loss of connectivity during navigation
 ** Quality attributes: **
 Eventual connectivity, resilience, usability
 ** App status and context: **
@@ -393,14 +393,14 @@ María enters a building where the internet connection becomes unstable and even
 ** System reaction: **
 The app switches to offline mode, using previously cached map data and routes. It notifies María about the connection issue and continues providing simplified directions without AR if necessary. The app queues any pending updates and resumes synchronization once connectivity is restored.
 
-##Quality Scenario 2: High battery consumption during AR navigation
-**Quality attributes:**
+## Quality Scenario 2: High battery consumption during AR navigation
+** Quality attributes: **
 Performance, efficiency, usability
-**App status and context:**
+** App status and context: **
 Juan is using the AR navigation feature continuously while walking across campus. The app is using the camera, GPS, and sensors intensively.
-**Changes in the context:**
+** Changes in the context: **
 The phone battery drops below 15%, and the operating system activates battery-saving mode.
-**System reaction:**
+** System reaction: **
 The app detects low battery levels and automatically reduces resource usage by disabling AR mode and switching to a lightweight 2D map. It notifies Juan and suggests enabling power-saving navigation to ensure he can still reach his destination.
 
 
