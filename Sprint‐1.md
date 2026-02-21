@@ -6,6 +6,17 @@ The problem selected by our group is getting lost on campus and not knowing wher
 **Solution**
 We are Team 47 and we are developing a navigation app that based on your schedule can show how to get from point A to point B the fastest way possible designed to help new students and anyone who feels lost in the university
 
+
+For the navigation function we plan to develop a system that operates like a graph, in which the main places and buildings in the university act as nodes and the distance between this places act as arch.  Through the backend we will run Dijkstra as our main algorithm to find the shortest path and nodes (A,B) will represent the place from where the student starts and the place where the student wants to go. To develop the weights from the arcs we will measure the time it takes to go between points.
+ 
+For the schedule design we want to implement a part of the app in which the students can upload their schedule and after uploading it they will have it in the app for the rest of the semester.
+ 
+Finally for the location functionality we want to distribute QR codes throughout the university so that students can scan them and know what building they are on. We also want to implement geolocation APIs that track the student’s position. This way they can check their live location compared to the buildings location and see in what building they are on.
+
+**Revenue Model**
+The revenue model we plan to implement is based on two main channels. The first channel will be selling our users data to stores nearby that might benefit from things like general schedules to see which ones are the busiest hours of certain locations and base their pricings and offers with this information. The second revenue channel we plan to implement is ads from stores nearby in our app, so students can see stores or restaurants nearby that may accommodate to certain needs they have.
+
+
 # 2. Describe your problem with 6 PAS structure.
 
 ## PAS 1:
