@@ -328,9 +328,18 @@ Did you have to investigate previously who (external person / group of people) w
 
 # 7. Provide a VD Map for your solution. The VD Map must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available. This task will also be graded considering the quality of the provided business questions.
 
-<img width="3012" height="1311" alt="image" src="https://github.com/user-attachments/assets/d0c9eedf-2bc4-4756-99aa-22667bdc550e" />
 
 <img width="2010" height="877" alt="image" src="https://github.com/user-attachments/assets/1c842d1a-3151-47b1-a28d-a6108f087099" />
+
+<img width="2038" height="880" alt="image" src="https://github.com/user-attachments/assets/51b89224-0812-4e42-b580-8b5cc28ceb46" />
+
+## Dividido por partes:
+
+### Izquierda:
+<img width="1159" height="873" alt="image" src="https://github.com/user-attachments/assets/9b6f3e48-ce92-4767-8fc1-74d114796ac0" />
+
+### Derecha:
+<img width="957" height="871" alt="image" src="https://github.com/user-attachments/assets/768fa404-5d1f-44b8-9964-832fd723dcaf" />
 
 
 # 8. Provide FS functional scenarios for your solution. These scenarios are described using the book’s framework (user action, system response and execution context).
