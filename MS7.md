@@ -34,6 +34,20 @@ On Primary = #202020
 
 On Surface = #20202
 
+Dark Theme
+
+Background = #202020
+
+Surface = #333533
+
+Surface Variant = #333533
+
+Outline = #D6D6D6
+
+On Surface = #FFFFFF
+
+On Primary = #20202
+
 ## Desing system:
 Material Desing System
 
