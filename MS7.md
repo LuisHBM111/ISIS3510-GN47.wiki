@@ -56,5 +56,28 @@ Jakarta
 
 ## Mockups:
 
+### Light Theme
+
+### Main:
+<img width="328" height="737" alt="image" src="https://github.com/user-attachments/assets/4506bded-aec6-422a-ae2e-f6789a09b90d" />
+
+### Campus Route Navigation:
+<img width="325" height="764" alt="image" src="https://github.com/user-attachments/assets/21e2ea52-e99a-4fa0-ab65-ebc85f8ce9b9" />
+
+### Voice translator:
+<img width="255" height="735" alt="image" src="https://github.com/user-attachments/assets/fbc65bbb-377a-415f-b4cf-02262c0dab5d" />
+
+### Schedule:
+<img width="254" height="699" alt="image" src="https://github.com/user-attachments/assets/b192beb9-e5ec-4fa3-98c6-1cbde1bcc4b6" />
+
+### Notifications:
+<img width="256" height="576" alt="image" src="https://github.com/user-attachments/assets/59e85ec6-f3f3-4351-9f20-05aa99ce9ff1" />
+
+### Alerts:
+<img width="256" height="574" alt="image" src="https://github.com/user-attachments/assets/bf3a2815-e91a-4952-82a8-8d4656730626" />
+
+### Settings:
+<img width="256" height="574" alt="image" src="https://github.com/user-attachments/assets/98d109e6-5e87-4135-b98b-e13ef1ff0bb1" />
+
 
 
