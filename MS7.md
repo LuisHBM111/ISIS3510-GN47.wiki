@@ -12,7 +12,7 @@ aspects in 2*X views (mockups). X is the number of members of your group.
 ## Paleta:
 <img width="639" height="85" alt="image" src="https://github.com/user-attachments/assets/eae2249c-df5d-427a-9a4d-23f57ebd7408" />
 
-Light Theme
+# Light Theme
 
 Primary = #FFE11F
 
@@ -34,7 +34,7 @@ On Primary = #202020
 
 On Surface = #20202
 
-Dark Theme
+# Dark Theme
 
 Background = #202020
 
