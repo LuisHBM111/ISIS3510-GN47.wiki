@@ -9,7 +9,7 @@ illustrations (v) UI prototype; (vi) navigational patterns.). Now you must apply
 aspects and concepts to your prototype. You must design and show us these
 aspects in 2*X views (mockups). X is the number of members of your group.
 
-## Paleta:
+## Pallete:
 <img width="639" height="85" alt="image" src="https://github.com/user-attachments/assets/eae2249c-df5d-427a-9a4d-23f57ebd7408" />
 
 ### Light Theme
