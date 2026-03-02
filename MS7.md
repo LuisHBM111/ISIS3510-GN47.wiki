@@ -83,7 +83,7 @@ Jakarta
 <img width="242" height="620" alt="image" src="https://github.com/user-attachments/assets/f810c821-0d23-405a-b714-72793f619a4a" />
 
 ### Sing up:
-<img width="242" height="620" alt="image" src="https://github.com/user-attachments/assets/15cc2716-93fe-4774-811b-757a92085a32" />
+<img width="243" height="570" alt="image" src="https://github.com/user-attachments/assets/06b61b9b-84bb-4f00-b4f9-b353b72069cb" />
 
 ## Internationalization
 
