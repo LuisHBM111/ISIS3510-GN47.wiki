@@ -79,6 +79,12 @@ Jakarta
 ### Settings:
 <img width="256" height="574" alt="image" src="https://github.com/user-attachments/assets/98d109e6-5e87-4135-b98b-e13ef1ff0bb1" />
 
+### Login:
+<img width="242" height="620" alt="image" src="https://github.com/user-attachments/assets/f810c821-0d23-405a-b714-72793f619a4a" />
+
+### Sing up:
+<img width="242" height="620" alt="image" src="https://github.com/user-attachments/assets/15cc2716-93fe-4774-811b-757a92085a32" />
+
 ## Internationalization
 
 ### Main:
