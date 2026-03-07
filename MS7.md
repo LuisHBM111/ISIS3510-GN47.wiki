@@ -58,6 +58,11 @@ Jakarta
 
 ## Light Theme
 
+<div style="display:flex; gap:10px;">
+  <img src="https://github.com/user-attachments/assets/4506bded-aec6-422a-ae2e-f6789a09b90d" width="300">
+  <img src="https://github.com/user-attachments/assets/21e2ea52-e99a-4fa0-ab65-ebc85f8ce9b9" width="300">
+</div>
+
 ### Main:
 <img width="328" height="737" alt="image" src="https://github.com/user-attachments/assets/4506bded-aec6-422a-ae2e-f6789a09b90d" />
 
