@@ -54,6 +54,15 @@ Material Design System
 ## Typography:
 Jakarta
 
+## Icons and Symbols:
+https://fonts.google.com/icons
+
+## Navigational Patterns:
+TODO
+
+## Images:
+TODO
+
 ## Mockups:
 
 ## Light Theme
