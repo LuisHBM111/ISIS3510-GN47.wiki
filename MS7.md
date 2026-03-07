@@ -71,7 +71,9 @@ Used in features like the voice translator to switch between languages without l
 TODO
 
 ## Kotlin Prototype:
+
 Link: https://github.com/LuisHBM111/InteractiveMapUniandes.kts.git
+
 Video: TODO
 
 ## Figma Mockups:
