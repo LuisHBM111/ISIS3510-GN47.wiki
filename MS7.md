@@ -51,7 +51,11 @@ Roboto from https://fonts.google.com
 https://fonts.google.com/icons
 
 ## Navigational Patterns:
-TODO
+* Bottom Navigation Bar
+* Hierarchical Navigation
+* Contextual Navigation
+* Segmented Navigation
+* Floating Action Button
 
 ## Images:
 TODO
