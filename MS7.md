@@ -109,8 +109,6 @@ Jakarta
 
 </div>
 
----
-
 ## Internationalization
 
 <div style="display:flex; flex-wrap:wrap; gap:20px;">
@@ -136,8 +134,6 @@ Jakarta
 </div>
 
 </div>
-
----
 
 ## Dark Theme
 
