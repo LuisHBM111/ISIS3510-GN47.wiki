@@ -92,7 +92,7 @@ Link: https://github.com/LuisHBM111/ISIS3510-GN47/tree/main/PrototypesJuanPinto
 
 <img width="348" height="739" alt="Captura de pantalla 2026-03-07 a las 0 52 06" src="https://github.com/user-attachments/assets/43bb447a-0bba-4f7b-8268-0cba72b327bc" />
 
-
+Link: https://github.com/LuisHBM111/ISIS3510-GN47/tree/main/AnaCristina_Prototypes
 
 ## Kotlin Prototype:
 
