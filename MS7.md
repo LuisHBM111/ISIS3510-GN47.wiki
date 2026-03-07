@@ -45,7 +45,7 @@ On Primary = #20202
 Material Design System
 
 ## Typography:
-Jakarta
+Roboto from https://fonts.google.com
 
 ## Icons and Symbols:
 https://fonts.google.com/icons
