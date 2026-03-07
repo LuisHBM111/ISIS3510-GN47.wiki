@@ -1,6 +1,9 @@
 # At this point you have identified basic value proposition of your solution. Now, you have to complement it taking into account the following questions, How do the smart features help me to generate value?, How do the CAS features help me to generate value?.
 
-Smart Features:
+## Smart Features:
+When we want to generate value with the smart features, we expect an improvement on one or multiple quality attributes, that way the user will feel better while using the app. Basing us on the Quality Scenarios, we expect smart features like adaptive navigation modes, offline route caching, battery-aware performance adjustments, and automatic state recovery to generate value for the user. These features allow the system to maintain functionality even when conditions change, such as loss of connectivity, low battery levels, or system interruptions. By intelligently adapting to these situations, the application improves reliability, efficiency, and usability, ensuring that users can continue navigating the campus and accessing important information without significant interruptions.
+
+## CAS features:
 
 
 
