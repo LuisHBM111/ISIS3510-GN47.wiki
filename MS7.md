@@ -51,11 +51,11 @@ Roboto from https://fonts.google.com
 https://fonts.google.com/icons
 
 ## Navigational Patterns:
-* Bottom Navigation Bar
-* Hierarchical Navigation
-* Contextual Navigation
-* Segmented Navigation
-* Floating Action Button
+* Bottom Navigation Bar: Provides access to the main sections of the app such as Explore, Schedule, Alerts, and Settings.
+* Hierarchical Navigation: Allows users to navigate deeper into specific tasks such as route navigation or class directions with a back button to return.
+* Contextual Navigation: Interactive elements such as service cards and navigation buttons allow users to move directly to relevant features like directions or service details.
+* Floating Action Button (FAB): Used in the schedule screen for quick actions such as adding events.
+* Segmented Navigation: Used in features like the voice translator to switch between languages without leaving the screen.
 
 ## Images:
 TODO
