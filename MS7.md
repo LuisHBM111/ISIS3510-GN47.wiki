@@ -80,7 +80,8 @@ Used in features like the voice translator to switch between languages without l
 Images:
 
 <img width="400" height="804" alt="Screenshot 2026-03-07 at 12 33 54 AM" src="https://github.com/user-attachments/assets/fe4f7039-51e9-43e6-8040-433c95b6cb3a" />
-<img width="329" height="701" alt="Screenshot 2026-03-07 at 12 34 22 AM" src="https://github.com/user-attachments/assets/a124e656-0e55-408b-b926-87c5e9be20d1" />
+
+<img width="745" height="419" alt="Screenshot 2026-03-07 at 12 35 28 AM" src="https://github.com/user-attachments/assets/7cc0ef49-80af-469d-b263-a1ea4b909515" />
 
 
 ## Kotlin Prototype:
