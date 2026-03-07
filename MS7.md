@@ -75,7 +75,7 @@ Used in the schedule screen for quick actions such as adding events.
 ### Segmented Navigation: 
 Used in features like the voice translator to switch between languages without leaving the screen.
 
-## Swift Prototype 1:
+## Swift Prototype 1 Juan Pinto:
 
 Images:
 
@@ -84,6 +84,8 @@ Images:
 <img width="745" height="419" alt="Screenshot 2026-03-07 at 12 35 28 AM" src="https://github.com/user-attachments/assets/7cc0ef49-80af-469d-b263-a1ea4b909515" />
 
 Link: https://github.com/LuisHBM111/ISIS3510-GN47/tree/main/PrototypesJuanPinto
+
+## Swift Prototype 2 Ana Cristina Rodriguez:
 
 
 ## Kotlin Prototype:
