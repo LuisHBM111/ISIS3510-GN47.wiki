@@ -5,6 +5,7 @@ When we want to generate value with the smart features, we expect an improvement
 
 ## CAS features:
 
+we expect CAS features like context-aware route recommendations, location-based service suggestions, language adaptation, accessibility adjustments, and device-aware responses to generate value for the user. These features allow the system to react to factors such as the user’s location, schedule, battery level, connectivity, language preferences, and accessibility needs. By using this contextual information, the application improves personalization, usability, accessibility, and resilience, helping users receive the most appropriate support for their situation while navigating campus.
 
 
 # At this point you have defined all the important aspects of UI/UX (e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) icons; (iv) images and illustrations (v) UI prototype; (vi) navigational patterns.). Now you must apply these aspects and concepts to your prototype. You must design and show us these aspects in 2*X views (mockups). X is the number of members of your group.
