@@ -81,7 +81,17 @@ TODO
 
 Link: https://github.com/LuisHBM111/InteractiveMapUniandes.kts.git
 
-Video: TODO
+Video:
+https://github.com/user-attachments/assets/5987d0f5-5bcf-4685-9e86-a11abf0e285b
+
+Images:
+
+LogIn:
+<img width="855" height="1873" alt="image" src="https://github.com/user-attachments/assets/0024c172-dc96-46ea-acfa-9e4fe4f3e811" />
+
+Home:
+<img width="859" height="1879" alt="image" src="https://github.com/user-attachments/assets/d772ac63-5474-4171-8920-47df7776df0f" />
+
 
 ## Figma Mockups:
 
