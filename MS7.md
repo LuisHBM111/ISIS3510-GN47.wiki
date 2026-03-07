@@ -74,9 +74,6 @@ Used in the schedule screen for quick actions such as adding events.
 ### Segmented Navigation: 
 Used in features like the voice translator to switch between languages without leaving the screen.
 
-## Images:
-TODO
-
 ## Kotlin Prototype:
 
 Link: https://github.com/LuisHBM111/InteractiveMapUniandes.kts.git
