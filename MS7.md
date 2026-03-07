@@ -87,6 +87,12 @@ Link: https://github.com/LuisHBM111/ISIS3510-GN47/tree/main/PrototypesJuanPinto
 
 ## Swift Prototype 2 Ana Cristina Rodriguez:
 
+<img width="343" height="740" alt="Captura de pantalla 2026-03-07 a las 0 51 58" src="https://github.com/user-attachments/assets/581af17b-3a0a-4737-b002-06f0324148d0" />
+
+
+<img width="348" height="739" alt="Captura de pantalla 2026-03-07 a las 0 52 06" src="https://github.com/user-attachments/assets/43bb447a-0bba-4f7b-8268-0cba72b327bc" />
+
+
 
 ## Kotlin Prototype:
 
