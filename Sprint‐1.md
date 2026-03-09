@@ -1,3 +1,6 @@
+# Ethics video:
+https://drive.google.com/file/d/1H3L9bje09I6vvMeSm_c5BjSa-aWlVvEc/view?usp=sharing
+
 # 1. Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution.
 
 ### Problem:
