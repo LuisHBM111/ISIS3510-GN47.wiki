@@ -1,5 +1,210 @@
 # List all the business questions that you will implement with their respective type (and rationale).
+```
+1. Type 1 question: What app code functionality or area causes the most crashes? 
+```
+Justification: This is a type one question because it is designed to help the developer understand the performance of the app via the telemetry. In this case the question is focused on understanding what area of the app causes the most crashes. By this, the developers can try and fix code bugs or improve performance
+
+```
+2. Type 2 question: What is the best route to get from point A to point B? 
+```
+A: Your own position, a classroom or a building of the university. 
+
+B: A building or a classroom. 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ✅ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    3. Type 2 question: Given my current schedule and time, what is my next class? 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ✅ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    4. Type 2 question: Which restaurants have the best X near building C of the campus? 
+
+X: Food, price or rating. 
+
+C: An university buildings like ML, AU, etc. 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ❌ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    5. Type 2 question: What are the real-time augmented reality directions from location A to location B? 
+
+A: Your own position, a classroom or a building of the university. 
+
+B: A building or a classroom. 
+
+Justification:  
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ❌ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+    6. Type 3 question: Which core functionalities are the least used in the interactive map app?   
+
+Justification:  
+
+Does the question involve a time in which a functionality of the app has not being used? ✅ 
+
+Does the question involve information about the competence (similar apps)? ❌ 
+
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
+
+ 
+
+    7. Type 3 question: How long does it take the user to translate spoken instructions from others using the app?  
+
+Justification: 
+
+Does the question involve a time in which a functionality of the app has not being used? ✅ 
+
+Does the question involve information about the competence (similar apps)? ❌
+
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
+
+ 
+
+    8. Type 3 question: What is causing low engagement with certain areas of the map?
+
+Justification:  
+
+Does the question involve a time in which a functionality of the app has not being used? ✅  
+
+Does the question involve information about the competence (similar apps)? ❌ 
+
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅ 
+
+ 
+
+    9. Type 4 question: We are a business that could potentially collect data from the schedules and geographical locations of our users. What are the most frequented places/buildings at lunch time ? 
+
+Justification: This is a type 4 question because we are focusing on the benefits of data collection. We are asking ourselves how we can profit from this with a third-party company. 
+
+    10. Type 5 question: Our revenue plan is based mainly on selling user information to third parties (e.g. restaurants) and advertising businesses near campus to the users. What is the most efficient place to advertise in terms of clicks in our app? 
+
+ 
+Justification: This is a type 5 question because it is meant to answer more than one topic from the other types of questions. In this case, we are focusing on the user experience (type 2) because we want to know what the preferred advertising type for them is and on the best monetizing strategy (type 4).  
+
+
+```
+11. Type 1 question: Which app feature has the highest response time during peak hours?
+```
+
+
+Justification:
+
+Does the question involve any resources of the phone (memory usage, etc..)? ✅ 
+
+Does the question refer to possible points of failure, bugs, errors, or crashes ? ✅ 
+
+Is the data used for answering the questions internal (reports about the usage, information that you collected from the devices)? ✅ 
+
+Will the answer not be presented to the final user ? ✅ 
+
+
+```
+12. Type 3 question: Which app feature is being used the least in a day and should be prioritized for redesign or removal?
+```
+
+Justification:
+
+Does the question involve a time in which a functionality of the app has not being used? ✅
+
+Does the question involve information about the competence (similar apps)? ❌
+
+Does the answer have an impact in adding/removing/updating a feature/functionality? ✅
+
+```
+13. Type 4 question: Which campus areas have the highest student traffic during lunch hours that could be offered to restaurants for advertising partnerships?
+```
+
+Justification:
+
+Does the main purpose of this question involve making a profit? ✅
+
+Does the question need to use as a data source the way in which your users interact with the app? ✅
+
+Could the answer or related information be sold to third parties? ✅
+
+Does the answer help you to put/locate some adds or publicity in your app? ✅
+
+Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
+
+```
+14. Type 5 question: Which site recommendations create the highest user satisfaction and also lead to the most restaurant clicks?
+```
+
+Justification:
+
+It is a combination of type 2 and 4.
+
+Does the question involve the context of the user? ✅ 
+
+Does the question refer to personal information of the user? ❌ 
+
+Does the question refer to information that is related to the user interactions with the app? ✅ 
+
+Is the data used for answering the questions internal and could it be extended with external information? ✅ 
+
+Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)? ✅ 
+
+Does the answer try to help/guide/remind to the user something? ✅ 
+
+Does the main purpose of this question involve making a profit? ✅
+
+Does the question need to use as a data source the way in which your users interact with the app? ✅
+
+Could the answer or related information be sold to third parties? ✅
+
+Does the answer help you to put/locate some adds or publicity in your app? ✅
+
+Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
+
 # List all the implemented functionalities.
+
+zx
+
 # Design an analytics stack or pipeline
 # Describe the architecture of your solution by using the necessary diagrams, patterns, and tactics. 
 # Provide a rationale for your architectural design choices.
