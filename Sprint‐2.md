@@ -347,5 +347,66 @@ Did you have to investigate previously who (external person / group of people) w
 * Cache/local storage
 
 # Design an analytics stack or pipeline
+
+## analytics
+
+### Product analytics
+
+* qué funcionalidades se usan menos
+
+* qué áreas del mapa tienen bajo engagement
+
+* cuánto tarda cierta acción
+
+* qué recomendaciones generan más satisfacción
+
+* Implemented as:
+
+home_opened  map_viewed  route_started  place_detail_opened  favorite_added  schedule_imported  voice_translation_started  voice_translation_completed  restaurant_recommendation_clicked
+
+### Technical analytics / observability
+
+* qué módulo crashea más
+
+* qué feature tiene peor response time
+
+* errores en horas pico
+
+* Implemented as:
+
+app_crash  api_error  route_request_failed  screen_load_time  api_response_time  translation_latency
+
+### Context/location analytics
+
+* lugares más frecuentados en lunch time
+
+* tráfico por zonas
+
+* patrones de movimiento agregados
+
+* Implemented as:
+
+building_entered  place_viewed  route_completed  location_cluster_detected  restaurant_zone_visited
+
+### Context/location analytics
+
+* dónde poner ads
+
+* qué recomendaciones generan clicks
+
+* qué zonas convierten mejor
+
+* Implemented as:
+
+ad_impression  ad_clicked  restaurant_card_opened  sponsored_place_viewed  recommendation_shown  recommendation_accepted
+
+## Pipeline
+
+### 1. Layer
+### 2. Layer
+### 3. Layer
+### 4. Layer
+### 5. Layer
+
 # Describe the architecture of your solution by using the necessary diagrams, patterns, and tactics. 
 # Provide a rationale for your architectural design choices.
