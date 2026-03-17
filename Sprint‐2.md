@@ -201,6 +201,60 @@ Does the answer help you to put/locate some adds or publicity in your app? ✅
 
 Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
 
+## Type 1 (instrumentation/monitoring):
+
+* telemetry / analytics
+
+* crash reporting
+
+* performance monitoring
+
+* events per functionality
+
+## Type 2 (Contextual logic/User data):
+
+* user context
+
+* location services
+
+* schedule services
+
+* routing/navigation logic
+
+* places/restaurants data
+
+* recommendation/query logic
+
+## Type 3 (functionalities analytics):
+
+* event logging
+
+* feature usage analytics
+
+* map interaction analytics
+
+* medición de funnels o tiempos de uso
+
+## Type 4 (aggregate data):
+
+* historic data
+
+* aggregate queries
+
+* anonymized data
+
+* business intelligence / reporting
+
+## Type 5 (Personalization and monetization combine):
+
+* recomendations tracking
+
+* clicks tracking
+
+* link between recommendation, context and conversion
+
+* pads/recommendations
+
 # List all the implemented functionalities.
 
 ## User/Profile Service
