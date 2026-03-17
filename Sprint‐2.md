@@ -203,7 +203,94 @@ Did you have to investigate previously who (external person / group of people) w
 
 # List all the implemented functionalities.
 
-zx
+## User/Profile Service
+* Autenthication
+* Profile
+* Interzionalization
+* Settings
+* Favorites
+
+## Map service
+* Map Module
+* Location Module
+* Route/Navigation Module
+* Place Detail Module
+* AR / Camera Module
+
+## Schedule service
+* Schedule Module
+* Schedule Import Service
+
+## Traduction service
+* Voice Translation Module
+* Adapter/integration con AWS
+
+## Analytics engine
+* Analytics / Telemetry Module
+* Crash & Performance Monitoring
+
+## Front:
+* Authentication & User Profile
+
+* Home
+
+* Map Viewer
+
+* Route Navigation
+
+* Place Details
+
+* Favorites
+
+* Schedule
+
+* Voice Translation
+
+* QR/Camera Interaction
+
+* Settings / Language
+
+* Local Cache
+
+* Analytics Tracker
+
+## Back:
+
+* Auth/User Service
+
+* Places Service
+
+* Route Service
+
+* Schedule Service
+
+* Favorites Service
+
+* Recommendation/Ads Service
+
+* Analytics Ingestion Service
+
+## External services:
+
+* Map provider
+
+* GPS / geolocation APIs
+
+* AWS Translate
+
+* Crash/telemetry platform
+
+* Banner file import source
+
+## Persistence:
+
+* User DB
+
+* Places/Routes DB
+
+* Analytics/Event storage
+
+* Cache/local storage
 
 # Design an analytics stack or pipeline
 # Describe the architecture of your solution by using the necessary diagrams, patterns, and tactics. 
