@@ -348,8 +348,6 @@ Did you have to investigate previously who (external person / group of people) w
 
 # Design an analytics stack or pipeline
 
-## analytics
-
 ### Product analytics
 
 * qué funcionalidades se usan menos
