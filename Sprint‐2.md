@@ -400,13 +400,103 @@ building_entered  place_viewed  route_completed  location_cluster_detected  rest
 
 ad_impression  ad_clicked  restaurant_card_opened  sponsored_place_viewed  recommendation_shown  recommendation_accepted
 
+## General analytics flow
+
+* A user interacts with the app
+
+* The app creates an analytics event
+
+* The event is standardized with metadata
+
+* The event is temporarily stored locally if needed
+
+* The event is sent to the backend ingestion layer
+
+* The ingestion service validates and classifies it
+
+* The event is stored in analytical storage
+
+* Processing jobs aggregate events into metrics
+
+* Dashboards, reports, and business logic consume those metrics
+
 ## Pipeline
 
-### 1. Layer
-### 2. Layer
-### 3. Layer
-### 4. Layer
-### 5. Layer
+### 1. Layer (Collect)
+
+* the mobile application
+
+* the backend services
+
+* external integrations such as AWS Translate
+
+* the crash/performance monitoring SDK
+
+### 2. Layer (pre-ingest)
+
+* capture events in a consistent format
+
+* attach metadata
+
+* keep events temporarily if the device is offline
+
+* batch events before sending them
+
+### 3. Layer (Ingest)
+
+* receive event batches
+
+* validate schema
+
+* reject malformed events
+
+* enrich events if needed
+
+* classify events
+
+* route them to the correct storage or processing path
+
+### 4. Layer (Store)
+
+* users
+
+* schedules
+
+* favorites
+
+* places
+
+* routes
+
+* settings
+
+### 5. Layer (Compute)
+
+* cleans the data
+
+* aggregates it
+
+* computes KPIs
+
+* builds time-based summaries
+
+* anonymizes or generalizes sensitive signals when necessary
+
+### 6. Layer (Comsume)
+
+* developers
+
+* product managers
+
+* business stakeholders
+
+* recommendation services inside the app
+
+* advertising decision logic
+
+### Rationale for 6 layers:
+
+Although traditional analytics architectures are often described using five layers, this solution introduces an additional client-side tracking and buffering layer. This decision is motivated by the mobile nature of the application, where connectivity can be unstable and resource efficiency is critical. By separating client-side event handling from server-side ingestion, the system improves reliability, reduces network overhead, and ensures that analytics data is not lost during offline periods.
 
 # Describe the architecture of your solution by using the necessary diagrams, patterns, and tactics. 
 # Provide a rationale for your architectural design choices.
