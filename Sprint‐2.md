@@ -207,149 +207,211 @@ Did you have to investigate previously who (external person / group of people) w
 
 
 
-# Design constraints of BQs:
+# Design Constraints of Business Questions (BQs)
 
-## Type 1 (instrumentation/monitoring):
+Based on the defined business questions, we identified several architectural constraints that the system must satisfy. These constraints guide the design of the analytics pipeline, the system architecture, and the implemented features.
 
-Type 1 questions focus on technical performance and software reliability. Because of this, the architecture must support fine-grained instrumentation of the application.
+## Type 1 (Instrumentation / Monitoring)
+
+Type 1 questions focus on technical performance and software reliability.
 
 * The system must capture telemetry data from the mobile application.
+* The system must include crash reporting mechanisms associated with specific features or modules.
+* The system must monitor performance indicators such as response time, latency, and failures.
+* The system must register events at the feature or screen level.
+* Technical data must be available to developers and not necessarily exposed to end users.
 
-* The system must include crash reporting mechanisms associated with specific modules or functionalities.
+## Type 2 (Contextual Logic / User Data)
 
-* The system must monitor technical performance indicators such as response time, latency, and possible failure points.
+Type 2 questions require context-aware and user-centered responses.
 
-* The system must register events at the feature or screen level in order to identify which functionality is causing crashes or slowdowns.
+* The system must manage user context (location, time, schedule).
+* The system must integrate location services.
+* The system must support schedule management and queries.
+* The system must provide routing and navigation logic.
+* The system must maintain structured data of buildings, classrooms, and places.
+* The system must support recommendation logic based on context.
+* The system must respond in real-time or near real-time.
 
-* The collected technical data must be available to developers and not necessarily exposed to end users.
+## Type 3 (Usage Analytics)
 
-## Type 2 (Contextual logic/User data):
+Type 3 questions evaluate how users interact with the app.
 
-Type 2 questions require the app to provide personalized and context-sensitive answers to the end user. Therefore, the architecture must support contextual processing and access to user-related data.
+* The system must log user interaction events.
+* The system must track feature usage over time.
+* The system must capture map interaction and engagement data.
+* The system must measure usage time and task duration.
+* The system must store historical data for analysis.
+* The system must support product decision-making (improve/remove features).
 
-* The system must manage user context, including current position, time, and schedule.
+## Type 4 (Aggregated Data / Business Intelligence)
 
-* The system must integrate location services to support route calculation and nearby recommendations.
+Type 4 questions focus on extracting value from aggregated data.
 
-* The system must support schedule management and schedule-based queries.
+* The system must store historical data.
+* The system must support aggregated queries over time and location.
+* The system must process data at an aggregated level.
+* The system should anonymize or de-identify sensitive data.
+* The system must support reporting and business intelligence.
+* The system must separate operational data from analytical data.
 
-* The system must provide routing and navigation logic, including real-time guidance.
+## Type 5 (Personalization + Monetization)
 
-* The system must maintain structured information about campus places, classrooms, buildings, and restaurants.
+Type 5 questions combine user experience and business goals.
 
-* The system must support recommendation and query mechanisms that combine internal data with contextual inputs.
+* The system must track shown recommendations.
+* The system must track clicks and interactions with ads.
+* The system must link context, interaction, and conversion.
+* The system must support analytics for ads and recommendations.
+* The system must evaluate both user satisfaction and business outcomes.
+* The system must maintain traceability between personalization and monetization.
 
-* The system must respond in real time or near real time, since the answers are intended to guide the user during app usage.
-
-## Type 3 (functionalities analytics):
-
-Type 3 questions aim to evaluate how users interact with the application over time in order to improve, redesign, or remove features. This introduces product-analytics constraints.
-
-* The system must log user interaction events across the main app functionalities.
-
-* The system must track feature usage frequency over time.
-
-* The system must capture map interaction analytics, including engagement with different areas or screens.
-
-* The system must measure usage times, task duration, and possible interaction funnels.
-
-* The system must preserve historical data in order to compare feature adoption and identify underused functionalities.
-
-* The resulting data must support product decision-making, such as redesigning, improving, or removing features.
-
-## Type 4 (aggregate data):
-
-Type 4 questions focus on extracting business value from aggregated user data. This means the architecture must support analytical processing beyond operational app behavior.
-
-* The system must store historical data for later analysis.
-
-* The system must support aggregate queries over time, location, and user activity patterns.
-
-* The system must process data at an aggregated level rather than only at the individual level.
-
-* The system should anonymize or de-identify sensitive user data, especially when dealing with location and schedules.
-
-* The architecture must support reporting and business intelligence capabilities for external or internal stakeholders.
-
-* The system must separate operational data from analytical data to make large-scale aggregated analysis more feasible.
-
-## Type 5 (Personalization and monetization combine):
-
-Type 5 questions combine user-centered recommendations with business and monetization goals. This creates constraints that connect analytics, recommendation logic, and conversion measurement.
-
-* The system must track which recommendations are shown to users.
-
-* The system must track user clicks and interactions with sponsored content or restaurants.
-
-* The system must link recommendation context, user interaction, and conversion outcomes.
-
-* The system must support analytics for advertisements, placements, and recommendation effectiveness.
-
-* The system must evaluate both user satisfaction and business outcomes at the same time.
-
-* The architecture must support the coexistence of personalization logic and monetization logic without losing traceability between them.
-
-After this, we can define the requirements.
+---
 
 # Requirements
 
+Based on the constraints above, we define the requirements of the system.
+
 ## Functional Requirements
 
-* Core Navigation and Map Features
+### Core Navigation and Map Features
+* The app must display the campus map.
+* The app must allow users to search for buildings, classrooms, and places.
+* The app must calculate the fastest route from point A to point B.
+* The app must display step-by-step navigation and ETA.
+* The app must support route recalculation when needed.
 
-* Schedule Features
+### Schedule Features
+* The app must allow users to upload or create their class schedule.
+* The app must store the schedule for future use.
+* The app must identify the next class based on current time.
+* The app must connect the next class to navigation.
 
-* Localization and Positioning Features
+### Localization and Positioning Features
+* The app must detect the user’s location using geolocation APIs.
+* The app must support QR-based building identification.
+* The app must allow users to compare their location with campus buildings.
+* The app should support AR navigation when available.
 
-* Place and Restaurant Features
+### Place and Restaurant Features
+* The app must display information about buildings and places.
+* The app must show nearby restaurants and services.
+* The app must allow filtering (food, price, rating).
+* The app should provide contextual recommendations.
 
-* User Account and Personalization Features
+### User Account and Personalization Features
+* The app must allow user authentication.
+* The app must allow saving favorite places.
+* The app must allow managing user settings.
+* The app must support language switching.
+* The app should personalize content based on context.
 
-* Translation Features
+### Translation Features
+* The app should provide translation for instructions or labels.
+* The app must support multilingual UI and building names.
 
-* Admin Features
+### Admin Features
+* The system must allow admins to update building information.
+* The system must allow admins to update routes (closures, maintenance).
+* The system must propagate updates to users.
 
-* Analytics and Monetization Features
+### Analytics and Monetization Features
+* The system must collect usage events.
+* The system must collect crash and performance data.
+* The system must track recommendations, impressions, and clicks.
+* The system must support aggregated analytics for business questions.
+
+---
 
 ## Non-Functional Requirements
 
-* Performance
+### Performance
+* The system must provide fast route calculations.
+* The system must remain responsive during peak hours.
+* The system should minimize latency in navigation and AR.
 
-* Availability
+### Availability
+* Core navigation must remain available during high demand.
+* The system should degrade gracefully if some services fail.
 
-* Resilience
+### Resilience
+* The app must preserve navigation state after interruptions.
+* The system must handle connectivity loss.
+* The system must queue and sync events later.
 
-* Usability
+### Usability
+* The app must be easy to use for new students.
+* The app must provide clear navigation and guidance.
 
-* Accessibility
+### Accessibility
+* The system should support dynamic text scaling.
+* The system should support screen readers.
+* The system should support high contrast and large controls.
 
-* Efficiency
+### Efficiency
+* The system should optimize battery usage.
+* The app should reduce resource usage in low battery mode.
 
-* Scalability
+### Scalability
+* The backend must handle peak traffic (semester start, class changes).
+* The system must scale route and map requests.
 
-* Internationalization
+### Internationalization
+* The app must support multiple languages.
+* The system should provide fallback translations.
 
-* Data Integrity
+### Data Integrity
+* The system must ensure consistency of building and route data.
+* The system must validate admin updates.
 
-* Security
+### Security
+* The system must protect user data.
+* The system must enforce authentication and roles.
 
-* Interoperability
+### Interoperability
+* The system must integrate with external APIs (maps, translation, analytics).
+
+---
 
 ## Technological Constraints
 
-* Platform Constraints
+### Platform Constraints
+* The system is mobile-first.
+* The system must operate under mobile device limitations (battery, memory).
 
-* Algorithmic Constraints
+### Algorithmic Constraints
+* The routing model is based on a graph.
+* Shortest path is computed using Dijkstra’s algorithm.
+* Route quality depends on accurate weights (travel time).
 
-* Data Constraints
+### Data Constraints
+* The system requires structured campus data.
+* The system depends on valid user schedules.
+* The system must separate operational and analytical data.
 
-* Integration Constraints
+### Integration Constraints
+* The system depends on geolocation APIs.
+* The system integrates with AWS Translate or similar.
+* QR functionality depends on physical deployment.
 
-* Connectivity Constraints
+### Connectivity Constraints
+* The system must work under unstable connectivity.
+* The system must support caching and synchronization.
 
-* Analytics Constraints
+### Analytics Constraints
+* The system must support event tracking.
+* The system must support product analytics and observability.
 
-* Ethical Constraints
+### Ethical Constraints
+* The system must handle location and schedule data carefully.
+* Analytics must be anonymized or aggregated when needed.
+* Monetization must avoid exposing identifiable user data.
+
+
+
+
+
+
 
 # List all the implemented functionalities.
 
