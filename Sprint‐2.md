@@ -653,47 +653,6 @@ This layer makes analytics useful for decision-making.
 
 ---
 
-# Product Analytics vs Technical Observability
-
-The pipeline supports two complementary flows.
-
-## Product Analytics
-This flow helps answer questions related to:
-* feature usage
-* map engagement
-* recommendations
-* restaurant clicks
-* user behavior
-* monetization
-
-### Example events
-* Route requested
-* Next class viewed
-* Favorite added
-* Restaurant clicked
-* Recommendation shown
-* Ad clicked
-
-## Technical Observability
-This flow helps answer questions related to:
-* crashes
-* errors
-* latency
-* slow features
-* unstable screens
-
-### Example events
-* Crash detected
-* API request failed
-* Route response delayed
-* Screen load time recorded
-
-### Why the distinction matters
-* Product analytics improves the user experience and product design.
-* Technical observability improves reliability and performance.
-
----
-
 # Event Structure
 
 Each event should follow a standard structure.
