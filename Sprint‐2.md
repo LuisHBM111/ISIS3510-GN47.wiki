@@ -407,18 +407,7 @@ Based on the constraints above, we define the requirements of the system.
 * Analytics must be anonymized or aggregated when needed.
 * Monetization must avoid exposing identifiable user data.
 
-
-
-
-
-
-
-# List all the implemented functionalities.
-
-
-
-
-
+---------------------------------------
 
 # Implemented Functionalities
 
@@ -462,96 +451,16 @@ For this sprint, the implementation will focus on front-end views and smart/cont
 ## Settings
 * User settings screen
 
-## Notes
-* This sprint focuses on front-end implementation.
-* Backend responses such as routes, schedules, buildings, and restaurant data will be simulated with mock data.
-* AR navigation, real backend routing, and real schedule import are left for future iterations.
+
+----------------------------
+
+
+# Design an analytics stack or pipeline
 
 
 
 
 
-
-
-
-
-## Pipeline
-
-### 1. Layer (Collect)
-
-* the mobile application
-
-* the backend services
-
-* external integrations such as AWS Translate
-
-* the crash/performance monitoring SDK
-
-### 2. Layer (pre-ingest)
-
-* capture events in a consistent format
-
-* attach metadata
-
-* keep events temporarily if the device is offline
-
-* batch events before sending them
-
-### 3. Layer (Ingest)
-
-* receive event batches
-
-* validate schema
-
-* reject malformed events
-
-* enrich events if needed
-
-* classify events
-
-* route them to the correct storage or processing path
-
-### 4. Layer (Store)
-
-* users
-
-* schedules
-
-* favorites
-
-* places
-
-* routes
-
-* settings
-
-### 5. Layer (Compute)
-
-* cleans the data
-
-* aggregates it
-
-* computes KPIs
-
-* builds time-based summaries
-
-* anonymizes or generalizes sensitive signals when necessary
-
-### 6. Layer (Comsume)
-
-* developers
-
-* product managers
-
-* business stakeholders
-
-* recommendation services inside the app
-
-* advertising decision logic
-
-### Rationale for 6 layers:
-
-Although traditional analytics architectures are often described using five layers, this solution introduces an additional client-side tracking and buffering layer. This decision is motivated by the mobile nature of the application, where connectivity can be unstable and resource efficiency is critical. By separating client-side event handling from server-side ingestion, the system improves reliability, reduces network overhead, and ensures that analytics data is not lost during offline periods.
 
 # Describe the architecture of your solution by using the necessary diagrams, patterns, and tactics. 
 # Provide a rationale for your architectural design choices.
