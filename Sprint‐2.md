@@ -201,15 +201,27 @@ Does the answer help you to put/locate some adds or publicity in your app? ✅
 
 Did you have to investigate previously who (external person / group of people) would be interested in the answer? ✅
 
+---------------------------------------
+
+
+
+
+
+# Design constraints of BQs:
+
 ## Type 1 (instrumentation/monitoring):
 
-* telemetry / analytics
+Type 1 questions focus on technical performance and software reliability. Because of this, the architecture must support fine-grained instrumentation of the application.
 
-* crash reporting
+* The system must capture telemetry data from the mobile application.
 
-* performance monitoring
+* The system must include crash reporting mechanisms associated with specific modules or functionalities.
 
-* events per functionality
+* The system must monitor technical performance indicators such as response time, latency, and possible failure points.
+
+* The system must register events at the feature or screen level in order to identify which functionality is causing crashes or slowdowns.
+
+* The collected technical data must be available to developers and not necessarily exposed to end users.
 
 ## Type 2 (Contextual logic/User data):
 
@@ -254,6 +266,11 @@ Did you have to investigate previously who (external person / group of people) w
 * link between recommendation, context and conversion
 
 * pads/recommendations
+
+
+
+
+
 
 # List all the implemented functionalities.
 
