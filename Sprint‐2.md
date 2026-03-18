@@ -289,7 +289,67 @@ Type 5 questions combine user-centered recommendations with business and monetiz
 
 * The architecture must support the coexistence of personalization logic and monetization logic without losing traceability between them.
 
+After this, we can define the requirements.
 
+# Requirements
+
+## Functional Requirements
+
+* Core Navigation and Map Features
+
+* Schedule Features
+
+* Localization and Positioning Features
+
+* Place and Restaurant Features
+
+* User Account and Personalization Features
+
+* Translation Features
+
+* Admin Features
+
+* Analytics and Monetization Features
+
+## Non-Functional Requirements
+
+* Performance
+
+* Availability
+
+* Resilience
+
+* Usability
+
+* Accessibility
+
+* Efficiency
+
+* Scalability
+
+* Internationalization
+
+* Data Integrity
+
+* Security
+
+* Interoperability
+
+## Technological Constraints
+
+* Platform Constraints
+
+* Algorithmic Constraints
+
+* Data Constraints
+
+* Integration Constraints
+
+* Connectivity Constraints
+
+* Analytics Constraints
+
+* Ethical Constraints
 
 # List all the implemented functionalities.
 
