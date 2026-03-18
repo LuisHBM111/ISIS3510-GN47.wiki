@@ -225,50 +225,61 @@ Type 1 questions focus on technical performance and software reliability. Becaus
 
 ## Type 2 (Contextual logic/User data):
 
-* user context
+* The system must manage user context, including current position, time, and schedule.
 
-* location services
+* The system must integrate location services to support route calculation and nearby recommendations.
 
-* schedule services
+* The system must support schedule management and schedule-based queries.
 
-* routing/navigation logic
+* The system must provide routing and navigation logic, including real-time guidance.
 
-* places/restaurants data
+* The system must maintain structured information about campus places, classrooms, buildings, and restaurants.
 
-* recommendation/query logic
+* The system must support recommendation and query mechanisms that combine internal data with contextual inputs.
+
+* The system must respond in real time or near real time, since the answers are intended to guide the user during app usage.
 
 ## Type 3 (functionalities analytics):
 
-* event logging
+* The system must log user interaction events across the main app functionalities.
 
-* feature usage analytics
+* The system must track feature usage frequency over time.
 
-* map interaction analytics
+* The system must capture map interaction analytics, including engagement with different areas or screens.
 
-* medición de funnels o tiempos de uso
+* The system must measure usage times, task duration, and possible interaction funnels.
+
+* The system must preserve historical data in order to compare feature adoption and identify underused functionalities.
+
+* The resulting data must support product decision-making, such as redesigning, improving, or removing features.
 
 ## Type 4 (aggregate data):
 
-* historic data
+* The system must store historical data for later analysis.
 
-* aggregate queries
+* The system must support aggregate queries over time, location, and user activity patterns.
 
-* anonymized data
+* The system must process data at an aggregated level rather than only at the individual level.
 
-* business intelligence / reporting
+* The system should anonymize or de-identify sensitive user data, especially when dealing with location and schedules.
+
+* The architecture must support reporting and business intelligence capabilities for external or internal stakeholders.
+
+* The system must separate operational data from analytical data to make large-scale aggregated analysis more feasible.
 
 ## Type 5 (Personalization and monetization combine):
 
-* recomendations tracking
+* The system must track which recommendations are shown to users.
 
-* clicks tracking
+* The system must track user clicks and interactions with sponsored content or restaurants.
 
-* link between recommendation, context and conversion
+* The system must link recommendation context, user interaction, and conversion outcomes.
 
-* pads/recommendations
+* The system must support analytics for advertisements, placements, and recommendation effectiveness.
 
+* The system must evaluate both user satisfaction and business outcomes at the same time.
 
-
+* The architecture must support the coexistence of personalization logic and monetization logic without losing traceability between them.
 
 
 
