@@ -415,166 +415,65 @@ Based on the constraints above, we define the requirements of the system.
 
 # List all the implemented functionalities.
 
-## User/Profile Service
-* Autenthication
-* Profile
-* Interzionalization
-* Settings
-* Favorites
 
-## Map service
-* Map Module
-* Location Module
-* Route/Navigation Module
-* Place Detail Module
-* AR / Camera Module
 
-## Schedule service
-* Schedule Module
-* Schedule Import Service
 
-## Traduction service
-* Voice Translation Module
-* Adapter/integration con AWS
 
-## Analytics engine
-* Analytics / Telemetry Module
-* Crash & Performance Monitoring
 
-## Front:
-* Authentication & User Profile
+# Implemented Functionalities
 
-* Home
+For this sprint, the implementation will focus on front-end views and smart/context-aware mobile features. Backend logic will be simulated with mock data where necessary.
 
-* Map Viewer
+## User and Session Features
+* Login view
+* Mock user session
+* Logout action
 
-* Route Navigation
+## Main Navigation Features
+* Home screen
+* Campus map view
+* Route view with mocked fastest route
+* Step-by-step navigation UI
+* ETA display
 
-* Place Details
+## Schedule Features
+* Schedule view
+* “Next class” quick access card
+* Navigation from next class to route screen
+* Mock schedule data
 
-* Favorites
+## Place Features
+* Place/building detail view
+* Building information (name, image, services, hours)
+* Favorites functionality
+* Favorites list
 
-* Schedule
+## Restaurant Features
+* Nearby restaurants view
+* Restaurant filtering by food, price, or rating
+* Contextual recommendations based on selected building or location
 
-* Voice Translation
+## Localization and Context-Aware Features
+* Language switch (Spanish / English)
+* Geolocation-based current position
+* QR-based building detection
+* Context-aware route origin using current position or selected place
 
-* QR/Camera Interaction
+## Settings
+* User settings screen
 
-* Settings / Language
+## Notes
+* This sprint focuses on front-end implementation.
+* Backend responses such as routes, schedules, buildings, and restaurant data will be simulated with mock data.
+* AR navigation, real backend routing, and real schedule import are left for future iterations.
 
-* Local Cache
 
-* Analytics Tracker
 
-## Back:
 
-* Auth/User Service
 
-* Places Service
 
-* Route Service
 
-* Schedule Service
 
-* Favorites Service
-
-* Recommendation/Ads Service
-
-* Analytics Ingestion Service
-
-## External services:
-
-* Map provider
-
-* GPS / geolocation APIs
-
-* AWS Translate
-
-* Crash/telemetry platform
-
-* Banner file import source
-
-## Persistence:
-
-* User DB
-
-* Places/Routes DB
-
-* Analytics/Event storage
-
-* Cache/local storage
-
-# Design an analytics stack or pipeline
-
-### Product analytics
-
-* qué funcionalidades se usan menos
-
-* qué áreas del mapa tienen bajo engagement
-
-* cuánto tarda cierta acción
-
-* qué recomendaciones generan más satisfacción
-
-* Implemented as:
-
-home_opened  map_viewed  route_started  place_detail_opened  favorite_added  schedule_imported  voice_translation_started  voice_translation_completed  restaurant_recommendation_clicked
-
-### Technical analytics / observability
-
-* qué módulo crashea más
-
-* qué feature tiene peor response time
-
-* errores en horas pico
-
-* Implemented as:
-
-app_crash  api_error  route_request_failed  screen_load_time  api_response_time  translation_latency
-
-### Context/location analytics
-
-* lugares más frecuentados en lunch time
-
-* tráfico por zonas
-
-* patrones de movimiento agregados
-
-* Implemented as:
-
-building_entered  place_viewed  route_completed  location_cluster_detected  restaurant_zone_visited
-
-### Context/location analytics
-
-* dónde poner ads
-
-* qué recomendaciones generan clicks
-
-* qué zonas convierten mejor
-
-* Implemented as:
-
-ad_impression  ad_clicked  restaurant_card_opened  sponsored_place_viewed  recommendation_shown  recommendation_accepted
-
-## General analytics flow
-
-* A user interacts with the app
-
-* The app creates an analytics event
-
-* The event is standardized with metadata
-
-* The event is temporarily stored locally if needed
-
-* The event is sent to the backend ingestion layer
-
-* The ingestion service validates and classifies it
-
-* The event is stored in analytical storage
-
-* Processing jobs aggregate events into metrics
-
-* Dashboards, reports, and business logic consume those metrics
 
 ## Pipeline
 
