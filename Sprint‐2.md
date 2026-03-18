@@ -225,6 +225,8 @@ Type 1 questions focus on technical performance and software reliability. Becaus
 
 ## Type 2 (Contextual logic/User data):
 
+Type 2 questions require the app to provide personalized and context-sensitive answers to the end user. Therefore, the architecture must support contextual processing and access to user-related data.
+
 * The system must manage user context, including current position, time, and schedule.
 
 * The system must integrate location services to support route calculation and nearby recommendations.
@@ -241,6 +243,8 @@ Type 1 questions focus on technical performance and software reliability. Becaus
 
 ## Type 3 (functionalities analytics):
 
+Type 3 questions aim to evaluate how users interact with the application over time in order to improve, redesign, or remove features. This introduces product-analytics constraints.
+
 * The system must log user interaction events across the main app functionalities.
 
 * The system must track feature usage frequency over time.
@@ -255,6 +259,8 @@ Type 1 questions focus on technical performance and software reliability. Becaus
 
 ## Type 4 (aggregate data):
 
+Type 4 questions focus on extracting business value from aggregated user data. This means the architecture must support analytical processing beyond operational app behavior.
+
 * The system must store historical data for later analysis.
 
 * The system must support aggregate queries over time, location, and user activity patterns.
@@ -268,6 +274,8 @@ Type 1 questions focus on technical performance and software reliability. Becaus
 * The system must separate operational data from analytical data to make large-scale aggregated analysis more feasible.
 
 ## Type 5 (Personalization and monetization combine):
+
+Type 5 questions combine user-centered recommendations with business and monetization goals. This creates constraints that connect analytics, recommendation logic, and conversion measurement.
 
 * The system must track which recommendations are shown to users.
 
