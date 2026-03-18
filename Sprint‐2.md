@@ -657,17 +657,6 @@ This layer makes analytics useful for decision-making.
 
 Each event should follow a standard structure.
 
-## Common fields
-* `event_name`
-* `timestamp`
-* `user_id` or `session_id`
-* `screen_name`
-* `feature_name`
-* `language`
-* `device_type`
-* `location_context` (if applicable)
-* `metadata`
-
 ## Example
 ```json
 {
