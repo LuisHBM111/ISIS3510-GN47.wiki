@@ -434,22 +434,15 @@ For this sprint, the implementation will focus on front-end views and smart/cont
 ## Place Features
 * Place/building detail view
 * Building information (name, image, services, hours)
-* Favorites functionality
-* Favorites list
 
 ## Restaurant Features
 * Nearby restaurants view
 * Restaurant filtering by food, price, or rating
-* Contextual recommendations based on selected building or location
 
 ## Localization and Context-Aware Features
-* Language switch (Spanish / English)
+* Real time voice translation
 * Geolocation-based current position
-* QR-based building detection
 * Context-aware route origin using current position or selected place
-
-## Settings
-* User settings screen
 
 
 ----------------------------
