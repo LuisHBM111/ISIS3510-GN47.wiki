@@ -8,4 +8,4 @@ Backend: https://github.com/LuisHBM111/InteractiveMapUniandes_Back
 
 Ethics video 1: https://drive.google.com/file/d/1H3L9bje09I6vvMeSm_c5BjSa-aWlVvEc/view?usp=sharing
 
-Ethics video 2: 
+Ethics video 2: https://drive.google.com/file/d/1wZCpHYAgqeBFHckETZbnFzAptXgRYU4K/view?usp=sharing
