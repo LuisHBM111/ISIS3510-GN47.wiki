@@ -659,3 +659,70 @@ In the case of our app, the login screen does not directly navigate by itself. I
 <img width="858" height="465" alt="Screenshot 2026-03-20 at 11 02 53 PM" src="https://github.com/user-attachments/assets/fc22b3ed-4820-4306-99ec-e59301eb341d" />
 Once a user creates a class, the Home screen and Route screen can both react to the same updated schedule. This creates consistency across the application and avoids duplicated data handling.
 
+# Implementation Video and Requirements Compliance
+
+https://github.com/user-attachments/assets/11afc1b2-370d-4bdd-a86b-25e0a3f4c16d
+
+# Mobile App Requirements Compliance
+
+## 1. Sensor Usage
+The app uses multiple phone sensors:
+- **GPS (Google Maps API)** to obtain the user’s current location and enable navigation.
+- **Camera (QR Scanner with ML Kit)** to scan QR codes and trigger routes automatically.
+
+---
+
+## 2. Type 2 Questions
+The app answers dynamic questions such as:
+- *“How do I get from point A to point B?”*
+
+These require:
+- User input (origin/destination or QR)
+- Backend computation (Dijkstra algorithm)
+- Dynamic responses (JSON routing)
+
+---
+
+## 3. Context Awareness
+The app adapts based on user context:
+- Uses **current location** as origin
+- Uses **QR codes** to define destinations
+- Adjusts behavior depending on user actions and session
+
+---
+
+## 4. Smart Features
+The app includes intelligent features:
+- Automatic route generation (backend)
+- QR-based navigation
+- Location-based interactions
+- Interactive map with dynamic updates
+
+---
+
+## 5. Authentication
+User authentication is implemented using **Firebase Authentication**:
+- Login and Signup (email/password)
+- Session persistence
+- Password reset
+
+---
+
+## 6. External Services
+The app integrates several external services:
+- **Custom backend (Flask)** for routing
+- **Google Maps API** for map visualization
+- **ML Kit** for QR scanning
+- **Firebase Auth** for authentication
+
+---
+
+## Conclusion
+The application fulfills all requirements by combining:
+- Sensor usage
+- Context-aware logic
+- Smart features
+- Authentication
+- External service integration
+
+Resulting in a functional and intelligent mobile app.
