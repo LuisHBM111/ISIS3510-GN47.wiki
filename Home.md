@@ -6,4 +6,6 @@ Android implementation: https://github.com/LuisHBM111/InteractiveMapUniandes.kts
 
 Backend: https://github.com/LuisHBM111/InteractiveMapUniandes_Back
 
-Ethics video: https://drive.google.com/file/d/1H3L9bje09I6vvMeSm_c5BjSa-aWlVvEc/view?usp=sharing
+Ethics video 1: https://drive.google.com/file/d/1H3L9bje09I6vvMeSm_c5BjSa-aWlVvEc/view?usp=sharing
+
+Ethics video 2: 
