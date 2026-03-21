@@ -633,4 +633,29 @@ Each event should follow a standard structure.
 ```
 
 # Describe the architecture of your solution by using the necessary diagrams, patterns, and tactics. 
+
+## Overview
+Our project is a campus navigation mobile application built with a clear separation between frontend and backend responsibilities. The frontend is responsible for user interaction, navigation flow, and presentation of information. The backend is responsible for schedule-related logic, route-related logic, and data processing. In this sprint, the frontend uses mock data for some flows, but it was designed so real backend integration can be added later without major structural changes.
+
+The main architectural goal was to keep the app modular, maintainable, and easy to extend. We also wanted the home screen to act as the central navigation hub connecting the main user flows: login, route visualization, create schedule, and load schedule.
+
+## Architecture Pattern
+We use a client-server architecture at the system level, in our case, the mobile app frontend acts as the client while the backend services act as the server-side logic for schedules and routing.
+
 # Provide a rationale for your architectural design choices.
+
+## System Context Diagram
+<img width="883" height="102" alt="Screenshot 2026-03-20 at 10 59 06 PM" src="https://github.com/user-attachments/assets/74283eb7-aa01-408b-95bd-ed88c3425164" />
+
+This diagram shows the system at the highest level. The user interacts only with the mobile application. The frontend communicates with backend services, and the backend depends on campus-related data sources such as route data and schedule inputs. This helps explain the boundary of the system and the main external dependencies.
+
+## Login Sequence diagram
+
+<img width="844" height="342" alt="Screenshot 2026-03-20 at 11 02 21 PM" src="https://github.com/user-attachments/assets/865383b9-f707-4cc6-b2b2-4bde4e897dca" />
+
+In the case of our app, the login screen does not directly navigate by itself. Instead, it updates the shared application state. Once the state changes, the root view re-directs the user to the home screen. 
+#Route sequence diagram
+
+<img width="858" height="465" alt="Screenshot 2026-03-20 at 11 02 53 PM" src="https://github.com/user-attachments/assets/fc22b3ed-4820-4306-99ec-e59301eb341d" />
+Once a user creates a class, the Home screen and Route screen can both react to the same updated schedule. This creates consistency across the application and avoids duplicated data handling.
+
