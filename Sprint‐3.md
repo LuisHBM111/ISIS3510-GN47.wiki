@@ -4,6 +4,11 @@
 
 # Specify what are your BQs for this sprint
 
+```
+1. Type 1 question: Which app feature has the highest response time during peak hours?
+```
+We implemented a timestamp that measures the time spent when a task is executed in the app. When the user triggers an action, we capture the start time before the API call and compute the time spent on the task. This value is persisted, allowing us to accumulate records of different timestamps. 
+
 # Specify what is your eventual connectivity strategies in IOS app
 ## - Scenario 1: No internet when calculating route
 The Route feature requests directions by calling CampusAPI.route(from:to:) over HTTPS. If the device has no internet connection, the URLSession request fails with an error. This is handled in RouteViewModel, which catches the error and checks NetworkMonitor.isConnected. If the device is offline but the same route was previously calculated, the app retrieves the cached RouteResponse from UserDefaults using CampusCache. If there is no cached data available, a message that indicated the problem will be displayed to the user. When the device is online, the response is successfully fetched, decoded, and immediately stored in the cache. 
