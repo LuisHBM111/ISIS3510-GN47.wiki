@@ -28,6 +28,14 @@ When the app opens with no internet connection:
 
 # Specify what is your local storage strategy(ies).
 
+What we persist locally:
+
+Translation History: Every time the user stops a recording, the new TranslationEntry is appended to the history array and the full list is saved . On next launch, the history is restored automatically.
+
+Last Selected Map Filter: when the user selects a building category filter, the value is saved and on the next launch, MapViewModel restores the last filter used so the user continues seeing the same thing they did before the issue.
+
+Cached Routes: Every successful route calculation is saved in cache. This allows the app to show previously calculated routes when the device is offline.
+
 # Specify what is your multi-threading strategy(ies)
 
 # Specify what is your caching strategy(ies)
