@@ -1,6 +1,9 @@
 # List all the features that you will deliver in this sprint
 1. Real-time voice translator
-2. Map 
+2. Map view of the campus with device location
+3. Upload schedule
+4. User login and authentication
+5. Manual schedule creation
 
 # Specify what are your BQs for this sprint
 
