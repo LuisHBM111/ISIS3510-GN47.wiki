@@ -38,4 +38,14 @@ Cached Routes: Every successful route calculation is saved. This allows the app 
 
 # Specify what is your multi-threading strategy(ies)
 
+## 1. @MainActor isolation on ViewModels
+All ViewModels (RouteViewModel, VoiceTranslatorViewModel, CampusAppState) are annotated with @MainActor, ensuring that all UI state updates happen on the main thread. This prevents concurrency issues when updating published properties and eliminates the need to manually dispatch code to the main thread.
+
+## 2. async/await for network calls
+Route calculation in CampusAPI.route() uses async/await. This suspends execution on the calling task without blocking the main thread, keeping the UI fully responsive while the backend responds. 
+
+#3. Task {} 
+Is used for fire-and-forget. This way the cache reads and writes (response times, translation history, map filter) are dispatched with Task {} so they don't block the main thread. 
+
+
 # Specify what is your caching strategy(ies)
