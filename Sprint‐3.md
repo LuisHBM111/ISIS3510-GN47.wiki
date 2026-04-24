@@ -4,7 +4,19 @@
 
 # Specify what are your BQs for this sprint
 
-# Specify what is your eventual connectivity strategy(ies
+# Specify what is your eventual connectivity strategies in IOS app
+## - Scenario 1: No internet when calculating route
+The Route feature requests directions by calling CampusAPI.route(from:to:) over HTTPS. If the device has no internet connection, the URLSession request fails with an error. This is handled in RouteViewModel, which catches the error and checks NetworkMonitor.isConnected. If the device is offline but the same route was previously calculated, the app retrieves the cached RouteResponse from UserDefaults using CampusCache. If there is no cached data available, a message that indicated the problem will be displayed to the user. When the device is online, the response is successfully fetched, decoded, and immediately stored in the cache. 
+
+## - Scenario 2: Connection lost while using the map
+The Map view relies on local building data from CampusMockData and the device’s GPS, allowing it to function fully offline. However, features like showing restaurant ratings, that depend on network access could fail. To address this, when there is no connection , the user is informed about the network problem through a red banner that appears at the top of the map displaying the message: “Sin conexión — mostrando datos locales.” Despite the loss of connectivity, the map continues to operate normally using cached or local data of the campus buildings, and the banner automatically disappears once the connection is restored.
+
+## - Scenario 3: App opens with no internet connection
+When the app opens with no internet connection: 
+- The route view loads the last cached route if available, so the user can still see their last calculated path. 
+- The campus buildings shown on the map load immediately from local data with no issues. 
+- Translation feature can not be used and the user is informed about this. 
+- The Schedule loads from UserDefaults persistence, showing the last saved schedule
 
 # Specify what is your local storage strategy(ies).
 
