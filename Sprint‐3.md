@@ -2,8 +2,10 @@
 1. Real-time voice translator
 2. Map view of the campus with device location
 3. Upload schedule
-4. User login and authentication
-5. Manual schedule creation
+4. Manual schedule creation
+5. Offline handling scenarios
+6. Cache implementation for most recent routes
+7. Local storage for schedule
 
 # Specify what are your BQs for this sprint
 
