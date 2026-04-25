@@ -22,6 +22,9 @@ We implemented a cache that keeps track of the routes the student is taking with
 We implemented a timestamp that measures the time spent when a task is executed in the app. When the user triggers an action, we capture the start time before the API call and compute the time spent on the task. This value is persisted, allowing us to accumulate records of different timestamps. 
 
 # Specify what is your eventual connectivity strategies in IOS app
+
+## Main Objective: The features should behave reliably under all network conditions and always communicate clearly to the user what is happening. In case the features can't work under all network conditions, they should warn the user about this before the user proceeds. We can detect this by using a NetworkMonitor with a boolean isConnected.
+
 ## - Scenario 1: No internet when calculating route
 The Route feature requests directions by calling CampusAPI.route(from:to:) over HTTPS. If the device has no internet connection, the URLSession request fails with an error. This is handled in RouteViewModel, which catches the error and checks NetworkMonitor.isConnected. If the device is offline but the same route was previously calculated, the app retrieves the cached RouteResponse from UserDefaults using CampusCache. If there is no cached data available, a message that indicated the problem will be displayed to the user. When the device is online, the response is successfully fetched, decoded, and immediately stored in the cache. 
 
@@ -36,8 +39,6 @@ When the app opens with no internet connection:
 - The Schedule loads from UserDefaults persistence, showing the last saved schedule
 
 # Specify what is your local storage strategy(ies).
-
-## Main Objective: The features should behave reliably under all network conditions and always communicate clearly to the user what is happening. In case the features can't work under all network conditions, they should warn the user about this before the user proceeds. We can detect this by using a NetworkMonitor with a boolean isConnected.
 
 What we persist locally:
 
