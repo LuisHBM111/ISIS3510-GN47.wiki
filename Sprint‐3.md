@@ -1,3 +1,5 @@
+Ethics video 3: https://drive.google.com/file/d/1W2-9QgNKs0nPnfHGRZtTe3IBwRn3FBtP/view?usp=sharing
+
 # List all the features that you will deliver in this sprint
 1. Real-time voice translator
 2. Map view of the campus with device location
