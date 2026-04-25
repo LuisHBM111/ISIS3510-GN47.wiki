@@ -19,8 +19,6 @@ We implemented a timestamp that measures the time spent when a task is executed 
 ```
 We implemented a cache that keeps track of the routes the student is taking with the app. This shows the student which ones are his/her most common routes while using the app. It also helps us gather data about the routes being taken by students and how frequent they take them
 
-We implemented a timestamp that measures the time spent when a task is executed in the app. When the user triggers an action, we capture the start time before the API call and compute the time spent on the task. This value is persisted, allowing us to accumulate records of different timestamps. 
-
 # Specify what is your eventual connectivity strategies in IOS app
 
 ## Main Objective: The features should behave reliably under all network conditions and always communicate clearly to the user what is happening. In case the features can't work under all network conditions, they should warn the user about this before the user proceeds. We can detect this by using a NetworkMonitor with a boolean isConnected.
