@@ -205,15 +205,6 @@ The app follows a cache-first user experience for schedules.
 - `ScheduleDAO.replaceCurrentSchedule(...)`
 - `ScheduleActivity.showScheduleSnackbarIfNeeded(...)`
 
-## Android image caching strategy
-
-The app configures Coil with memory and disk cache.
-
-**Evidence in code:**
-- `CustomApplication`
-- `MemoryCache.Builder().maxSizePercent(context, 0.25)`
-- `DiskCache.Builder().directory(...).maxSizePercent(0.02)`
-
 ## Android backend integration
 
 The Android app communicates with the deployed backend using Retrofit.
@@ -235,7 +226,7 @@ Firebase Auth is used on Android. The app obtains a Firebase ID token and sends 
 - `GET /api/v1/me/classes/next`
 - `GET /api/v1/me/routes/to-next-class`
 
-## Android evidence checklist
+## Android Screenshots
 
 - Screenshot of schedule loaded from backend.
 - Screenshot of schedule still visible after turning internet off.
