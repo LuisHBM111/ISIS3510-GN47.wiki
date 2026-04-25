@@ -100,7 +100,7 @@ Currently in the iOS version, the following will be saved locally:
 <img width="420" alt="image" src="https://github.com/user-attachments/assets/7c7fd440-281c-43d5-91d9-5a0c38dfdecf" />
 
 - Route result screen.
-<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/bb311053-fbd9-44c7-a3ba-b9f43bf59a2e" />
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/bb311053-fbd9-44c7-a3ba-b9f43bf59a2e" />
 
 ### Type 2 question: Given my current schedule and time, what is my next class?
 
@@ -113,10 +113,10 @@ Currently in the iOS version, the following will be saved locally:
 
 **Screenshot evidence:**
 - Route screen before fetching next class.
-<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/6a168135-6c61-4cc2-8fe2-8a24704777f7" />
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/6a168135-6c61-4cc2-8fe2-8a24704777f7" />
 
 - Route screen after loading next class route.
-<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/13b19807-015e-4e07-900e-af65e5f736fa" />
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/13b19807-015e-4e07-900e-af65e5f736fa" />
 
 
 ### Type 2 question: Given my uploaded academic schedule, what classes do I have and where are they located? (change one type2 question to this one).
@@ -131,10 +131,10 @@ Currently in the iOS version, the following will be saved locally:
 
 **Screenshot evidence:**
 - Schedule screen with `Upload .ics`.
-<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/e2499d61-473a-4d82-aefc-1b32f97355d6" />
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/e2499d61-473a-4d82-aefc-1b32f97355d6" />
 
 - Schedule screen after import.
-<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/23cce943-ee70-4db9-8683-d273ddcc3d74" />
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/23cce943-ee70-4db9-8683-d273ddcc3d74" />
 
 
 ## Android eventual connectivity strategy
