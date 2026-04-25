@@ -62,4 +62,4 @@ Is used for fire-and-forget. This way the cache reads and writes (response times
 
 # Local Storage strategy
 Currently in the iOS version, the following will be saved locally:
-* * Every calculated route.Each computed route response is stored under the key route.<origin>.<destination>. Then after that, we take the dictionary of route usage counts for the user is stored under the key route.counts
+* * Every calculated route.Each computed route response is stored under the key route.<origin>.<destination>. Then after that, we take the dictionary of route usage counts for the user is stored under the key route.counts. It is saved via Json with CampusCache. We did this because it follows a similar structure of a dictionary. It not only helps as backend but also as offline fallback.
