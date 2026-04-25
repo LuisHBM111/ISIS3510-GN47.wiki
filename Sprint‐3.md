@@ -37,6 +37,8 @@ When the app opens with no internet connection:
 
 # Specify what is your local storage strategy(ies).
 
+## Main Objective: The features should behave reliably under all network conditions and always communicate clearly to the user what is happening. In case the features can't work under all network conditions, they should warn the user about this before the user proceeds. We can detect this by using a NetworkMonitor with a boolean isConnected.
+
 What we persist locally:
 
 Translation History: Every time the user stops a recording, the new TranslationEntry is appended to the history array and the full list is saved . On next launch, the history is restored automatically.
