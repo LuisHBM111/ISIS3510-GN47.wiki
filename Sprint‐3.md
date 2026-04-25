@@ -97,7 +97,7 @@ Currently in the iOS version, the following will be saved locally:
 
 **Screenshot evidence:**
 - Custom route dialog.
-<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/7c7fd440-281c-43d5-91d9-5a0c38dfdecf" />
+<img width="420" alt="image" src="https://github.com/user-attachments/assets/7c7fd440-281c-43d5-91d9-5a0c38dfdecf" />
 
 - Route result screen.
 <img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/bb311053-fbd9-44c7-a3ba-b9f43bf59a2e" />
