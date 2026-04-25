@@ -62,6 +62,7 @@ Is used for fire-and-forget. This way the cache reads and writes (response times
 
 # Specify what is your caching strategy(ies)
 1. All read and write operations to UserDefaults are handled through an actor, which serializes access without requiring manual locks. This prevents race conditions between saving a new route and updating the usage counter.
+2. The cache is always overwritten when a fresh response is available, by doing this we ensure that users see the most up-to-date information when they have connectivity, and a valid cached version when they do not. For this sprint, time-based expiration is not implemented, as campus routes are relatively stable.
 
 # Local Storage strategy
 Currently in the iOS version, the following will be saved locally:
