@@ -65,3 +65,183 @@ Is used for fire-and-forget. This way the cache reads and writes (response times
 # Local Storage strategy
 Currently in the iOS version, the following will be saved locally:
 * * Every calculated route.Each computed route response is stored under the key route.<origin>.<destination>. Then after that, we take the dictionary of route usage counts for the user is stored under the key route.counts. It is saved via Json with CampusCache. We did this because it follows a similar structure of a dictionary. It not only helps as backend but also as offline fallback.
+
+# Android implementation
+
+## Delivered Android features
+
+1. Firebase login and authenticated backend communication.
+2. Campus route planning from one building/node to another.
+3. Route to next class using the authenticated user's schedule.
+4. Schedule visualization by day.
+5. Upload personal `.ics` schedule file.
+6. Local schedule cache using Room.
+7. Offline/error handling for schedule data.
+8. Material Design loading, Snackbar feedback, and retry actions.
+
+## Android Business Questions implemented
+
+### Type 2 question: What is the best route to get from point A to point B?
+
+**A:** current building, classroom, or campus node.  
+**B:** destination building, classroom, or campus node.
+
+**Android implementation:** The user can plan a custom route in the Route screen. The app sends `from` and `to` to the backend and displays estimated time, route size, and route steps.
+
+**Evidence in code:**
+- `RouteApiService.getGraphPath(...)`
+- `RouteRepository.getGraphPath(...)`
+- `RouteActivity.showCustomRouteDialog(...)`
+
+**Screenshot evidence:**
+- Custom route dialog.
+- Route result screen.
+
+### Type 2 question: Given my current schedule and time, what is my next class?
+
+**Android implementation:** The backend resolves the next class from the authenticated user's schedule. Android requests this information and can fetch a route to that next class.
+
+**Evidence in code:**
+- `RouteApiService.getNextClass(...)`
+- `RouteRepository.getRouteToNextClass(...)`
+- `RouteActivity.loadNextClassRoute(...)`
+
+**Screenshot evidence:**
+- Route screen before fetching next class.
+- Route screen after loading next class route.
+
+### Type 2 question: Given my uploaded academic schedule, what classes do I have and where are they located?
+
+**Android implementation:** The user uploads a `.ics` file. The backend stores and parses the schedule, then Android refreshes the local Room cache to display classes by day.
+
+**Evidence in code:**
+- `RouteApiService.importScheduleFile(...)`
+- `ScheduleRepository.importScheduleFile(...)`
+- `ScheduleActivity.importScheduleFromUri(...)`
+- `ScheduleViewModel.importScheduleFile(...)`
+
+**Screenshot evidence:**
+- Schedule screen with `Upload .ics`.
+- Android file picker selecting an `.ics`.
+- Schedule screen after import.
+
+## Android eventual connectivity strategy
+
+### Scenario 1: No internet and no local schedule
+
+If the user opens the Schedule screen without internet and there is no cached schedule in Room, the app shows a user-friendly error instead of a technical exception.
+
+**Evidence in code:**
+- `ScheduleViewModel.toScheduleUserMessage(...)`
+- `ScheduleActivity.renderScheduleState(...)`
+
+### Scenario 2: No internet but local schedule exists
+
+If Room already contains schedule data, the app keeps showing the cached schedule while informing the user that the refresh failed.
+
+**Evidence in code:**
+- `ScheduleUiState.isShowingCachedData`
+- `ScheduleActivity.showScheduleSnackbarIfNeeded(...)`
+- `ScheduleRepository.observeAllClasses(...)`
+
+### Scenario 3: Schedule upload fails
+
+If the `.ics` upload fails, the app keeps the previous cached schedule if available and shows a clear error message.
+
+**Evidence in code:**
+- `ScheduleRepository.importScheduleFile(...)`
+- `ScheduleViewModel.importScheduleFile(...)`
+- `ScheduleActivity.importScheduleFromUri(...)`
+
+## Android local storage strategy
+
+The Android app uses Room as a relational local database to persist schedule data.
+
+**Stored locally:**
+- Schedule metadata.
+- Schedule classes.
+- Course title, course code, section, NRC.
+- Start and end times.
+- Room and building information.
+- Recurrence information.
+
+**Evidence in code:**
+- `AppDatabase`
+- `ScheduleDAO`
+- `ScheduleEntity`
+- `ScheduleClassEntity`
+
+## Android multi-threading strategy
+
+The app uses Kotlin coroutines to avoid blocking the main thread.
+
+**Implementation details:**
+- Network and database operations run inside `withContext(Dispatchers.IO)`.
+- UI observes `StateFlow` from the ViewModel.
+- File reading from Android's document picker also runs on `Dispatchers.IO`.
+
+**Evidence in code:**
+- `ScheduleRepository.refreshCurrentSchedule(...)`
+- `ScheduleRepository.importScheduleFile(...)`
+- `ScheduleRepository.clearLocalCache(...)`
+- `ScheduleActivity.readScheduleFile(...)`
+
+## Android caching strategy
+
+The app follows a cache-first user experience for schedules.
+
+**How it works:**
+1. The UI observes Room using `Flow`.
+2. Cached schedule data is displayed immediately if available.
+3. The app attempts to refresh from the backend.
+4. If refresh succeeds, Room is replaced with the newest schedule.
+5. If refresh fails, cached data remains visible.
+
+**Evidence in code:**
+- `ScheduleDAO.observeAllClasses()`
+- `ScheduleRepository.refreshCurrentSchedule()`
+- `ScheduleDAO.replaceCurrentSchedule(...)`
+- `ScheduleActivity.showScheduleSnackbarIfNeeded(...)`
+
+## Android image caching strategy
+
+The app configures Coil with memory and disk cache.
+
+**Evidence in code:**
+- `CustomApplication`
+- `MemoryCache.Builder().maxSizePercent(context, 0.25)`
+- `DiskCache.Builder().directory(...).maxSizePercent(0.02)`
+
+## Android backend integration
+
+The Android app communicates with the deployed backend using Retrofit.
+
+**Base URL:**  
+`https://interactive-map-uniandes-backend-1008290497746.us-central1.run.app`
+
+**Authentication:**  
+Firebase Auth is used on Android. The app obtains a Firebase ID token and sends it as:
+
+`Authorization: Bearer <firebase-id-token>`
+
+**Schedule endpoints used:**
+- `GET /api/v1/me/schedules/current`
+- `POST /api/v1/me/schedules/import/file`
+
+**Route endpoints used:**
+- `GET /api/v1/routes/graph/path`
+- `GET /api/v1/me/classes/next`
+- `GET /api/v1/me/routes/to-next-class`
+
+## Android evidence checklist
+
+- Screenshot of schedule loaded from backend.
+- Screenshot of schedule still visible after turning internet off.
+- Screenshot of Material Snackbar with retry.
+- Screenshot of empty/error state when cache is cleared and internet is off.
+- Screenshot of `Upload .ics` button.
+- Screenshot of Android file picker selecting an `.ics`.
+- Screenshot of schedule after importing custom `.ics`.
+- Screenshot of Room DAO code.
+- Screenshot of Repository using `Dispatchers.IO`.
+- Screenshot of Retrofit multipart upload endpoint.
