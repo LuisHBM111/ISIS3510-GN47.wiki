@@ -66,6 +66,8 @@ Is used for fire-and-forget. This way the cache reads and writes (response times
 Currently in the iOS version, the following will be saved locally:
 * * Every calculated route.Each computed route response is stored under the key route.<origin>.<destination>. Then after that, we take the dictionary of route usage counts for the user is stored under the key route.counts. It is saved via Json with CampusCache. We did this because it follows a similar structure of a dictionary. It not only helps as backend but also as offline fallback.
 
+----------------------------------------------
+
 # Android implementation
 
 ## Delivered Android features
@@ -110,7 +112,7 @@ Currently in the iOS version, the following will be saved locally:
 - Route screen before fetching next class.
 - Route screen after loading next class route.
 
-### Type 2 question: Given my uploaded academic schedule, what classes do I have and where are they located?
+### Type 2 question: Given my uploaded academic schedule, what classes do I have and where are they located? (change one type2 question to this one).
 
 **Android implementation:** The user uploads a `.ics` file. The backend stores and parses the schedule, then Android refreshes the local Room cache to display classes by day.
 
