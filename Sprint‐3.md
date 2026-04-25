@@ -58,3 +58,8 @@ Is used for fire-and-forget. This way the cache reads and writes (response times
 
 
 # Specify what is your caching strategy(ies)
+1. All read and write operations to UserDefaults are handled through an actor, which serializes access without requiring manual locks. This prevents race conditions between saving a new route and updating the usage counter.
+
+# Local Storage strategy
+Currently in the iOS version, the following will be saved locally:
+* * Every calculated route.Each computed route response is stored under the key route.<origin>.<destination>. Then after that, we take the dictionary of route usage counts for the user is stored under the key route.counts
