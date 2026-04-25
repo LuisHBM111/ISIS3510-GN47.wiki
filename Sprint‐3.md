@@ -97,7 +97,10 @@ Currently in the iOS version, the following will be saved locally:
 
 **Screenshot evidence:**
 - Custom route dialog.
+<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/7c7fd440-281c-43d5-91d9-5a0c38dfdecf" />
+
 - Route result screen.
+<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/bb311053-fbd9-44c7-a3ba-b9f43bf59a2e" />
 
 ### Type 2 question: Given my current schedule and time, what is my next class?
 
@@ -110,7 +113,11 @@ Currently in the iOS version, the following will be saved locally:
 
 **Screenshot evidence:**
 - Route screen before fetching next class.
+<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/6a168135-6c61-4cc2-8fe2-8a24704777f7" />
+
 - Route screen after loading next class route.
+<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/13b19807-015e-4e07-900e-af65e5f736fa" />
+
 
 ### Type 2 question: Given my uploaded academic schedule, what classes do I have and where are they located? (change one type2 question to this one).
 
@@ -124,8 +131,11 @@ Currently in the iOS version, the following will be saved locally:
 
 **Screenshot evidence:**
 - Schedule screen with `Upload .ics`.
-- Android file picker selecting an `.ics`.
+<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/e2499d61-473a-4d82-aefc-1b32f97355d6" />
+
 - Schedule screen after import.
+<img width="1440" height="3200" alt="image" src="https://github.com/user-attachments/assets/23cce943-ee70-4db9-8683-d273ddcc3d74" />
+
 
 ## Android eventual connectivity strategy
 
@@ -225,16 +235,3 @@ Firebase Auth is used on Android. The app obtains a Firebase ID token and sends 
 - `GET /api/v1/routes/graph/path`
 - `GET /api/v1/me/classes/next`
 - `GET /api/v1/me/routes/to-next-class`
-
-## Android Screenshots
-
-- Screenshot of schedule loaded from backend.
-- Screenshot of schedule still visible after turning internet off.
-- Screenshot of Material Snackbar with retry.
-- Screenshot of empty/error state when cache is cleared and internet is off.
-- Screenshot of `Upload .ics` button.
-- Screenshot of Android file picker selecting an `.ics`.
-- Screenshot of schedule after importing custom `.ics`.
-- Screenshot of Room DAO code.
-- Screenshot of Repository using `Dispatchers.IO`.
-- Screenshot of Retrofit multipart upload endpoint.
