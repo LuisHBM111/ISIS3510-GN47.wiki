@@ -1,10 +1,9 @@
 Ethics video 3: https://drive.google.com/file/d/1W2-9QgNKs0nPnfHGRZtTe3IBwRn3FBtP/view?usp=sharing
 
-# Propose and justify the value proposition of your app basing on
-your implemented features, implemented business questions, proposed revenue
-model, and collected data
+# Value proposition proposal
 
-# Design, implement and justify micro-optimization strategies within
+# Micro-optimizations
+Design, implement and justify micro-optimization strategies within
 the app. For this you have to first evaluate the performance using the profiling tool
 before the micro-optimization implementation, then implement the optimization,
 finally use the profiling tool again to test the modified feature
