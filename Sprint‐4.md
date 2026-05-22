@@ -8,9 +8,7 @@ the app. For this you have to first evaluate the performance using the profiling
 before the micro-optimization implementation, then implement the optimization,
 finally use the profiling tool again to test the modified feature
 
-# Implement X business questions (BQ). These questions are
-different from the BQs from Sprint 2 and Sprint 3. (This is evaluated during the
-Viva-voce)
+# Implement X business questions (BQ).
 
 ## BQ related to iOS schedule:
 How many classes does the average student load per week?
