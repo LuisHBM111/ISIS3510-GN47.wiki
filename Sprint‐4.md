@@ -96,7 +96,7 @@ Different from Sprint 2/3:
 
 All four reachable from the Home screen as the first three "Nearby Services" cards.
 
-## Eventual connectivity strategy (Android)
+## Eventual connectivity strategy 
 
 - `NetworkMonitor` (`utils/NetworkMonitor.kt`) wraps `ConnectivityManager.NetworkCallback` — reactive.
 - **`ConnectivityBanner`** (`utils/ConnectivityBanner.kt`) is attached to every Activity through `setupNavigation(...)`. Anchored to the top of `android.R.id.content` with status-bar padding so the *"Sin conexion — se muestra lo guardado"* message is always readable. Addresses Sprint 3 feedback bugs #9 and #10.
@@ -104,7 +104,7 @@ All four reachable from the Home screen as the first three "Nearby Services" car
 - Reads fall back to the Room cache (`OfflineRouteCache`, `LocalScheduleStore`) when the API call fails.
 - Telling errors: every catch-block routes through `friendlyError(context, throwable)` in `utils/Errors.kt`, so the user sees *"Sin conexion, intenta de nuevo"* or *"No encontramos eso"* instead of raw HTTP codes. Addresses Sprint 3 feedback bugs #7 and #8.
 
-## Local storage strategy (Android)
+## Local storage strategy 
 
 - Room database `interactive_map_uniandes.db`, version `3`, with `fallbackToDestructiveMigration(dropAllTables = true)`.
 - Tables:
@@ -113,7 +113,7 @@ All four reachable from the Home screen as the first three "Nearby Services" car
 - File caches: `OfflineRouteCache` for last route polyline, `RouteHistoryStore` over SharedPreferences for the top-5 routes BQ.
 - DataStore via `PreferencesRepository` for user flags (dark mode, language).
 
-## Caching strategy (Android)
+## Caching strategy 
 
 Two-layer cache:
 - **L1 in-memory `LruCache`:** `InsightsActivity` (`Snapshot`, 1h TTL), `NotesActivity` (`List<NoteEntity>`, evict-on-write).
@@ -137,7 +137,7 @@ Layout bugs #1–#4 (navbar / scroll insets / settings overlap) deferred to post
 
 ## Process competences 
 
-Sprint 3 was marked with Pull Request Usage 0 / Pull Request Review 0. For Sprint 4 on the Android side:
+Sprint 3 was marked with Pull Request Usage 0 / Pull Request Review 0. For Sprint 4:
 - All new code on a feature branch `sprint4-features` (18 commits ahead of `master`).
 - Every commit authored as the team identity via the project's SSH alias.
 - A formal Pull Request is opened from `sprint4-features` → `master`.
