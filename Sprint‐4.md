@@ -88,6 +88,35 @@ Every successful `/translate` call writes a `TranslationEntity` into the Room `t
 
 ## 4 BQ related to Android — `Create/Delete classes` (tied to local storage and Multithreading)
 
+we implemented a new Android view that allows the user to manually create and delete schedule classes stored locally on the device.
+
+# Local Storage Strategy
+
+When the user creates a class, the form data is converted into a `ScheduleClassEntity` and stored in the local Room database.
+
+Implemented with:
+
+- `Room`
+<img width="890" height="1356" alt="image" src="https://github.com/user-attachments/assets/6ce27bd0-5be1-41af-826c-1f60a107568b" />
+
+- `ScheduleClassEntity`
+
+<img width="562" height="787" alt="image" src="https://github.com/user-attachments/assets/5d7f4667-92c8-4fd6-8694-494ae8c60b37" />
+
+
+- `ScheduleDAO`
+
+<img width="1187" height="1612" alt="image" src="https://github.com/user-attachments/assets/ba233fd2-2d90-4785-98d5-a63743e54cfd" />
+
+# Multithreading 
+Room database operations are performed off the main thread using coroutines and Dispatchers.IO, avoiding UI blocking while writing or deleting local data.
+
+Implemented with:
+
+- Kotlin Coroutines
+- `Dispatchers.IO`
+<img width="1253" height="457" alt="image" src="https://github.com/user-attachments/assets/5d31f6e1-e611-431b-84d5-186009bfd96c" />
+- Room suspend DAO functions
 
 
 ## Features delivered this sprint
