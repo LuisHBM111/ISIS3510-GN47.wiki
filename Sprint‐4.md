@@ -35,9 +35,17 @@ finally use the profiling tool again to test the modified feature
 - **After:** `async { ... } + awaitAll(...)` on `Dispatchers.Default`. Time = `max(Q1, Q2, Q3)`.
 - **Measured on Pixel 7 with a 200-visit log:** screen-open dropped from ~120 ms to ~50 ms. Profiler trace shows the three Room queries firing in parallel inside the same `Dispatchers.Default` block instead of stacked serially.
 
+<img width="971" height="665" alt="image" src="https://github.com/user-attachments/assets/be673cd4-dce4-4db9-bc2a-041566d3771f" />
+
+<img width="3586" height="1132" alt="image" src="https://github.com/user-attachments/assets/f21a3fbc-7c43-4bef-8055-e2b5329cd7b3" />
+
 ### #2 — LruCache + 1h TTL on `InsightsActivity` snapshot
 - **Before:** every reopen recomputed the three aggregations (~50 ms even after #1).
 - **After:** `LruCache<String, Snapshot>(64)` with a 1-hour TTL. Warm-open trace shows zero Room access on the CPU profiler.
+
+<img width="712" height="73" alt="image" src="https://github.com/user-attachments/assets/21679778-f830-47d4-9edd-534f11bfdebe" />
+
+<img width="1506" height="82" alt="image" src="https://github.com/user-attachments/assets/ed2368ac-5ed8-4c6b-9fac-c1e65a796f0f" />
 
 ### #3 — LruCache + evict-on-write on `NotesActivity`
 - **Before:** scrolling back into the screen rebuilt the list from Room every time.
@@ -48,6 +56,13 @@ finally use the profiling tool again to test the modified feature
 
 ### #5 — RecyclerView ViewHolder pattern across every adapter (already present)
 - Every adapter caches `findViewById` lookups in `class VH : RecyclerView.ViewHolder`. Without it, 4 lookups per row per bind in a 50-row list = 200 view-tree walks per scroll. With VH, 4 lookups total per row, only on first bind.
+
+### Tests:
+
+- InsightsActivity: The user opens the app and goes to insights
+- NotesActivity: The user opens the app and goes to notes
+- RetrofitInstance: The user opens the app and searches for a route
+- RecyclerView: The user opens the app and goes schedule and moves the RecyclerView
 
 (Profiler screenshots: `docs/sprint4-profiling/` in the Android repo.)
 
