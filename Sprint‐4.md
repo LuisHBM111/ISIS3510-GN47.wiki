@@ -20,10 +20,10 @@ finally use the profiling tool again to test the modified feature
 
 # Implement X business questions (BQ).
 
-## BQ related to iOS schedule:
-How many classes does the average student load per week?
-Which days have the highest class density, and which days are the days with the fewest clases?
-What time slots have the highest peak congestions during a specific day?
+## BQ related to schedule (iOS/Android):
+* How many classes does the average student load per week?
+* Which days have the highest class density, and which days are the days with the fewest clases?
+* What time slots have the highest peak congestions during a specific day?
 
 ---
 
