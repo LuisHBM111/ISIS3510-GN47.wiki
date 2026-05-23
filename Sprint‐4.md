@@ -51,11 +51,23 @@ finally use the profiling tool again to test the modified feature
 - **Before:** scrolling back into the screen rebuilt the list from Room every time.
 - **After:** `LruCache<String, List<NoteEntity>>(32)` invalidated on every write keeps Room as source-of-truth while making re-renders flicker-free.
 
+<img width="908" height="382" alt="image" src="https://github.com/user-attachments/assets/150a5df4-2ab2-420c-8da8-486a1f06b9f4" />
+
+<img width="3570" height="841" alt="image" src="https://github.com/user-attachments/assets/51d47570-49c0-473e-8ee8-fc977fe30ab4" />
+
 ### #4 — Lazy singleton + 10 MB OkHttp disk cache (already present from Sprint 3, documented for the rubric)
 - `RetrofitInstance` keeps every `*ApiService` as `by lazy { ... }`, plus a 10 MB on-disk OkHttp cache. Without `lazy`, every Activity that touches `RetrofitInstance.api` would pay the same setup cost. With the disk cache, re-GETs to the same endpoint return in 1–3 ms instead of 200–400 ms over the campus wifi.
 
+<img width="1406" height="490" alt="image" src="https://github.com/user-attachments/assets/3e7b5512-ab62-47bd-9745-4c0862a47489" />
+
+<img width="3747" height="897" alt="image" src="https://github.com/user-attachments/assets/0b478215-5839-4845-9a14-a453c187fec3" />
+
 ### #5 — RecyclerView ViewHolder pattern across every adapter (already present)
 - Every adapter caches `findViewById` lookups in `class VH : RecyclerView.ViewHolder`. Without it, 4 lookups per row per bind in a 50-row list = 200 view-tree walks per scroll. With VH, 4 lookups total per row, only on first bind.
+
+<img width="948" height="370" alt="image" src="https://github.com/user-attachments/assets/1995f37d-7345-4c1b-8932-7395c5f85607" />
+
+<img width="3572" height="837" alt="image" src="https://github.com/user-attachments/assets/2b5ac1ed-01bb-4ac5-a775-69213683fbdb" />
 
 ### Tests:
 
