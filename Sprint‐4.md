@@ -10,7 +10,7 @@ The schedule management feature we implemented during this sprint is the foundat
 The Djikstra route planner (implemented on previous sprints) helps navigate through campus in a frictionless way.The voice translator feature addresses a real pain point at a multicultural university such as Los Andes. Where international students can ask for directions in theeir native language. This expands the addressable user base beyond native speakers. The live campus statistics, also implemented in this sprint adds environmental awarness for our users.
 
 The business questiosn we implemented are aimed to understand better the students and help take decisions to improve their life quality on campus. Based on our BQs we can see the busiest hours, average classes per student classes that overlap and much more.
-Finally our core business model relies on using this information.
+Finally our core business model relies on using this information and selling the analytics to nearby shops that might me interested on knowing the student peak hours and this way they can focus better on delivering better promotions for them. Also in a nearby future, we want to be able to sell this information or product to the university, so they can understand better their exchange students and their first-year students. This way Los Andes can develop new initiatives to help these students navigate through campus in an easier way, and they can even recommend our app, giving us more users and more information we can later use
 
 # Micro-optimizations
 Design, implement and justify micro-optimization strategies within
