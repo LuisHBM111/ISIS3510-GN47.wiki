@@ -51,7 +51,7 @@ finally use the profiling tool again to test the modified feature
 
 (Profiler screenshots: `docs/sprint4-profiling/` in the Android repo.)
 
-## BQ related to Android — `InsightsActivity` (tied to the multi-threading feature)
+## 1 BQ related to Android — `InsightsActivity` (tied to the multi-threading feature)
 
 **At what hour of the day do I move around campus the most, and which buildings do I visit the most in the last 30 days?**
 
@@ -74,17 +74,21 @@ val snapshot = withContext(Dispatchers.Default) {
 
 Total time = `max(Q1, Q2, Q3)` instead of `Q1 + Q2 + Q3`. The BQ cannot be answered without combining the three dimensions, and because they are independent, the natural pattern is a parallel fan-out — so the multithreading feature exists precisely because this BQ needs it.
 
-## BQ related to Android — `NotesActivity` (tied to eventual connectivity)
+## 2 BQ related to Android — `NotesActivity` (tied to eventual connectivity)
 
 **Which buildings do I pin the most notes on, and how many of my notes are still pending sync?**
 
 Answered by `NotesActivity` + `NoteDAO.topPlacesByNoteCount()` + `NoteDAO.pendingCount()`. When the user creates a note offline, it is stored with `pendingSync = true` and visibly tagged "offline" in the list; once the connection returns it is flushed and the badge clears.
 
-## BQ related to Android — `TranslatorHistoryActivity` (tied to local storage)
+## 3 BQ related to Android — `TranslatorHistoryActivity` (tied to local storage)
 
 **What is my recent voice-translation history?**
 
 Every successful `/translate` call writes a `TranslationEntity` into the Room `translations` table. `TranslatorHistoryActivity` lists them in reverse-chronological order. Ported from the iOS `HistoryView`.
+
+## 4 BQ related to Android — `Create/Delete classes` (tied to local storage and Multithreading)
+
+
 
 ## Features delivered this sprint
 
@@ -92,9 +96,9 @@ Different from Sprint 2/3:
 1. **Mis Insights** (`InsightsActivity`) — the multi-threading feature above.
 2. **Mis Notas** (`NotesActivity`) — personal notes pegged to a building/restaurant code, eventual connectivity with `pendingSync` flag.
 3. **Historial de Traducciones** (`TranslatorHistoryActivity`) — Room-backed translation history, ported from iOS.
-4. **Create schedule** Being able to create your own schedule from the app and manually upload your class.
+4. **Create/Delete classes** Being able to create your own classes from the app and manually upload your class.
 
-All four reachable from the Home screen as the first three "Nearby Services" cards.
+The top 3 reachable from the Home screen as the first three "Nearby Services" cards.
 
 ## Eventual connectivity strategy 
 
