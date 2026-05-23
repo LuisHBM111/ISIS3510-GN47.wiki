@@ -37,7 +37,7 @@ finally use the profiling tool again to test the modified feature
 
 <img width="971" height="665" alt="image" src="https://github.com/user-attachments/assets/be673cd4-dce4-4db9-bc2a-041566d3771f" />
 
-<img width="3586" height="1132" alt="image" src="https://github.com/user-attachments/assets/f21a3fbc-7c43-4bef-8055-e2b5329cd7b3" />
+<img width="1000" height="1132" alt="image" src="https://github.com/user-attachments/assets/f21a3fbc-7c43-4bef-8055-e2b5329cd7b3" />
 
 ### #2 — LruCache + 1h TTL on `InsightsActivity` snapshot
 - **Before:** every reopen recomputed the three aggregations (~50 ms even after #1).
@@ -45,7 +45,7 @@ finally use the profiling tool again to test the modified feature
 
 <img width="712" height="73" alt="image" src="https://github.com/user-attachments/assets/21679778-f830-47d4-9edd-534f11bfdebe" />
 
-<img width="1506" height="82" alt="image" src="https://github.com/user-attachments/assets/ed2368ac-5ed8-4c6b-9fac-c1e65a796f0f" />
+<img width="1000" height="82" alt="image" src="https://github.com/user-attachments/assets/ed2368ac-5ed8-4c6b-9fac-c1e65a796f0f" />
 
 ### #3 — LruCache + evict-on-write on `NotesActivity`
 - **Before:** scrolling back into the screen rebuilt the list from Room every time.
