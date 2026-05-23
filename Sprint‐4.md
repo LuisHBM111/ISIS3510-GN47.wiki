@@ -1,4 +1,4 @@
-Ethics video 3: https://drive.google.com/file/d/1W2-9QgNKs0nPnfHGRZtTe3IBwRn3FBtP/view?usp=sharing
+Ethics video 4: 
 
 # Value proposition proposal
 As a group we think that the added value we give to our users is time and comfort.Our app turns wasted campus time into saved campus time by combining personalized schedule with real-time navigation, so students always know where their next class is and the fastest way to get there. Our core loop is:
