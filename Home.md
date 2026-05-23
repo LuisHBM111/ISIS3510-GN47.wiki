@@ -11,3 +11,5 @@ Ethics video 1: https://drive.google.com/file/d/1H3L9bje09I6vvMeSm_c5BjSa-aWlVvE
 Ethics video 2: https://drive.google.com/file/d/1wZCpHYAgqeBFHckETZbnFzAptXgRYU4K/view?usp=sharing
 
 Ethics video 3: https://drive.google.com/file/d/1W2-9QgNKs0nPnfHGRZtTe3IBwRn3FBtP/view?usp=sharing
+
+Ethics video 4: https://drive.google.com/file/d/1wXoJ7yfjoG-qnZXklbQFvqi8ay-tT-z0/view?usp=share_link
