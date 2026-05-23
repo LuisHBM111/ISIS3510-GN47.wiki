@@ -12,11 +12,7 @@ The Djikstra route planner (implemented on previous sprints) helps navigate thro
 The business questiosn we implemented are aimed to understand better the students and help take decisions to improve their life quality on campus. Based on our BQs we can see the busiest hours, average classes per student classes that overlap and much more.
 Finally our core business model relies on using this information and selling the analytics to nearby shops that might me interested on knowing the student peak hours and this way they can focus better on delivering better promotions for them. Also in a nearby future, we want to be able to sell this information or product to the university, so they can understand better their exchange students and their first-year students. This way Los Andes can develop new initiatives to help these students navigate through campus in an easier way, and they can even recommend our app, giving us more users and more information we can later use
 
-# Micro-optimizations
-Design, implement and justify micro-optimization strategies within
-the app. For this you have to first evaluate the performance using the profiling tool
-before the micro-optimization implementation, then implement the optimization,
-finally use the profiling tool again to test the modified feature
+
 
 # Implement X business questions (BQ).
 
@@ -26,8 +22,13 @@ finally use the profiling tool again to test the modified feature
 * What time slots have the highest peak congestions during a specific day?
 
 ---
+# Micro-optimizations
+Design, implement and justify micro-optimization strategies within
+the app. For this you have to first evaluate the performance using the profiling tool
+before the micro-optimization implementation, then implement the optimization,
+finally use the profiling tool again to test the modified feature
 
-## Android micro-optimizations (before / after)
+## Micro-optimizations (before / after)
 
 ### #1 — Parallel Room aggregations in `InsightsActivity.loadInsights()`
 - **Before (counterfactual):** three suspend calls in serial. Time = Q1 + Q2 + Q3.
@@ -85,14 +86,15 @@ Answered by `NotesActivity` + `NoteDAO.topPlacesByNoteCount()` + `NoteDAO.pendin
 
 Every successful `/translate` call writes a `TranslationEntity` into the Room `translations` table. `TranslatorHistoryActivity` lists them in reverse-chronological order. Ported from the iOS `HistoryView`.
 
-## Features delivered this sprint (Android side)
+## Features delivered this sprint
 
 Different from Sprint 2/3:
 1. **Mis Insights** (`InsightsActivity`) — the multi-threading feature above.
 2. **Mis Notas** (`NotesActivity`) — personal notes pegged to a building/restaurant code, eventual connectivity with `pendingSync` flag.
 3. **Historial de Traducciones** (`TranslatorHistoryActivity`) — Room-backed translation history, ported from iOS.
+4. **Create schedule** Being able to create your own schedule from the app and manually upload your class.
 
-All three reachable from the Home screen as the first three "Nearby Services" cards.
+All four reachable from the Home screen as the first three "Nearby Services" cards.
 
 ## Eventual connectivity strategy (Android)
 
@@ -119,7 +121,7 @@ Two-layer cache:
 - HTTP-level: `RetrofitInstance` configures a 10 MB OkHttp disk cache (`File(cacheDir, "http-cache")`).
 - Image cache: Coil 3 manages its own disk + memory cache.
 
-## Sprint 3 feedback addressed in Sprint 4 (Android)
+## Sprint 3 feedback addressed in Sprint 4 
 
 | Sprint 3 bug | Sprint 4 fix |
 |---|---|
@@ -133,14 +135,14 @@ Two-layer cache:
 
 Layout bugs #1–#4 (navbar / scroll insets / settings overlap) deferred to post-Sprint 4 backlog — they require deep constraint-layout surgery on 500+ line XML files, judged too high-risk on deadline day.
 
-## Process competences (Android)
+## Process competences 
 
 Sprint 3 was marked with Pull Request Usage 0 / Pull Request Review 0. For Sprint 4 on the Android side:
 - All new code on a feature branch `sprint4-features` (18 commits ahead of `master`).
 - Every commit authored as the team identity via the project's SSH alias.
 - A formal Pull Request is opened from `sprint4-features` → `master`.
 
-## Code references (Android)
+## Code references 
 
 | Subject | File |
 |---|---|
