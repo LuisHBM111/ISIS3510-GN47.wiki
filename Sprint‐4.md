@@ -97,16 +97,16 @@ When the user creates a class, the form data is converted into a `ScheduleClassE
 Implemented with:
 
 - `Room`
-<img width="890" height="1356" alt="image" src="https://github.com/user-attachments/assets/6ce27bd0-5be1-41af-826c-1f60a107568b" />
+<img width="890" height="700" alt="image" src="https://github.com/user-attachments/assets/6ce27bd0-5be1-41af-826c-1f60a107568b" />
 
 - `ScheduleClassEntity`
 
-<img width="562" height="787" alt="image" src="https://github.com/user-attachments/assets/5d7f4667-92c8-4fd6-8694-494ae8c60b37" />
+<img width="562" height="700" alt="image" src="https://github.com/user-attachments/assets/5d7f4667-92c8-4fd6-8694-494ae8c60b37" />
 
 
 - `ScheduleDAO`
 
-<img width="1187" height="1612" alt="image" src="https://github.com/user-attachments/assets/ba233fd2-2d90-4785-98d5-a63743e54cfd" />
+<img width="1187" height="700" alt="image" src="https://github.com/user-attachments/assets/ba233fd2-2d90-4785-98d5-a63743e54cfd" />
 
 # Multithreading 
 Room database operations are performed off the main thread using coroutines and Dispatchers.IO, avoiding UI blocking while writing or deleting local data.
