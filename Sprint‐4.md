@@ -153,3 +153,47 @@ Sprint 3 was marked with Pull Request Usage 0 / Pull Request Review 0. For Sprin
 | Visit logging | `utils/VisitTracker.kt`, called from `BuildingDetailActivity.loadBuilding()` and `RestaurantDetailActivity.onCreate()` |
 | Telemetry refactor | `utils/Telemetry.kt` (dropped Context arg, single `fire { }` wrapper) |
 | Home wiring | `view/HomeActivity.kt` — Notes/Insights/History cards prepended to the services list |
+
+
+## Multi-threading feature — iOS (`RoutePrefetchService`)
+ 
+**BQ tied to this feature:** Which routes do students use the most, and can those be available instantly even without internet?
+ 
+On login, the app silently pre-fetches the user's top 5 most-used routes in parallel using Swift's `withTaskGroup`, so they are available offline without any extra action from the user.
+ 
+### How it works
+ 
+`RouteAnalyticsViewModel` already records every route query as a `[String: Int]` count dictionary in `CampusCache` (key format: `"origin|destination"`). `RoutePrefetchService.prefetchTopRoutes()` reads that dictionary, picks the top 5 by frequency, then fans out one concurrent child task per route:
+ 
+```swift
+await withTaskGroup(of: Void.self) { group in
+    for pair in topPairs {
+        group.addTask {
+            guard let fresh = try? await CampusAPI.route(from: pair.from, to: pair.to) else { return }
+            let key = CampusCache.routeKey(from: pair.from, to: pair.to)
+            await CampusCache.shared.save(fresh, key: key)
+        }
+    }
+}
+```
+ 
+Total network time = `max(T1…T5)` instead of `T1 + T2 + T3 + T4 + T5`. Each child task fires its HTTP call independently; `withTaskGroup` awaits all of them before returning.
+ 
+### Concurrency design decisions
+ 
+- **`Task.detached(priority: .background)`** — called from `CampusAppState.login()` and `signUp()` after `isLoggedIn = true`. `detached` escapes the `@MainActor` context so the prefetch never blocks the UI thread. `.background` priority ensures it never competes with user interaction.
+- **`withTaskGroup`** — structured concurrency: all child tasks are automatically cancelled if the parent task is cancelled, and the parent awaits completion of every child before returning. No manual synchronisation needed.
+- **`actor CampusCache`** — concurrent writes from multiple child tasks are automatically serialised by the actor, with no explicit locking.
+### Offline impact
+ 
+`RouteViewModel.calculateRoute()` already falls back to `CampusCache` when offline. Before this feature, that fallback only had data for routes the user had calculated while connected on *that device*. After this feature, the top 5 routes are warmed on every login, so the offline fallback works reliably for the routes the student actually uses.
+ 
+### Code references
+ 
+| Subject | File |
+|---|---|
+| Prefetch service | `Services/RoutePrefetchService.swift` |
+| Trigger (login + signUp) | `App/CampusAppState.swift` |
+| Offline fallback consumer | `ViewModels/RouteViewModel.swift` |
+| Analytics source | `ViewModels/RouteAnalyticsViewModel.swift` |
+| Cache actor | `Services/CampusCache.swift` |
