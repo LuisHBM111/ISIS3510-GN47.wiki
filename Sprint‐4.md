@@ -127,6 +127,19 @@ Total time = `max(Q1, Q2, Q3)` instead of `Q1 + Q2 + Q3`. The BQ cannot be answe
 
 The visits themselves are written by `utils/VisitTracker.kt`, which is a fire and forget logger that gets called from `BuildingDetailActivity.loadBuilding()` and `RestaurantDetailActivity.onCreate()`. So every time the user opens a detail page, a row goes into `visits`, and Insights builds its dashboard from those rows.
 
+The three DAO queries (`model/data/VisitDAO.kt`):
+
+```kotlin
+@Query("SELECT placeCode, COUNT(*) AS total FROM visits WHERE enteredAt >= :sinceMillis GROUP BY placeCode ORDER BY total DESC LIMIT :limit")
+suspend fun topPlaces(sinceMillis: Long, limit: Int): List<PlaceCount>
+
+@Query("SELECT CAST(((enteredAt / 1000 / 3600) % 24) AS INTEGER) AS hour, COUNT(*) AS total FROM visits WHERE enteredAt >= :sinceMillis GROUP BY hour ORDER BY total DESC")
+suspend fun visitsByHour(sinceMillis: Long): List<HourCount>
+
+@Query("SELECT COALESCE(SUM(dwellSeconds), 0) FROM visits WHERE enteredAt >= :sinceMillis")
+suspend fun totalDwellSecondsSince(sinceMillis: Long): Int
+```
+
 ## 2 BQ related to Android, `NotesActivity` (tied to eventual connectivity)
 
 **Which buildings do I pin the most notes on, and how many of my notes are still pending sync?**
@@ -141,6 +154,35 @@ The interesting part is the second half of the BQ, "how many are pending sync". 
 A live badge at the top of the screen shows "X sin sincronizar" using `pendingCount()`. As soon as connectivity comes back, `trySyncPending()` walks the pending rows and (when the backend `/notes` endpoint exists) uploads them, then flips `pendingSync = false`. The badge updates live.
 
 We don't have the backend endpoint yet so today we just mark them synced locally, but the full round trip pattern is in place. This is the visible part of eventual connectivity that the sprint 3 TA feedback was asking for.
+
+The entity (`model/entity/NoteEntity.kt`) has the flag:
+
+```kotlin
+@Entity(tableName = "notes")
+data class NoteEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val placeCode: String,
+    val text: String,
+    val createdAt: Long,
+    val pendingSync: Boolean = false // True si fue creada offline y todavia no se subio
+)
+```
+
+And the write path inside `view/NotesActivity.kt`:
+
+```kotlin
+val offline = !NetworkMonitor.isOnline(this)
+val note = NoteEntity(
+    placeCode = code, text = text,
+    createdAt = System.currentTimeMillis(),
+    pendingSync = offline
+)
+lifecycleScope.launch {
+    withContext(Dispatchers.IO) { dao.upsert(note) }
+    if (offline) Toast.makeText(this@NotesActivity, "Sin internet - se sincroniza despues", Toast.LENGTH_SHORT).show()
+    else trySyncPending()
+}
+```
 
 ## 3 BQ related to Android, `TranslatorHistoryActivity` (tied to local storage)
 
@@ -207,6 +249,21 @@ Two parts, the visible feedback to the user, and the actual offline behavior of 
 - `setupNavigation(...)` inside `utils/NavBar.kt` attaches the banner automatically to every Activity that has the bottom nav. So the banner is everywhere without each screen having to wire it.
 - When the network drops, the banner appears within seconds. When it comes back, the banner hides itself. The callback is unregistered in `onDestroy` so there's no leak.
 
+The `NetworkCallback` in `utils/ConnectivityBanner.kt`:
+
+```kotlin
+val callback = object : ConnectivityManager.NetworkCallback() {
+    override fun onAvailable(network: Network) { main.post { banner.visibility = View.GONE } }
+    override fun onLost(network: Network) { main.post { banner.visibility = View.VISIBLE } }
+    override fun onCapabilitiesChanged(network: Network, caps: NetworkCapabilities) {
+        val ok = caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET) &&
+                 caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED)
+        main.post { banner.visibility = if (ok) View.GONE else View.VISIBLE }
+    }
+}
+cm.registerNetworkCallback(req, callback)
+```
+
 **The actual offline behavior:**
 
 - Writes (favorite toggle, note creation, schedule edit) save locally first.
@@ -224,6 +281,22 @@ Two parts, the visible feedback to the user, and the actual offline behavior of 
 - File caches outside Room: `OfflineRouteCache` for the last route polyline (SharedPreferences JSON), `RouteHistoryStore` over SharedPreferences for the top 5 routes BQ.
 - DataStore through `PreferencesRepository` for user flags (dark mode, language).
 
+The Room declaration (`model/data/AppDatabase.kt`):
+
+```kotlin
+@Database(
+    entities = [ScheduleEntity::class, ScheduleClassEntity::class,
+                NoteEntity::class, VisitEntity::class, TranslationEntity::class],
+    version = 4, exportSchema = false
+)
+abstract class AppDatabase : RoomDatabase() {
+    abstract fun scheduleDao(): ScheduleDAO
+    abstract fun noteDao(): NoteDAO
+    abstract fun visitDao(): VisitDAO
+    abstract fun translationDao(): TranslationDAO
+}
+```
+
 ## Caching strategy 
 
 Three layers, fall through on miss:
@@ -240,6 +313,29 @@ Three layers, fall through on miss:
 
 **Image cache:**
 - Coil 3 manages its own disk plus memory cache out of the box. No extra config needed.
+
+The L1 + TTL block in `view/InsightsActivity.kt`:
+
+```kotlin
+private val cache = LruCache<String, Snapshot>(64)
+private val ttlMillis = 60 * 60 * 1000L // 1h
+
+val cached = cache.get("month")
+if (cached != null && System.currentTimeMillis() - cached.computedAt < ttlMillis) {
+    renderSnapshot(cached, top, hour, total); return
+}
+// ... miss path runs the 3 parallel Room queries, then:
+cache.put("month", snapshot)
+```
+
+The L3 disk cache in `model/remote/RetrofitInstance.kt`:
+
+```kotlin
+private const val CACHE_SIZE_BYTES = 10L * 1024 * 1024
+appContext?.let { context ->
+    builder.cache(Cache(File(context.cacheDir, "http-cache"), CACHE_SIZE_BYTES))
+}
+```
 
 ## Sprint 3 feedback addressed in sprint 4 
 
